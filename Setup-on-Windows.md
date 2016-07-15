@@ -6,7 +6,9 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 
    ![Python installation dialog](http://i.imgur.com/7F1QFVn.png)
 
-2. Open a command prompt (`Win+R` and execute `cmd`) and install `virtualenv` using `pip install virtualenv`:
+2. Install the Microsoft Visual C++ Compiler for Python 2.7 from [here](http://www.microsoft.com/en-us/download/details.aspx?id=44266).
+
+3. Open a command prompt (`Win+R` and execute `cmd`) and install `virtualenv` using `pip install virtualenv`:
 
    ```
    pip install virtualenv
@@ -32,9 +34,9 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 
    Do not close the window with the prompt, keep it open!
 
-3. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) to a directory in your disk or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed) and unpacking it to a directory on your disk. If you are unsure, choose `master`. For the rest of this tutorial it is assumed you unpacked the sources to `C:\OctoPrint`.
+4. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) to a directory in your disk or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed) and unpacking it to a directory on your disk. If you are unsure, choose `master`. For the rest of this tutorial it is assumed you unpacked the sources to `C:\OctoPrint`.
 
-4. On the command prompt change into OctoPrint's source folder you just created (as already mentioned here that is located at `C:\OctoPrint` - depending on where you put OctoPrint's sources you might first have to change to another drive and the path will probably look completely different too) and create a new `virtualenv`: `virtualenv venv`. Activate it: `venv\Scripts\activate.bat`. **Note**: **If you did not unpack OctoPrint's sources into `C:\OctoPrint`, you must change the `cd` command below** - make sure you are in the correct folder before executing the `virtualenv` and `activate.bat` lines or it *will not work*.
+5. On the command prompt change into OctoPrint's source folder you just created (as already mentioned here that is located at `C:\OctoPrint` - depending on where you put OctoPrint's sources you might first have to change to another drive and the path will probably look completely different too) and create a new `virtualenv`: `virtualenv venv`. Activate it: `venv\Scripts\activate.bat`. **Note**: **If you did not unpack OctoPrint's sources into `C:\OctoPrint`, you must change the `cd` command below** - make sure you are in the correct folder before executing the `virtualenv` and `activate.bat` lines or it *will not work*.
 
    ```
    cd C:\OctoPrint
@@ -67,7 +69,7 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 
    ----
 
-5. Perform a `python setup.py install` (or if you intend to make changes, `python setup.py develop`):
+6. Perform a `python setup.py install` (or if you intend to make changes, `python setup.py develop`):
 
    ```
    python setup.py install
@@ -82,7 +84,7 @@ To install OctoPrint from source under Windows, you'll need to do the following:
    Finished processing dependencies for OctoPrint==1.2.7
    ```
 
-6. Start OctoPrint simply by executing `octoprint`:
+7. Start OctoPrint simply by executing `octoprint`:
 
    ```
    (venv) C:\OctoPrint>octoprint
