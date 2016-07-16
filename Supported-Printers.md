@@ -6,6 +6,12 @@ If you run OctoPrint with your 3D printer, please add an entry stating your prin
 Tested and works
 ----------------
 
+----
+
+**Please note**: This list is not exhaustive. Just because your printer isn't listed here doesn't mean it definitely won't work, it just means nobody has yet tried and added their experiences here. So please test and update accordingly with your results to help others in the future, thanks :)
+
+----
+
 * RAMPS electronics with Marlin firmware (regardless of printer model)
    * Works fine with Octoprint. Recommended 250000 baud (Marlin default) may be troublesome depending on OctoPrint host hardware and software combination, step down to 115200 baud if in doubt (see [this wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian)). Tested by [imitation](https://github.com/imitation), [AndrewBCN](https://github.com/AndrewBCN).
 * Ultimaker
@@ -131,13 +137,10 @@ Tested and works
 * Custom milling platform w/Xylotex - XS-3525/8S-3 motor drivers
    * tested by [WayneBuckhanan](https://github.com/WayneBuckhanan), Raspberry Pi running Raspbian @ 115200 baud rate
    * [Teensylu](http://reprap.org/wiki/Teensylu) control board [loaded](http://www.geeetech.com/wiki/index.php/Teensylu#Building_and_Programming_the_Firmware_.28For_LUFA_CDC_bootloader_pre-installed.29) with Teacup or Sprinter firmwares (both confirmed to work with the OctoPrint jog buttons and loading appropriate gcode). 
-   * Teensylu on-board USB serial was extremely slow to be detected so applied a [Teensy fix](https://www.pjrc.com/teensy/troubleshoot.html) by editing "/lib/udev/rules.d/77-nm-probe-modem-capabilities.rules" to add this line:
+   * Teensylu on-board USB serial was extremely slow to be detected so applied a [Teensy fix](https://www.pjrc.com/teensy/troubleshoot.html) by editing "/lib/udev/rules.d/77-nm-probe-modem-capabilities.rules" to add this line: ``SUBSYSTEMS=="usb", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[7-9]?", GOTO="nm_modem_probe_end"``
 * MendelMax 3
    * Using RAMBO, MarlinKimbra firmware and Raspberry Pi 2 @250000. Dual extruders. No problems.
    * tested by [phizz166]
-
-> SUBSYSTEMS=="usb", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[7-9]?", GOTO="nm_modem_probe_end"
-
 * Smartrap
    * tested by [yuyuyak](https://github.com/yuyuyak)
    * RAMPS 1.4, Repetier firmware
