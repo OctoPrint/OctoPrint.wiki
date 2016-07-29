@@ -393,7 +393,7 @@ git checkout master
 git reset --hard <old_version>
 python setup.py clean
 python setup.py install
-----
+```
 
 Then restart OctoPrint.
 
