@@ -43,6 +43,7 @@
     * [Upon startup I get an error about http1connection missing](#upon-startup-i-get-an-error-about-http1connection-missing)
     * [OctoPrint tells me I have an update available but I can't apply it](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it)
     * [I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart)
+    * [How can I roll back to an earlier version after an update?](#how-can-i-roll-back-to-an-earlier-version-after-an-update)
 
   * **OctoPi**
 
@@ -380,7 +381,23 @@ There is a bug in 1.2.7 that prevents updating OctoPrint. It still detects that 
 
 Please see [the release notes of 1.2.8](https://github.com/foosel/OctoPrint/releases/tag/1.2.8) and specifically the section "A bug in 1.2.7 prevents directly updating to 1.2.8, here's what to do" for how to proceed.
 
+### How can I roll back to an earlier version after an update?
+
+This assumes you want to downgrade your OctoPrint installation setup (which you set up following the [general installation instructions](https://github.com/foosel/OctoPrint#installation) or one of the setup guides on the wiki) to `<old_version>`. Your checkout folder is at `/path/to/OctoPrint`. 
+
+```
+cd /path/to/OctoPrint
+source venv/bin/activate
+git fetch
+git checkout master
+git reset --hard <old_version>
+python setup.py clean
+python setup.py install
 ----
+
+Then restart OctoPrint.
+
+**Note**: If you did not follow the [general installation instructions](https://github.com/foosel/OctoPrint#installation) or any of the manual setup guides on the wiki, you might have to adjust the path to the virtual environment into which you installed OctoPrint (`venv` in the above steps).
 
 ## OctoPi
 
@@ -445,12 +462,13 @@ In order to fix your permissions, please do the following (yes, here `sudo` is u
 
 1. `cd ~/OctoPrint`
 2. `source ~/oprint/bin/activate`
-3. `git reset --hard <target version>`
-4. `python setup.py clean`
-5. `python setup.py install`
-6. `sudo service octoprint restart`
+3. `git checkout master`
+4. `git reset --hard <old_version>`
+5. `python setup.py clean`
+6. `python setup.py install`
+7. `sudo service octoprint restart`
 
-Replace `<target version>` above by the version you want to downgrade to, e.g. `1.2.9`.
+Replace `<old_version>` above by the version you want to downgrade to, e.g. `1.2.9`. Step 3 is only recommended if you manually switched to a different branch before.
 
 You'll want to click "Ignore" on the update notification. If you want to update to the current OctoPrint version at a later date again, you can do so via the Software Update plugin in the Settings dialog or [manually](#how-can-i-update-the-octoprint-installation-on-my-octopi-image).
 
