@@ -60,11 +60,12 @@ In order to update your installation to the current status from the repository, 
 
     cd ~/OctoPrint/
     git pull
+    ./venv/bin/python setup.py clean
     ./venv/bin/python setup.py install
 
 ----
 
-**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last line with ``sudo python setup.py install``.
+**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last two lines with ``python setup.py clean`` and ``sudo python setup.py install``.
 
 ----
 
@@ -73,11 +74,29 @@ If you want to switch to a different branch, e.g. `devel` or a feature branch, p
     cd ~/OctoPrint/
     git pull
     git checkout <branch>
+    ./venv/bin/python setup.py clean
     ./venv/bin/python setup.py install
 
 ----
 
-**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last line with ``sudo python setup.py install``.
+**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last two lines with ``python setup.py clean`` and ``sudo python setup.py install``.
+
+----
+
+If you want to switch back to an older stable release on the `master` branch, e.g. `1.2.13`, perform the following commands:
+
+    cd ~/OctoPrint/
+    git checkout master
+    git pull
+    git reset --hard <old_version>
+    ./venv/bin/python setup.py clean
+    ./venv/bin/python setup.py install
+
+Same goes for arbitrary commits or tags on any branch (just leave out the `git checkout master` line in that case and substitute `<old_version>` with the commit or tag).
+
+----
+
+**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last two lines with ``python setup.py clean`` and ``sudo python setup.py install``.
 
 ----
 
