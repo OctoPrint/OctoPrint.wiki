@@ -33,7 +33,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Logitech Webcam C270 | | [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel) | Tested on Raspberry Pi
 | Logitech Webcam C310 | | [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner), and [quixotic120](https://github.com/quixotic120) | Tested on Raspberry Pi. Also works on raspberry pi zero with default octopi settings (~15% cpu with no print but camera on and octoprint running) as well as 1280x720 25fps (~35% cpu same scenario, ~50% if you bump it to 30fps)
 | Logitech Webcam C500 | ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"` | [mattgolt](https://github.com/mattgolt) | Tested on Raspberry Pi |
-| Logitech Webcam C525 | | [R1p2u] (https://github.com/R1p2u) | Tested on Raspberry Pi | 
+| Logitech Webcam C525 | | [R1p2u] (https://github.com/R1p2u), [weeheavy](https://github.com/weeheavy) | Tested on Raspberry Pi | 
 | Logitech Webcam C615 | ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"` | [gmit2](https://github.com/gmit2) | Tested on Raspberry Pi |
 | Logitech 1080p Webcam Pro C910 | | [alexncus] (https://github.com/alexncus) | Tested on Raspberry Pi |
 | Logitech 720p Webcam C209 on a Raspberry Pi | | [eovnu87435ds] (https://github.com/eovnu87435ds) | Tested on Raspberry Pi; works, but the camera cannot be focused. Focus stuck at ~ 300mm |
