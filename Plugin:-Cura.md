@@ -49,16 +49,24 @@ If you previously used the [old variant of the Cura integration](https://github.
 
 ----
 
-You'll need to install a new version of gcc and g++ and patch CuraEngine's Makefile (see [this post](http://umforum.ultimaker.com/index.php?/topic/5943-recent-build-of-curaengine-wont-compile-on-raspberry-pi/#entry58539)) in order for the compilation to work on current Raspbian builds (e.g. OctoPi):
+If your g++ version is 4.8 or later, the build is straightforward:
 
-    sudo apt-get -y install gcc-4.7 g++-4.7
+    sudo apt-get -y install gcc g++
     git clone -b legacy https://github.com/Ultimaker/CuraEngine.git
-    cd CuraEngine
-    wget http://bit.ly/curaengine_makefile_patch -O CuraEngine.patch
-    patch < CuraEngine.patch
-    make CXX=g++-4.7
+    make -C CuraEngine
 
-After this has completed, you'll find your shiny new build of CuraEngine in the `build` folder (full path for above example: `~/CuraEngine/build/CuraEngine`).
+After the build has completed, you'll find your shiny new build of CuraEngine in the `build` folder (full path for above example: `~/CuraEngine/build/CuraEngine`).
+
+----
+
+**Note:** If you have trouble with the build, it may be due to your compiler version.  Install the 4.7 version of gcc and g++ and patch CuraEngine's Makefile (see [this post](http://umforum.ultimaker.com/index.php?/topic/5943-recent-build-of-curaengine-wont-compile-on-raspberry-pi/#entry58539)) in order for the compilation to work on Raspbian builds circa 2014 (e.g. OctoPi):
+
+     sudo apt-get -y install gcc-4.7 g++-4.7
+     git clone -b legacy https://github.com/Ultimaker/CuraEngine.git
+     cd CuraEngine
+     wget http://bit.ly/curaengine_makefile_patch -O CuraEngine.patch
+     patch < CuraEngine.patch
+     make CXX=g++-4.7
 
 ----
 
