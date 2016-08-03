@@ -14,6 +14,8 @@ Tested and works
 
 * RAMPS electronics with Marlin firmware (regardless of printer model)
    * Works fine with Octoprint. Recommended 250000 baud (Marlin default) may be troublesome depending on OctoPrint host hardware and software combination, step down to 115200 baud if in doubt (see [this wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian)). Tested by [imitation](https://github.com/imitation), [AndrewBCN](https://github.com/AndrewBCN).
+* RAMPS electronics with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
+   * Tested by [phord](https://github.com/phord) using [Fusebox CoreXY](http://www.thingiverse.com/thing:1047193) with [Pine64+ 2GB](https://www.pine64.com/) running Debian.
 * Ultimaker
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200.
 * Ultimaker2
@@ -157,6 +159,9 @@ Tested and works
 
 * [Tinkerine Ditto Pro] (http://store.tinkerine.com/products/ditto-pro)
    *  tested by [manticorp](https://github.com/manticorp) with all standard settings on a Raspberry Pi 2 Model B+ using Chrome
+
+* [Gen-7 electronics] (http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
+   * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
 Needs a plugin to work
 ----------------------
