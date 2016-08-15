@@ -83,6 +83,8 @@ Had to add the '"camera_usb_options="-r 640x480 -f 30 -y"' to the config file he
 
 * NOTE: (Added by gzcwnk 13th May 2016) Confirm settings camera_usb_options="-y -q 75 -f 1" with PS/3 eye and Pi 3.  Octoprint Version 1.2.11 (master branch) 
 
+* NOTE: (Added by BigRamen 14th August 2016) wasnt clear to me by other info on this page but had to edit file /root/bin/webcamd to make the config changes. Wasnt able to get /boot/octopi.txt config changes to work. with PS/3 eye and Pi 3.  Octoprint Version 1.2.10 (master branch)
+
 # Troubleshooting
 * Use input_testpicture if you can't get the streamer to run with your webcam. If you are able to get two alternating jpg frames with the following arguments then the output is working correctly and your input_uvc settings may be incorrect.
 ` ./mjpg_streamer -i "./input_testpicture.so -r 640x480" -o "./output_http.so -p 8080"`
