@@ -69,6 +69,11 @@ Additionally, OctoPrint **bundles** the following plugins:
 * [Plugin Manager (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager): Allows installing and managing plugins.
 * [Software Update (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Software-Update): Allows to receive and act on update notifications for OctoPrint and plugins.
 
+Language Packs
+--------------
+
+Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint#creating-a-language-pack) here!
+
 Compatibility
 -------------
 
