@@ -26,8 +26,9 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Logitech Quickcam for Notebooks Pro (model V-UAR38) | | OneEyeLeft | Tested on Raspberry Pi |
 | Logitech Quickcam Pro 9000 on a Raspberry Pi | | [voxSchurman](http://github.com/voxSchurman) & [jbarberillo](http://github.com/jbarberillo) | default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8 |
 | Logitech QuickCam Ultra Vision SE | | [fractalclockwork] (https://github.com/fractalclockwork) | Tested on Raspberry Pi |
+| Logitech Webcam C100 | | [ModClovis] (https://github.com/modclovis) | Tested on Raspberry Pi |
 | Logitech Webcam C110 on a Raspberry Pi | `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` | [rocket59](https://github.com/rocket59) | Using same start option as for the Playstation Eye: , thanks to [gluetolf] |
-| Logitech Webcam C160 | | [AndrewBCN] (https://github.com/AndrewBCN) | Tested on Raspberry Pi |
+| Logitech Webcam C160 | | [AndrewBC] (https://github.com/AndrewBCN) | Tested on Raspberry Pi |
 | Logitech Webcam C170 | | [Joske447] (https://github.com/Joske447) | Tested on Raspberry Pi | Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"` |
 | Logitech Webcam C210 | | [Wabba2] (https://github.com/Wabba2) |
 | Logitech Webcam C270 | | [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel) | Tested on Raspberry Pi
