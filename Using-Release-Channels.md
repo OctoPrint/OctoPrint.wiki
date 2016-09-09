@@ -19,9 +19,9 @@ There are two RC release channels because OctoPrint is actually developed on two
 You'll be able to freely switch between release channels right from OctoPrint's UI, and OctoPrint will take care of 
 everything necessary to up/downgrade in the background.
 
-However, **note that release candidates are *candidates* for a reason**. Bugs may occur, and if you come across anything utterly broken when running a release candidate, you should take the time to do a [full bug report](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md#how-to-file-a-bug-report) immediately so the issue can be resolved quickly before the bug hits the stable release and hence everyone.
+However, **note that release candidates are *candidates* for a reason**. Bugs may occur, and if you come across anything utterly broken when running a release candidate, you should take the time to do a [full bug report](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md#how-to-file-a-bug-report) immediately so the issue can be resolved quickly before it hits the stable release and hence everyone.
 
-As a general rule of thumb, only run any of the RC release channels if you fell comfortable, or better yet, excited to help in ironing out small kinks and are not scared of potentially having to do the one or other manual step via SSH and the command line if push really comes to shove.
+As a general rule of thumb, only run any of the RC release channels if you fell comfortable, or better yet excited :), to help in ironing out small kinks and are not scared of potentially having to do the one or other manual step via SSH and the command line if push really comes to shove.
 
 ## Manually switching to an RC branch
 
