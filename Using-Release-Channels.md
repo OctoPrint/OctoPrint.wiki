@@ -1,5 +1,3 @@
-# Using Release Channels
-
 Starting with OctoPrint 1.2.16, OctoPrint software update mechanism offers so called release channels, allowing you to choose between the "Stable", "Maintenance RCs" and "Devel RCs" channels as update source. 
 
 You can change OctoPrint's release branch via "Settings" > "Software Update", there clicking the little wrench icon and in "Release" tracking mode selecting your desired release branch under "OctoPrint Release Channel".
