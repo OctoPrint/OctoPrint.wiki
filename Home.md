@@ -6,7 +6,7 @@ Welcome to the OctoPrint wiki!
 Configuring OctoPrint
 ---------------------
 
-* [Configuration file](https://github.com/foosel/OctoPrint/wiki/Configuration)
+* [Configuration file](http://docs.octoprint.org/en/master/configuration/index.html)
 * [Configuring Access Control](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control)
 * [Cookbook: Custom Controls](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls)
 * [Cookbook: System Commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands)
@@ -29,6 +29,7 @@ Assorted Guides
 * [Cura integration: adding Cura as a slicing engine to OctoPrint] (https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
 * [Reverse proxy configuration examples] (https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)
 * [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
+* [Using Release Channels](https://github.com/foosel/OctoPrint/wiki/Using-Release-Channels)
 
 Addons
 ------
