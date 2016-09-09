@@ -110,9 +110,3 @@ python setup.py install
 Then restart OctoPrint.
 
 Make sure to also configure OctoPrint's Software Update plugin to do release tracking and to track the "Stable" release channel, via "Settings" > "Software Update" and there clicking the little wrench icon in the upper right corner.
-
-## What is a regression?
-
-When we talk about a regression in the context of OctoPrint release candidates, what is meant is a bug newly introduced in the release candidate, NOT a bug already present in the current stable version. In a nutshell, if something still worked fine in OctoPrint 1.2.15 but then broke in 1.2.16, that's a regression.
-
-Not all regressions will cause a release candidate to be revised - there might be bugs with little actual consequence that can wait until the next stable version. But things that really break existing functionality and make OctoPrint unusable for a select group of people certainly will cause another release candidate to be put out after the problem has be dealt with.
