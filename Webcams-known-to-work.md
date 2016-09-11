@@ -48,6 +48,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Microsoft Lifecam VX-5000 ||| Tested on RasPi2 - Needed to remove -f parameter to get it working. |
 | Mobius ActionCam 0603:1002| | [gweber] (https://github.com/gweber) | Just add the USB ID in /boot/octopi.txt additional_brokenfps_usb_devices=("046d:082b" "0603:1002"), and remove -f in camera_usb_options="-r 640x480 " |
 | Philips SPC300NC on Ubuntu 13.10 | `mjpg_streamer -i "/usr/local/lib/input_uvc.so -d /dev/video0 -r 352x288" -o "/usr/local/lib/output_http.so -w ./www"` | [superzerg](https://github.com/gluetolf) |
+| Philips SPZ3000| `mjpg_streamer -i "./input_uvc.so -fps 20"  -o "./output_http.so" | Manuel |
 | PlayStation Eye | `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` | [gluetolf](https://github.com/gluetolf) | Tested on Raspberry Pi; See talk below | 
 | Rocketfish 720p HD | | [jwygralak67](https://github.com/jwygralak67) | Tested on Raspberry Pi with Occidentalis (only tested at 640x480 resolution, so far) |
 | Gigaware - 25-496 (1.3MP) |  `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` | [engunneer](https://github.com/engunneer) |
