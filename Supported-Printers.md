@@ -166,8 +166,8 @@ Tested and works
 
 * [Dagoma Discovery 200] (http://dagoma.fr/)
    * This printer has been replaced by the DiscoEasy 200. It is mostly found in France.
-   * Tested by [charlesgoyard] with Octoprint 1.2.15 (Octopi distribution) running on an old Raspberry Pi Model B.
-   * The printer electronics board is a Melzi with Marlin firmware.
+   * Tested with Octoprint 1.2.15 (Octopi distribution) running on an old Raspberry Pi Model B.
+   * The printer electronics board is a Melzi with Marlin firmware. Serial connection is 250000 Kbp/s.
    * I get occasional serial disconnect when not printing.
 
 Needs a plugin to work
