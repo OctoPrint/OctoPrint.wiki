@@ -164,6 +164,12 @@ Tested and works
 * [Gen-7 electronics] (http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
    * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
+* [Dagoma Discovery 200] (http://dagoma.fr/)
+   * This printer has been replaced by the DiscoEasy 200. It is mostly found in France.
+   * Tested by [charlesgoyard] with Octoprint 1.2.15 (Octopi distribution) running on an old Raspberry Pi Model B.
+   * The printer electronics board is a Melzi with Marlin firmware.
+   * I get occasional serial disconnect when not printing.
+
 Needs a plugin to work
 ----------------------
 
