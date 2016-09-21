@@ -89,7 +89,7 @@ For Nginx the basic forwarding configuration is something like this:
             
             location / {
                 proxy_pass http://octoprint/;
-                proxy_set_header Host $host;
+                proxy_set_header Host $host:$server_port;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
             }
     
@@ -116,7 +116,7 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
 
     location /octoprint/ {
         proxy_pass http://octoprint/;
-        proxy_set_header Host $host;
+        proxy_set_header Host $host:$server_port;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Scheme $scheme;
         proxy_set_header X-Script-Name /octoprint;
@@ -153,6 +153,14 @@ If you want to use a different base URL, the configuration needs to reflect this
       RequestHeader set X-SCHEME http
     </Location>
 
-**Note** SockJS will not be able to communicate via native websockets with this, but it will fall back gracefully on XHR-Streaming.
+If you also want to use https:
 
-**Note** If your Apache uses SSL, the Request Header X-SCHEME must be https
+    <Location /octoprint>
+      ProxyPass http://<myOctoPrintHost>:5000
+      ProxyPassReverse http://<myOctoPrintHost>:5000
+  
+      RequestHeader set X-SCRIPT-NAME /octoprint
+      RequestHeader set X-SCHEME https
+    </Location>
+
+**Note** SockJS will not be able to communicate via native websockets with this, but it will fall back gracefully on XHR-Streaming.
