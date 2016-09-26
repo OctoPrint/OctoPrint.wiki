@@ -294,10 +294,10 @@ for the system user OctoPrint is running under (for me that's the default user `
     pi@raspberrypi ~ $ sudo -s
     root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
     pi ALL=NOPASSWD: /sbin/shutdown
-    ^D
-    root@raspberrypi:/home/pi# exit
 
-Then add the following lines to your `~/.octoprint/config.yaml` (if it doesn't exist yet just create it). NB: spaces are significant in this file -- a misplaced space here will stop Octoprint from running:
+Then hit Ctrl+D twice to first exist the cat command and then the root shell.
+
+Add the following lines to your `~/.octoprint/config.yaml` (if it doesn't exist yet just create it). NB: spaces are significant in this file -- a misplaced space here will stop Octoprint from running:
 
     system:
       actions:
