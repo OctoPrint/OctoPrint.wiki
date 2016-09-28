@@ -170,6 +170,11 @@ Tested and works
    * The printer electronics board is a Melzi with Marlin firmware. Serial connection is 250000 Kbp/s.
    * I get occasional serial disconnect when not printing.
 
+* [Monoprice Maker Ultimate 3D] (http://www.monoprice.com/product?c_id=107&cp_id=10724&cs_id=1072403&p_id=15710&seq=1&format=2)
+   * Tested by [revolutionlabs](https://github.com/revolutionlabs) using OctoPrint 1.2.16 running on Ubuntu Xenial (16.04.1 LTS) hosted by a Acer Aspire AR1600 mini PC
+   * Serial connection is 250000 Kbp/s
+   * Uses Marlin firmware
+
 Needs a plugin to work
 ----------------------
 
