@@ -24,7 +24,7 @@
     * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
     * [I'm using the Edge browser from Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
     * [OctoPrint is telling my printer to do wrong things](#octoprint-is-telling-my-printer-to-do-wrong-things)
-    * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-pasword-how-can-i-reset-it)
+    * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-password-how-can-i-reset-it)
 
   * **When your printer is running the Marlin firmware...**
 
