@@ -10,9 +10,6 @@
     * [I want to access my OctoPrint installation from the internet, how do I do that?](#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
     * [I want to access my OctoPrint installation from the internet but I only want people I know to be able to see anything](#i-want-to-access-my-octoprint-installation-from-the-internet-but-i-only-want-people-i-know-to-be-able-to-see-anything)
     * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do)
-
-  * **Running OctoPrint**
-
     * [Binding to port 80 I get "Permission denied" when starting OctoPrint](#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
     * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
     * [Are there any other options to access OctoPrint from port 80?](#are-there-any-other-options-to-access-octoprint-from-port-80)
@@ -27,6 +24,7 @@
     * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
     * [I'm using the Edge browser from Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
     * [OctoPrint is telling my printer to do wrong things](#octoprint-is-telling-my-printer-to-do-wrong-things)
+    * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-pasword-how-can-i-reset-it)
 
   * **When your printer is running the Marlin firmware...**
 
@@ -100,10 +98,6 @@ Keep in mind: OctoPrint is a print server. It is not a full fledged network secu
 ### I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?
 
 If you want to access OctoPrint from the internet including webcam support, I strongly suggest you [put haproxy in front of it and make everything reachable under port 80](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (**OctoPi users: No need to do anything, OctoPi already comes [preconfigured this way](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work), so hands off!**), because otherwise getting the webcam to work from within and without your local network will be impossible. So just configure haproxy [as described](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (or alternatively use [another reverse proxy](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)), then just forward **only port 80** in your router and configure OctoPrint to use `/webcam/?action=stream` as Stream URL. This is **not** a typo, it is a relative URL that will make it work "magically".
-
-----
-
-## Running OctoPrint
 
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 
@@ -285,6 +279,34 @@ OctoPrint does not send move commands on its own. It only sends move commands th
 
 OctoPrint expects your firmware to take care of not driving the nozzle through the print bed when it sends it a home command - that is the job of your firmware. Make sure your endstops are wired correctly and that your firmware doesn't ignore them or the software endstops.
 
+### I forgot my OctoPrint password, how can I reset it?
+
+You'll need to do this via the command line (e.g. by SSHing into your Pi or other machine that is running OctoPrint).
+
+If you only have a single user setup in OctoPrint for which you forgot the password, the easiest way is simply resetting OctoPrint's user database and run the first time setup wizard again. The steps involved boil down to this:
+
+  * remove ``~/.octoprint/users.yaml``
+  * in ``~/.octoprint/config.yaml`` replace ``firstRun: false`` with ``firstRun: true``
+  * restart the OctoPrint server and reload, you should be prompted to run the first time setup wizard again
+
+**If you are running OctoPi**, you can use these commands to do all that:
+
+```
+rm ~/.octoprint/users.yaml
+sed -i -e 's/firstRun: false/firstRun: true/g' ~/.octoprint/config.yaml
+sudo service octoprint restart
+```
+
+If you have multiple users configured which you don't want to lose, you have two options:
+
+1. If you have another user that's configured with admin rights, ask them to reset your password via "Settings" > "Access Control"
+2. If you are the only admin user, do the following:
+   * make a backup copy of ``users.yaml``, e.g.: ``cp ~/.octoprint/users.yaml ~/.octoprint/users.yaml.bck``
+   * run the first time setup wizard again like explained above
+   * open the the newly created ``users.yaml`` in a text editor - there will only be one entry, your new admin account, copy all of those lines
+   * open the backed up version of ``users.yaml`` in a text editor, locate your user account therein and replace all its lines with those you just copied from the newly created ``users.yaml``
+   * delete the newly created ``users.yaml`` and rename your backup version - now modified with your new credentials - into ``users.yaml`` again, e.g. ``mv ~/.octoprint/users.yaml.bck ~/.octoprint.users.yaml``
+   * restart OctoPrint, you should then be able to login with your new password
 
 ----
 
