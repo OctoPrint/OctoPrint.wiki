@@ -29,7 +29,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Logitech Webcam C100 | | [ModClovis] (https://github.com/modclovis) | Tested on Raspberry Pi |
 | Logitech Webcam C110 on a Raspberry Pi | `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` | [rocket59](https://github.com/rocket59) | Using same start option as for the Playstation Eye: , thanks to [gluetolf] |
 | Logitech Webcam C160 | | [AndrewBC] (https://github.com/AndrewBCN) | Tested on Raspberry Pi |
-| Logitech Webcam C170 | | [Joske447] (https://github.com/Joske447), confirmed by rodmod | Tested on Raspberry Pi. Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"` Runs in mjpg mode.|
+| Logitech Webcam C170 | | [Joske447] (https://github.com/Joske447), confirmed by ringsofdeath | Tested on Raspberry Pi. Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"` Runs in mjpg mode.|
 | Logitech Webcam C210 | | [Wabba2] (https://github.com/Wabba2) |
 | Logitech Webcam C270 | | [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel) | Tested on Raspberry Pi
 | Logitech Webcam C310 | | [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner), and [quixotic120](https://github.com/quixotic120) | Tested on Raspberry Pi. Also works on raspberry pi zero with default octopi settings (~15% cpu with no print but camera on and octoprint running) as well as 1280x720 25fps (~35% cpu same scenario, ~50% if you bump it to 30fps)
