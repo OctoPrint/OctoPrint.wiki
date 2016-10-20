@@ -63,6 +63,8 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | LG AN-VC500 (043e:3012) | | [tapiau] (https://github.com/tapiau) | OctoPi, standard settings
 | SuperEyes Handheld Microscope Model:B005 | octopi.txt: camera_usb_options="-r 640x480 -y" | [mirage335] (https://github.com/mirage335) | Adjustable zoom/focus, can be used as basic webcam (long distance/focus) or <3um resolution precise microscope for X/Y positioning (short distance/focus). |
 | SJCAM SJ4000 | camera_usb_options="-r 640x480 -f 30 -d /dev/video0 -n" | [vidschofelix](https://github.com/vidschofelix) | Tested on OctoPi |
+| EeePC 701 (DEF-299) | camera_usb_options="-q 90 -y" | [jmceara](https://github.com/jmceara) | Tested on OctoPi |
+
 
 
 
