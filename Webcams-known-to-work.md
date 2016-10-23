@@ -64,7 +64,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | SuperEyes Handheld Microscope Model:B005 | octopi.txt: camera_usb_options="-r 640x480 -y" | [mirage335] (https://github.com/mirage335) | Adjustable zoom/focus, can be used as basic webcam (long distance/focus) or <3um resolution precise microscope for X/Y positioning (short distance/focus). |
 | SJCAM SJ4000 | camera_usb_options="-r 640x480 -f 30 -d /dev/video0 -n" | [vidschofelix](https://github.com/vidschofelix) | Tested on OctoPi |
 | EeePC 701 (DEF-299) | camera_usb_options="-q 90 -y" | [jmceara](https://github.com/jmceara) | Tested on OctoPi |
-
+| ELP-USBFHD01M-L28 (05a3:9230)  | camera_usb_options="-r 1280x720 -f 60" | [dpcrook](https://github.com/dpcrook) | Tested on OctoPi, RasPi2 |
 
 
 
