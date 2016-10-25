@@ -78,7 +78,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 Similar to the inexpensive webcam above.  Recognizes as 0ac8:3420 Z-Star Microelectronics Corp. Venus USB2.0 Camera
 Had to add the '"camera_usb_options="-r 640x480 -f 30 -y"' to the config file here: /boot/octopi.txt
 
-*! Similar to the Other two mentioned Z-Star Microelectronics Corp. Cameras. One recognized as Z-Star Microelectronics Corp. Vega USB 2.0 Camera has to have `camera_usb_options="-r 640x480 -f 30"` added to `/boot/octopi.txt`
+* Similar to the Other two mentioned Z-Star Microelectronics Corp. Cameras. One recognized as Z-Star Microelectronics Corp. Vega USB 2.0 Camera has to have `camera_usb_options="-r 640x480 -f 30"` added to `/boot/octopi.txt`
 
 * GEMBIRD $6USD camera, http://www.aliexpress.com/item/Newest-12MP-Pixels-3-LED-HD-USB-Webcam-Camera-Web-Cam-Digital-Video-Webcamera-with-Microphone/32615701842.html (gzcwnk 13th May 2016)
 * The Raspberry Pi Camera 
