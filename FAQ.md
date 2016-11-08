@@ -41,6 +41,7 @@
     * [Upon startup I get an error about http1connection missing](#upon-startup-i-get-an-error-about-http1connection-missing)
     * [OctoPrint tells me I have an update available but I can't apply it](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it)
     * [I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart)
+    * [I'm running 1.2.16, I tried to update to a newer version via the software update plugin but I get an error!](#im-running-1216-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-i-get-an-error)
     * [How can I roll back to an earlier version after an update?](#how-can-i-roll-back-to-an-earlier-version-after-an-update)
 
   * **OctoPi**
@@ -402,6 +403,12 @@ If you already have setup everything and are running into an issue where you can
 There is a bug in 1.2.7 that prevents updating OctoPrint. It still detects that there's a new version available but upon trying to apply it all you get is a "update successful" message without anything actually happening. This bug is fixed in version 1.2.8 of OctoPrint and a plugin is provided for people running 1.2.7 that monkey patches the fix into 1.2.7 as well so an update via the software update plugin is possible.
 
 Please see [the release notes of 1.2.8](https://github.com/foosel/OctoPrint/releases/tag/1.2.8) and specifically the section "A bug in 1.2.7 prevents directly updating to 1.2.8, here's what to do" for how to proceed.
+
+### I'm running 1.2.16, I tried to update to a newer version via the software update plugin but I get an error!
+
+There is a a bug in 1.2.16 that might prevent updating OctoPrint if you have never saved the settings since installing 1.2.16. To fix this, simply open the Settings dialog and directly click "Save" (you don't have to change anything). That should get things working again.
+
+For more details please see [the release notes of 1.2.17](https://github.com/foosel/OctoPrint/releases/tag/1.2.17).
 
 ### How can I roll back to an earlier version after an update?
 
