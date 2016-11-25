@@ -562,7 +562,7 @@ See [How can I change mjpg-streamer parameters on OctoPi?](#how-can-i-change-mjp
 
 ### How can I change mjpg-streamer parameters on OctoPi?
 
-You can change that (and other options of the webcam server bundled with OctoPi) via the config file `octopi.txt`. You can access it in two ways:
+You can change that via the config file `octopi.txt`. You can access it in two ways:
 
 * **directly from the Pi**: You can find the file at `/boot/octopi.txt`, just open it with your favorite text editor (e.g. `nano`), adjust it and then reboot your Pi (since the changes will only take effect at boot time)
 * **from another computer**: You can plug the OctoPi SD card into a card reader of your choice and plug that into another computer and open the card there. The file can then be found directly in the root directory of the SD card drive.
@@ -606,11 +606,15 @@ An example for setting your USB webcam to 1280x720 px resolution and 20 frames p
 
     camera_usb_options="-r 1280x720 -f 20"
 
+An example for setting your USB webcam to 800x600 px resolution, 10 frames per second and YUVC mode (more CPU intensive, only use if your camera doesn't work otherwise or better yet get a camera that does) would be this line:
+
+    camera_usb_options="-r 800x600 -f 10 -y"
+
 An example for setting your RaspiCam to the same parameters would be this line:
 
     camera_raspi_options="-x 1280 -y 720 -fps 20"
 
-Take note of the missing `#` in front!
+Take note of the missing `#` in front in each of these examples!
 
 ### I can't reach my OctoPi under octopi.local under Windows, why?
 
