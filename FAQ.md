@@ -53,6 +53,7 @@
     * [I cannot update/switch branches, I get something about permissions](#i-cannot-updateswitch-branches-i-get-something-about-permissions)
     * [Why does OctoPi not load the WLAN?](#why-does-octopi-not-load-the-wlan)
     * [How can I change the webcam resolution on OctoPi?](#how-can-i-change-the-webcam-resolution-on-octopi)
+    * [How can I change mjpg-streamer parameters on OctoPi?](#how-can-i-change-mjpg-streamer-parameters-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
     * [I need to change the port OctoPrint is listening on because I want to do a port forward and that port is already used in my router!](#i-need-to-change-the-port-octoprint-is-listening-on-because-i-want-to-do-a-port-forward-and-that-port-is-already-used-in-my-router)
 
@@ -556,6 +557,10 @@ As of OctoPi version 0.12.0 the method of which you setup the Wireless LAN has c
 You can read about the full process in the [OctoPi README](https://github.com/guysoft/OctoPi#how-to-use-it)
 
 ### How can I change the webcam resolution on OctoPi?
+
+See [How can I change mjpg-streamer parameters on OctoPi?](#how-can-i-change-mjpg-streamer-parameters-on-octopi).
+
+### How can I change mjpg-streamer parameters on OctoPi?
 
 You can change that (and other options of the webcam server bundled with OctoPi) via the config file `octopi.txt`. You can access it in two ways:
 
