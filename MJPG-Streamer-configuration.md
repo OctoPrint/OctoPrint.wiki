@@ -44,10 +44,10 @@ This section describes the options available for input plugins for the suggested
   * `antishake`: Antishake mode 
   * `fireworks`: Select setting optimized for fireworks 
 * `-awb`: Set AWB mode, valid values (according to the [RaspiCam](http://www.raspberrypi.org/wp-content/uploads/2013/07/RaspiCam-Documentation.pdf) documentation):
-  * `off`:  Turn off white balance calculation 
+  * `off`: Turn off white balance calculation 
   * `auto`: Automatic mode (default) 
-  * `sun`:  Sunny mode 
-  * `cloud shade`: Cloudy mode 
+  * `sun`: Sunny mode 
+  * `cloudshade`: Cloudy mode 
   * `tungsten`: Tungsten lighting mode 
   * `fluorescent`: Fluorescent lighting mode 
   * `incandescent`: Incandescent lighting mode 
@@ -63,7 +63,7 @@ This section describes the options available for input plugins for the suggested
   * `denoise`: Denoise the image 
   * `emboss`: Embossed effect 
   * `oilpaint`: Oil paint-style effect 
-  * `hatch`:  Cross-hatch sketch style 
+  * `hatch`: Cross-hatch sketch style 
   * `gpen`: Graphite sketch style 
   * `pastel`: Pastel effect 
   * `watercolour`: Watercolour effect 
