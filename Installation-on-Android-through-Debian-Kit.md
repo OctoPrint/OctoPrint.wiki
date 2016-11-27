@@ -44,7 +44,7 @@ Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*`
 
 ![](http://imgur.com/izU4khz.png)
 
-**Example of readouts without webcam attached**
+**Example of readouts with webcam attached**
 
 ![](http://imgur.com/J5UHC8X.png)
 
