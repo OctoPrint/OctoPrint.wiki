@@ -12,11 +12,31 @@ Table of Contents!
 
 2. This is an OctoPrint _server_ install. That means you are installing _the server itself on your phone_ (so use a spare phone!). I recommend an OTG cable to connect your phone directly to your printer.
 
-3. This has the potential to screw a _ton_ of things up in your device. Due to the nature of this install, if you go out of your way and try to mess with something, you can completely and irreplacebly damage your phone. Don't go poking around in the EFS partitions or modifying system files that actually turn out to be your IMEI.
+3. If you're planning to run this for any decent amount of time, and you're actually seriously considering this to use, I would recommend a USB hub (4 ports or higher, **powered!!**), and either a wireless charging solution **or a hub that can charge the phone while using OTG functionality**. 
+
+4. This has the potential to screw a _ton_ of things up in your device. Due to the nature of this install, if you go out of your way and try to mess with something, you can completely and irreplacebly damage your phone. Don't go poking around in the EFS partitions or modifying system files that actually turn out to be your IMEI.
 
 
 ***
 
+## Installation Guide
+
 [This page](http://sven-ola.commando.de/repo/debian-kit-en.html) goes over everything you'll need to do to get started for just installing Debian Kit on Android. Note: the guide is a bit outdated; the `debian-kit-1-6-testing.shar` file allows you to install much newer distributions than the guide goes over. 
 
-For this guide, you will install the 'jessie' distribution of Debian. 
+For this guide, you will install the 'jessie' distribution of Debian. I recommend the 2GB size (max) just to have enough room to install everything comfortably and have ~1GB of space free. However, installation on an SD Card (32GB max) is also possible.
+
+## OctoPrint Installation
+
+Once you have finished installing Debian Kit (and checked out the "[Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit)" page, finished installing your DE, added a new user, and logged in remotely, you can now install OctoPrint. I followed [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian) and the process was extremely smooth. 
+
+Make sure to install it _in your home directory_, otherwise OctoPrint will complain about running as root and refuse to run.
+
+
+***
+
+## `mjpg-streamer` Setup
+
+Alright, this one should be a little tricky. To my knowledge, it's extremely hard to get the in-built cameras (front facing or rear) running though this method. (There's a french Debian discussion board that tried it, but no luck). So, this section will concern running a USB webcam, through a hub. 
+
+Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*` **with only an OTG cable or hub attached**. You are looking for the differences of when you see the 
+
