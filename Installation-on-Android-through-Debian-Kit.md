@@ -51,11 +51,10 @@ Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*`
 
 **Example of readouts without webcam attached**
 
-![](http://imgur.com/izU4khz.png)
 
 **Example of readouts with webcam attached**
 
-![](http://imgur.com/J5UHC8X.png)
+
 
 The sample `mjpg-streamer` arguements should look something like:
 
