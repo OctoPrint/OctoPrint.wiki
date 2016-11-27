@@ -32,6 +32,7 @@ Afterwards, run `apt-get update && apt-get upgrade && apt-get install andromize 
 If you get "initctl: Unable to connect to Upstart: Failed to connect to socket /com/ubuntu/upstart: Connection Refused", run these:
 
 `sudo dpkg-divert --local --rename --add /sbin/initctl`
+
 `ln -s /bin/true /sbin/initctl`
 
 
@@ -82,27 +83,27 @@ Run `sudo apt-get --reinstall dbus avahi-daemon`
 
 To completely restart XRDP/TightVNC:
 
-> `./bootdeb`
+> ./bootdeb
 >
-> `service xrdp stop`
+> service xrdp stop
 >
-> `xrdp -kill`
+> xrdp -kill
 >
-> `vncserver kill :1`
+> vncserver kill :1
 >
-> `vncserver kill :2`
+> vncserver kill :2
 >
-> `rm -f /var/run/xrdp/*.pid`
+> rm -f /var/run/xrdp/*.pid
 >
-> `rm -f /root/.vnc/*.log`
+> rm -f /root/.vnc/*.log
 >
-> `rm -f /tmp/.X1-lock`
+> rm -f /tmp/.X1-lock
 >
-> `rm -f /tmp/.X11-unix/X1`
+> rm -f /tmp/.X11-unix/X1
 >
-> `vncserver`
+> vncserver
 >
-> `service xrdp start`
+> service xrdp start
 
 Or Just reinstall it.
 
