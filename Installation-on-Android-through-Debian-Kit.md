@@ -4,7 +4,7 @@ Table of Contents!
 
 [Installation Guide](https://github.com/foosel/OctoPrint/wiki/Installation-on-Android-through-Debian-Kit) (This page!)
 
-[Workarounds and Troubleshooting](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit)
+[Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit)
 
 ### Notices, Disclaimers and Tips:
 
@@ -25,9 +25,11 @@ Table of Contents!
 
 ###[This page](http://sven-ola.commando.de/repo/debian-kit-en.html) goes over everything you'll need to do to get started.
 
+Here is the repository for the files: http://sven-ola.commando.de/repo/
+
 Note: the guide is a bit outdated; the `debian-kit-1-6-testing.shar` file allows you to install much newer distributions than the guide goes over. 
 
-For this guide, you will install the 'jessie' distribution of Debian. I recommend the 2GB size (max) just to have enough room to install everything comfortably and have ~1GB of space free. However, installation on an SD Card (32GB max) is also possible.
+For this guide, you will install the `jessie` distribution of Debian. I recommend the 2GB size (max) just to have enough room to install everything comfortably and have ~1GB of space free. However, installation on an SD Card (32GB max) is also possible.
 
 If anything goes screwey during the installation (which I know it will...), Google and the [Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) page are your friends.
 
