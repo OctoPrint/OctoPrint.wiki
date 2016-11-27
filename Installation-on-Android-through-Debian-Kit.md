@@ -25,14 +25,14 @@ Table of Contents!
 
 For this guide, you will install the 'jessie' distribution of Debian. I recommend the 2GB size (max) just to have enough room to install everything comfortably and have ~1GB of space free. However, installation on an SD Card (32GB max) is also possible.
 
-If anything goes screwey during the installation (which I know it will...), Google and the ["Known Issues"](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) page are your friends
+If anything goes screwey during the installation (which I know it will...), Google and the [Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) page are your friends.
 
 ## OctoPrint Installation
 
 **What you'll see after Debian Kit installation**
 ![](https://i.imgur.com/BkZqTUM.png)
 
-Once you have finished installing Debian Kit (and checked out the "[Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit)" page, finished installing your DE, added a new user, and logged in remotely, you can now install OctoPrint. I followed [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian) and the process was extremely smooth. 
+Once you have finished installing Debian Kit (and checked out the [Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) page, finished installing your DE, added a new user, and logged in remotely, you can now install OctoPrint. I followed [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian) and the process was extremely smooth. 
 
 Make sure to install it _in your home directory_, otherwise OctoPrint will complain about running as root and refuse to run.
 
@@ -53,4 +53,4 @@ Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*`
 
 ![](http://imgur.com/J5UHC8X.png)
 
-
+The sample `mjpg-streamer` arguements should look something like 
