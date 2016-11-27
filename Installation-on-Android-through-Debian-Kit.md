@@ -65,4 +65,4 @@ Howver, the sample configuration will _not_ suit us. So, using the /dev/video* d
 
 `./mjpg_streamer -i "./input_uvc.so -d /dev/video3 -r 640x480 -f 30 -q 85" -o "./output_http.so"`.
 
-This is just standard config for any UVC MJPG webcam, streaming at 480p 30fps at 85% quality. For a more comprehensive list of tweaks, workarounds, and for other arguments, see the [Webcams Known To Work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work) page.
+This is just standard config for any UVC MJPG webcam, streaming at 480p 30fps at 85% quality. For a more comprehensive list of tweaks, workarounds, and for other arguments, see the [Webcams Known To Work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work) and the [MJPG-Streamer configuration](https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration) page.
