@@ -38,5 +38,13 @@ Make sure to install it _in your home directory_, otherwise OctoPrint will compl
 
 Alright, this one should be a little tricky. To my knowledge, it's extremely hard to get the in-built cameras (front facing or rear) running though this method. (There's a french Debian discussion board that tried it, but no luck). So, this section will concern running a USB webcam, through a hub. 
 
-Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*` **with only an OTG cable or hub attached**. You are looking for the differences of when you see the 
+Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*` **with only an OTG cable or hub attached**. You are looking for the differences of when you plug in a webcam.
+
+**Example of readouts without webcam attached**
+
+![](http://imgur.com/izU4khz.png)
+
+**Example of readouts without webcam attached**
+
+![](http://imgur.com/J5UHC8X.png)
 
