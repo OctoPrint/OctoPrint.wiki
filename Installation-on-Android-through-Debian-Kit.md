@@ -45,9 +45,20 @@ Make sure to install it _in your home directory_, otherwise OctoPrint will compl
 
 ***
 
+## Webcam Setup (IP Webcam)
+
+You're gonna need to download something like [IP Webcam](https://play.google.com/store/apps/details?id=com.pas.webcam) to run as an app in Android. Then you would just substitute the stream IP address into your config.yaml instead of using mjpg-streamer.
+
+However, this comes with some very obvious cons. 
+
+1. Lower powered phones tend to turn into potatos after a while (read: you literally can't open some types of apps), so this would be kinda risky, as one of the first things to be pushed out of memory would likely be this. 
+2. This takes up much more CPU usage than `mjpg-streamer`. And more memory. If you care about resources (again, with a low-powered device), you can experiment with this, but I would recommend an external webcam for best results.
+
+Since I feel like people would value their camera access, I wouldn't really recommend method this unless you have a moderately powerful phone.
+
 ## `mjpg-streamer` Setup
 
-Alright, this one should be a little tricky. To my knowledge, it's extremely hard to get the in-built cameras (front facing or rear) running though this method. (There's a french Debian discussion board that tried it, but no luck). So, this section will concern running a USB webcam, through a hub. 
+Alright, this one should be a little easier. To my knowledge, it's extremely hard to get the in-built cameras (front facing or rear) running though this method. (There's a french Debian discussion board that tried it, but no luck). So, this section will concern running a USB webcam, through a hub. 
 
 Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*` **with only an OTG cable or hub attached**. You are looking for the differences of when you plug in a webcam.
 
