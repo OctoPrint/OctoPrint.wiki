@@ -4,9 +4,9 @@ These are the known workarounds and troubleshooting steps for installing OctoPri
 
 For the full table of contents:
 
-[Installation Guide]
+[Installation Guide](https://github.com/foosel/OctoPrint/wiki/Installation-on-Android-through-Debian-Kit)
 
-[Workarounds and Troubleshooting] (This page!)
+[Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) (This page!)
 
 ***
 
