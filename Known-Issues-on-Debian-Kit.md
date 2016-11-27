@@ -8,10 +8,11 @@ For the full table of contents:
 
 [Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) (This page!)
 
+
+If Google and the installation pages can't help you, **PM me on [reddit](https://www.reddit.com/message/compose?to=tbladykas&subject=OctoPrint%20on%20Android)**.
+
+
 ***
-
-
-
 
 
 
