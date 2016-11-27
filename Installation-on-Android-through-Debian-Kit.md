@@ -53,4 +53,12 @@ Once you remote in to your Debian installation, run `lsusb` and `ls /dev/video*`
 
 ![](http://imgur.com/J5UHC8X.png)
 
-The sample `mjpg-streamer` arguements should look something like 
+The sample `mjpg-streamer` arguements should look something like:
+
+`./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"`.
+
+Howver, the sample configuration will _not_ suit us. So, using the /dev/video* device we found earlier, we will modify the argument to look something like this: 
+
+`./mjpg_streamer -i "./input_uvc.so -d /dev/video3 -r 640x480 -f 30 -q 85" -o "./output_http.so"`.
+
+This is just standard config for any UVC MJPG webcam, streaming at 480p 30fps at 85% quality. For a more comprehensive list of tweaks, workarounds, and for other arguments, see the [Webcams Known To Work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work) page.
