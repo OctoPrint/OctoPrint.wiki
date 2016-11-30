@@ -556,6 +556,8 @@ After that, the update/branch switch instructions from above should a) work with
 As of OctoPi version 0.12.0 the method of which you setup the Wireless LAN has changed, now all you have to do is edit ``octopi-network.txt`` in the boot folder of the SD card from your computer or laptop.
 You can read about the full process in the [OctoPi README](https://github.com/guysoft/OctoPi#how-to-use-it)
 
+**MacOS users:** If you use Textedit to edit ``octopi-network.txt`` make sure to use plain text format and disable smart quotes in ``Textedit > Preferences``, otherwise textedit will use none-compatible characters.
+
 ### How can I change the webcam resolution on OctoPi?
 
 See [How can I change mjpg-streamer parameters on OctoPi?](#how-can-i-change-mjpg-streamer-parameters-on-octopi).
@@ -643,4 +645,3 @@ frontend public
 ```
 
 You'll need to change the 80 in `bind *:80` if you want to change the http port, and the 443 in `bind 0.0.0.0:443 ssl crt /etc/ssl/snakeoil.pem` if you want to change the https port. After a reboot, haproxy should then listen on the new port. Note that that means it will ONLY listen on those ports - you'll need to provide the new port when accessing your OctoPi instance from inside of your network now!
-
