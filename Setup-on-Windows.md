@@ -41,7 +41,7 @@ To install OctoPrint from source under Windows, you'll need to do the following:
    ```
    cd C:\OctoPrint
    virtualenv venv
-   venv\Scripts\activate.bat```
+   venv\Scripts\activate.bat
    ```
 
    That will looks like this (prompt and output included, do not copy-paste this!):
