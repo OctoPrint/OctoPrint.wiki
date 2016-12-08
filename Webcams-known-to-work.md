@@ -20,7 +20,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 |
  GEMBIRD (cheap chinese cam id via lsusb) |camera_usb_options="-y -r 640x480 -f 15"| [gzcwnk]| 13-may-2016 do not change any other setting except for /boot/octopi.txt|
 | Hercules Twist webcam | | nwalkner | Tested on Raspberry Pi standard settings |
-| HP HD2300 | | https://github.com/c4sfer | Tested on Raspberry Pi standard settings |
+| HP HD2300 | | [c4sfer](https://github.com/c4sfer) | Tested on Raspberry Pi standard settings |
 | Kodak S101 Webcam (Jeilin Technology Corp)| "./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -y f 15 -r 320x240" -o "./output_http.so -n -w /usr/local/www"."|[morriscode](https://github.com/morriscode)| Tested on Raspberry Pi|
 | Logilink UA0072a | Simply add the line `camera_usb_options="-r 640x480 -f 30 -y"` to `/boot/octopi.txt` | [raffaCH](https://github.com/raffaCH) | Tested on Raspberry Pi |
 | Logitech Quickcam E3500 | "-r 320x240 -f 35" | [foosel](https://github.com/foosel) | Tested on Raspberry Pi |
