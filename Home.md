@@ -31,6 +31,7 @@ Assorted Guides
 * [Reverse proxy configuration examples] (https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)
 * [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
 * [Using Release Channels](https://github.com/foosel/OctoPrint/wiki/Using-Release-Channels)
+* [OctoPrint and Ngrok](https://github.com/foosel/OctoPrint/wiki/OctoPrint-and-Ngrok)
 
 Addons
 ------
