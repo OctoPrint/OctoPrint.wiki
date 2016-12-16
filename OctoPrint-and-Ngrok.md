@@ -26,7 +26,7 @@ It will then unzip.
 
 5. Type `ls` to LIST the files.  You should see the zip file (in red) and a program (in green) called ngrok as well as the various octoprint folders (in blue).
 
-![Using ls](https://flic.kr/p/QdHH3Q)
+[image to come]
 
 6. Type rm [zip file name] to delete the zip file now we have unzipped it, so at the time of writing:
 
@@ -38,7 +38,7 @@ It will then unzip.
 
 and you should see a page similar to this:
 
-![ngrok has started](https://flic.kr/p/QdHH2s)
+[image to come]
 
 great it works!  Now `control+c` to quit.
 
@@ -65,7 +65,7 @@ This gives nano (a text editor) super user security privilage, allowing us to ed
 
 It should look like this:
 
-![rc.local script](https://flic.kr/p/NZADbj)
+[image to come]
 
 `control+x` to exit, y to save, enter to keep the file name.
 
