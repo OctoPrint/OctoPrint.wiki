@@ -4,7 +4,7 @@ So you want to be able to access octoprint from the internet when you are away f
 
 Ngrok is a service you can run on your PI that like dynamic DNS exposes local host to a web address.  There is a free account, which gives a different address each time or you can pay for an account which includes the ability to reserve an address for your account only.
 
-Some basic assumptions - you are using a raspberry pi for octoprint, which you installed using the octopi image Guy Sheffer looks after.  You have set up the octoprint UAC (user access control) with a secure usename and password.  You have already logged into your router and forwarded port 80 to the ip address of your octoprint setup.
+Some basic assumptions - you are using a raspberry pi for octoprint, which you installed using the octopi image Guy Sheffer looks after.  You have set up the octoprint UAC (user access control) with a secure usename and password.  
 
 # Installation
 
