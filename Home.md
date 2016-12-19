@@ -77,6 +77,8 @@ Language Packs
 
 Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint#creating-a-language-pack) here!
 
+[french pack for 1.3.0](http://213.245.227.149:180/openupload/www/index.php?action=d&step=3)
+
 Compatibility
 -------------
 
