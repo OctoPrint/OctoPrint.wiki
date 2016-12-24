@@ -16,10 +16,10 @@ or
 ```
 Install:
 ```bash
-    cd OctoPrint
-    virtualenv venv
-    virtualenv -p /usr/bin/python2 venv
-    ./venv/bin/python setup.py install
+    $ cd OctoPrint
+    $ virtualenv venv
+    $ virtualenv -p /usr/bin/python2 venv
+    $ ./venv/bin/python setup.py install
 ```
 You may need to add the your user to the ***uucp*** so that the user can access the serial ports, reboot will be necessary:
 ```bash
