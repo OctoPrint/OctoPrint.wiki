@@ -175,6 +175,11 @@ Tested and works
    * Serial connection is 250000 Kbp/s
    * Uses Marlin firmware
 
+* [Monoprice Select Mini 3D] (http://www.monoprice.com/product?p_id=15365)
+   * Tested by [Ulmeck] (https://github.com/ulmeck)
+   * Serial connection is 250000 Kbp/s
+   * Closed hardware and firmware, but Marlin compatible (mostly)
+
 Needs a plugin to work
 ----------------------
 
