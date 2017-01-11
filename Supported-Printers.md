@@ -180,6 +180,10 @@ Tested and works
    * Serial connection is 250000 Kbp/s
    * Closed hardware and firmware, but Marlin compatible (mostly)
 
+* [Monoprice Maker Select (v2.0)] (http://www.monoprice.com/product?p_id=13860)
+   * Tested by [naschorr] (https://github.com/naschorr) using OctoPrint 1.3.0 (OctoPi version) on a Raspberry Pi B+ at 11520 baud
+   * The printer itself is running the stock Maker Select firmware (Repetier based?)
+
 Needs a plugin to work
 ----------------------
 
