@@ -390,7 +390,7 @@ I'm using the following configuration in `/etc/haproxy/haproxy.cfg`, for further
             timeout server  15min
 
     frontend public
-            bind *:80
+            bind :::80 v4v6
             use_backend webcam if { path_beg /webcam/ }
             default_backend octoprint
 
