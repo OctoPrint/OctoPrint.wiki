@@ -266,6 +266,26 @@ In any case this is only recommended for debugging purposes during setup, runnin
 
 ***
 
+mjpegstreamer does not allow to bind to a specific interface to limit the accessibility to localhost only. If you want your octoprint instance to be reachable from the internet you need to block access to port 8080 from all sources except localhost if you don't want the whole world to see your webcam image.
+
+To do this simply add iptables rules like this:
+
+    sudo /sbin/iptables -A INPUT -p tcp -i wlan0 ! -s 127.0.0.1 --dport 8080 -j DROP    # for ipv4
+    sudo /sbin/ip6tables -A INPUT -p tcp -i wlan0 ! -s ::1 --dport 8080 -j DROP         # for ipv6
+
+Replace the interface with eth1, if you happen to use ethernet.
+
+To make them persistenst, they need to be saved. In order to be restored at boot time, the easiest way is to install iptables-persist:
+
+    sudo apt-get install iptables-persist
+
+The only thing left to do now, is save the rules you have added:
+
+    sudo /sbin/ip6tables-save > /etc/iptables/rules.v6
+    sudo /sbin/iptables-save > /etc/iptables/rules.v4
+
+***
+
 Touch UI
 --------
 Touch UI is a plugin that provides an interface for touch screens, e.G. mobile phones or the small 3,5 inch LCDs you can connect to the pi's GPIO pins.
