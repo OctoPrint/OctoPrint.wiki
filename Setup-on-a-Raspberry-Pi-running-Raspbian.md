@@ -266,6 +266,26 @@ In any case this is only recommended for debugging purposes during setup, runnin
 
 ***
 
+Touch UI
+--------
+Touch UI is a plugin that provides an interface for touch screens, e.G. mobile phones or the small 3,5 inch LCDs you can connect to the pi's GPIO pins.
+
+Install the plugin using the plugin manager in the octoprint settings. If you want to use is for a local LCD, you need to setup epiphany to start automatically. To do so, first install xautomation to send the keypress for fullscreen later and the epiphany browser if it is not already installed:
+
+    sudo apt-get install epiphany-browser xautomation
+
+Next, create a file `startTouchUI.sh` in ~/ and add:
+
+    epiphany-browser http://127.0.0.1:5000 --display=:0 &
+    sleep 10s;
+    xte "key F11" -x:0
+
+Make it executable: `chmod +x startTouchUI.sh` and add the following to ~/.config/lxsession/LXDE-pi/autostart
+
+    @/home/pi/startTouchUI.sh
+
+This will launch the mobile webinterface on startup and put it into fullscreen mode.
+
 Automatic start up
 ------------------
 
