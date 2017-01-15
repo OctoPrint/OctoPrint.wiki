@@ -273,7 +273,7 @@ To do this simply add iptables rules like this:
     sudo /sbin/iptables -A INPUT -p tcp -i wlan0 ! -s 127.0.0.1 --dport 8080 -j DROP    # for ipv4
     sudo /sbin/ip6tables -A INPUT -p tcp -i wlan0 ! -s ::1 --dport 8080 -j DROP         # for ipv6
 
-Replace the interface with eth1, if you happen to use ethernet.
+Replace the interface with eth0, if you happen to use ethernet.
 
 To make them persistenst, they need to be saved. In order to be restored at boot time, the easiest way is to install iptables-persist:
 
