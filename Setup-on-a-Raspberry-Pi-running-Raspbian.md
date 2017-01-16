@@ -348,13 +348,9 @@ After restarting and reloading OctoPrint, this should add a System menu to the t
 
 ---
 
-**Note**: If you disabled Raspbian's default behaviour of allowing the `pi` user passwordless sudo for every command, you'll need to explicitly allow the `pi` user passwordless sudo access to the `/sbin/shutdown` program for the above to work. You'll have to add a `sudo` rule by following these steps:
+**Note**: If you disabled Raspbian's default behaviour of allowing the `pi` user passwordless sudo for every command, you'll need to explicitly allow the `pi` user passwordless sudo access to the `/sbin/shutdown` program for the above to work. You'll have to add a `sudo` rule by creating a file `/etc/sudoers.d/octoprint-shutdown` (as root) with the following contents:
 
-    pi@raspberrypi ~ $ sudo -s
-    root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
     pi ALL=NOPASSWD: /sbin/shutdown
-
-Then hit Ctrl+D twice to first exit the cat command and then the root shell.
 
 ---
 
