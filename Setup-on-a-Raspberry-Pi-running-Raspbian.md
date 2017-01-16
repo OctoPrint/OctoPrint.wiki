@@ -50,11 +50,11 @@ You should then be able to start the OctoPrint server:
 
 ### Updating & Switching Branches
 
-***
+---
 
 **Note:** These instructions do **not** apply to OctoPi! Please take a look at the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ) on how to [update](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)/[switch branches](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image) on OctoPi.
 
-***
+---
 
 In order to update your installation to the current status from the repository, perform the following commands:
 
@@ -94,11 +94,11 @@ If you want to switch back to an older stable release on the `master` branch, e.
 
 Same goes for arbitrary commits or tags on any branch (just leave out the `git checkout master` line in that case and substitute `<old_version>` with the commit or tag).
 
-----
+---
 
 **Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last two lines with ``python setup.py clean`` and ``sudo python setup.py install``.
 
-----
+---
 
 The stable branch is `master`, the development branch is `devel`, feature branches vary depending on the current development focus.
 
@@ -135,13 +135,15 @@ For some webcams (including the PS3 Eye) you'll need to force the YUV mode by us
 
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
+Please be aware that YUV mode will put additional strain on your Raspi's CPU which will then lower its performance, possibly up to the point of causing printing issues. If your camera requires the `-y` parameter to function, consider replacing it with one that doesn't.
+
 ----
 
 **Note:** If your webcam requires switching to YUV mode in order to work at all, it is strongly recommended to instead use a webcam that natively supports MJPG. For YUV cameras mjpg_streamer will need to transcode all data from the camera to MJPG on your Raspberry Pi, which will put a lot of strain on its CPU (YUV mode at around 30-40% vs MJPG mode at around 1-2%). This MIGHT negatively influence print quality, so better get yourself a cheap MJPG compatible webcam. See [this wiki page](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work) for a compatibility list and steer clear of cams that require `-y` to work.
 
 ----
 
-If you want to use the official RaspberryPi Camera Module you need to run
+**Note**: If you want to use the official RaspberryPi Camera Module you need to run
 
     ./mjpg_streamer -i "./input_raspicam.so -fps 5" -o "./output_http.so" 
 
@@ -156,7 +158,7 @@ Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add
 
 Restart the OctoPrint server, _clear the cache on your browser_ and reload the OctoPrint page. You should now see the stream from the webcam in the "Control" tab, and a "Timelapse" tab with options.
 
-***
+----
 
 If you want to be able to start and stop mjpeg-streamer from within OctoPrint, put the following in /home/pi/scripts/webcam:
 
@@ -256,17 +258,17 @@ Then, in the system: actions: section of /home/pi/.octoprint/config.yaml put the
      name: Stop video stream
 ```
 
-***
+---
 
-If you want to view the stream directly on your Pi, please be aware that Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow, but it still might be useful for testing or aiming the camera: 
+**Note:** If you want to view the stream directly on your Pi, please be aware that Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow, but it still might be useful for testing or aiming the camera: 
 
     sudo apt-get install chromium-browser
 
 In any case this is only recommended for debugging purposes during setup, running a graphical user interface on the Pi will put a lot of unnecessary load on the CPU which might negatively influence print results.
 
-***
+---
 
-mjpegstreamer does not allow to bind to a specific interface to limit the accessibility to localhost only. If you want your octoprint instance to be reachable from the internet you need to block access to port 8080 from all sources except localhost if you don't want the whole world to see your webcam image.
+**Note**: mjpegstreamer does not allow to bind to a specific interface to limit the accessibility to localhost only. If you want your octoprint instance to be reachable from the internet you need to block access to port 8080 from all sources except localhost if you don't want the whole world to see your webcam image.
 
 To do this simply add iptables rules like this:
 
@@ -284,10 +286,11 @@ The only thing left to do now, is save the rules you have added:
     sudo /sbin/ip6tables-save > /etc/iptables/rules.v6
     sudo /sbin/iptables-save > /etc/iptables/rules.v4
 
-***
+---
 
 Touch UI
 --------
+
 Touch UI is a plugin that provides an interface for touch screens, e.G. mobile phones or the small 3,5 inch LCDs you can connect to the pi's GPIO pins.
 
 Install the plugin using the plugin manager in the octoprint settings. If you want to use is for a local LCD, you need to setup epiphany to start automatically. To do so, first install xautomation to send the keypress for fullscreen later and the epiphany browser if it is not already installed:
@@ -328,15 +331,6 @@ This will also allow you to start/stop/restart the OctoPrint daemon via
 System commands
 ---------------
 
-If you want to be able to shutdown and restart your Pi via the webinterface, you'll first have to add a `sudo` rule
-for the system user OctoPrint is running under (for me that's the default user `pi`):
-
-    pi@raspberrypi ~ $ sudo -s
-    root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
-    pi ALL=NOPASSWD: /sbin/shutdown
-
-Then hit Ctrl+D twice to first exit the cat command and then the root shell.
-
 Add the following lines to your `~/.octoprint/config.yaml` (if it doesn't exist yet just create it). NB: spaces are significant in this file -- a misplaced space here will stop Octoprint from running:
 
     system:
@@ -351,6 +345,18 @@ Add the following lines to your `~/.octoprint/config.yaml` (if it doesn't exist 
         confirm: You are about to reboot the system
 
 After restarting and reloading OctoPrint, this should add a System menu to the top right where you'll find the two commands. Both are configured to show you a confirmation message before being executed (the `confirm` part) so that you'll hopefully not shutdown or reboot your Pi accidentally.
+
+---
+
+**Note**: If you disabled Raspbian's default behaviour of allowing the `pi` user passwordless sudo for every command, you'll need to explicitly allow the `pi` user passwordless sudo access to the `/sbin/shutdown` program for the above to work. You'll have to add a `sudo` rule by following these steps:
+
+    pi@raspberrypi ~ $ sudo -s
+    root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
+    pi ALL=NOPASSWD: /sbin/shutdown
+
+Then hit Ctrl+D twice to first exit the cat command and then the root shell.
+
+---
 
 Make everything accessible on port 80
 -------------------------------------
