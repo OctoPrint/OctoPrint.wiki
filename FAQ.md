@@ -24,6 +24,7 @@
     * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
     * [I'm using the Edge browser from Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
     * [OctoPrint is telling my printer to do wrong things](#octoprint-is-telling-my-printer-to-do-wrong-things)
+    * [OctoPrint won't cancel when my printer is heating up!](#octoprint-wont-cancel-when-my-printer-is-heating-up)
     * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-password-how-can-i-reset-it)
 
   * **When your printer is running the Marlin firmware...**
@@ -280,6 +281,14 @@ OctoPrint does not send move commands on its own. It only sends move commands th
 #### OctoPrint crashed my printer's head into the bed!
 
 OctoPrint expects your firmware to take care of not driving the nozzle through the print bed when it sends it a home command - that is the job of your firmware. Make sure your endstops are wired correctly and that your firmware doesn't ignore them or the software endstops.
+
+### OctoPrint won't cancel when my printer is heating up!
+
+You have to thank your firmware for that. Once your firmware is told to heatup to some temperature via `M109` or `M190`, it basically enters a blocked state in which it is impossible to tell it to stop and return control via the serial interface. It pretty much puts its fingers in its ears and goes "lalala" until the requested target temperature is reached.
+
+Newer versions of the Marlin mainline version support a special command for canceling heatups (`M108`). Support for that throughout the thousands of firmware forks out there is way too limited yet though to rely on it being supported, and blindly sending it to a firmware version that doesn't support it might lead to unexpected behaviour.
+
+tldr; This has technical reasons and cannot be changed currently.
 
 ### I forgot my OctoPrint password, how can I reset it?
 
