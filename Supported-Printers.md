@@ -184,6 +184,12 @@ Tested and works
    * Tested by [naschorr] (https://github.com/naschorr) using OctoPrint 1.3.0 (OctoPi version) on a Raspberry Pi B+ at 11520 baud
    * The printer itself is running the stock Maker Select firmware (Repetier based?)
 
+* [Robo 3D R1 Plus](http://bit.ly/2jCSUDh)
+   * Tested by [Erutan409](https://github.com/erutan409)
+   * Serial connection 250000 baud
+   * Marlin firmware
+   * [Wikipedia reference](http://bit.ly/2jCG1sw)
+
 Needs a plugin to work
 ----------------------
 
