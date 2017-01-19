@@ -25,6 +25,7 @@
     * [I'm using the Edge browser from Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
     * [OctoPrint is telling my printer to do wrong things](#octoprint-is-telling-my-printer-to-do-wrong-things)
     * [OctoPrint won't cancel when my printer is heating up!](#octoprint-wont-cancel-when-my-printer-is-heating-up)
+    * [My SD prints get interrupted when I connect to my printer from OctoPrint!](#my-sd-prints-get-interrupted-when-i-connect-to-my-printer-from-octoprint)
     * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-password-how-can-i-reset-it)
 
   * **When your printer is running the Marlin firmware...**
@@ -284,11 +285,17 @@ OctoPrint expects your firmware to take care of not driving the nozzle through t
 
 ### OctoPrint won't cancel when my printer is heating up!
 
-You have to thank your firmware for that. Once your firmware is told to heatup to some temperature via `M109` or `M190`, it basically enters a blocked state in which it is impossible to tell it to stop and return control via the serial interface. It pretty much puts its fingers in its ears and goes "lalala" until the requested target temperature is reached.
+You have to thank your firmware for that. Once your firmware is told to heatup to some temperature via `M109` or `M190`, it basically enters a blocked state in which it is impossible to tell it to stop and return control via the serial interface. It pretty much puts its fingers in its ears and goes "lalala" until the requested target temperature is reached. If you hit "Cancel" in OctoPrint during that phase, OctoPrint will no longer continue sending any commands from your selected GCODE file to the printer, but it has to wait for the firmware to become responsive again before it can do anything.
 
 Newer versions of the Marlin mainline version support a special command for canceling heatups (`M108`). Support for that throughout the thousands of firmware forks out there is way too limited yet though to rely on it being supported, and blindly sending it to a firmware version that doesn't support it might lead to unexpected behaviour.
 
-tldr; This has technical reasons and cannot be changed currently.
+tldr; This has technical reasons and cannot be changed currently. If you are in a hurry, try disconnecting and then reconnecting - on a lot of printers that will reset it and stop the heatup.
+
+### My SD prints get interrupted when I connect to my printer from OctoPrint!
+
+Your printer has a controller board that resets on a new connection via the serial interface. A lot of them if not the majority do. There's nothing OctoPrint can do about that, it's a "feature" of your printer's hardware.
+
+Since OctoPrint can't query the printer status without connecting to it, it also can't warn you about that before you hit connect (and displaying a warning every time you hit connect would be incredibly annoying to the majority of users who don't run SD prints outside of OctoPrint's control).
 
 ### I forgot my OctoPrint password, how can I reset it?
 
