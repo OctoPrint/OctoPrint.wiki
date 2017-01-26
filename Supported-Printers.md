@@ -190,6 +190,12 @@ Tested and works
    * Marlin firmware
    * [Wikipedia reference](http://bit.ly/2jCG1sw)
 
+* Anet A6 (Stock Firmware)
+  * [Armbian](https://www.armbian.com/) on a [NanoPI NEO](http://nanopi.io/nanopi-neo.html)
+  * OctoPrint Version 1.3.0.post1+g1014712 (master branch)
+  * Autodetect of serial device did not work, /dev/ttyUSB0 works at 115200 baud 
+  * ([MarcProe](https://github.com/MarcProe))
+
 Needs a plugin to work
 ----------------------
 
