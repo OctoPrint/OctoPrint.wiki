@@ -40,7 +40,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C310 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi Zero, VGA@10fps ~15% CPU, HD@25fps ~35% CPU, HD@30 ~50% - [benhowes](https://github.com/benhowes), [ryanturner](http://github.com/ryanturner), [quixotic120](https://github.com/quixotic120)
 | Logitech Webcam C500 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi - [mattgolt](https://github.com/mattgolt)
 | Logitech Webcam C525 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [R1p2u](https://github.com/R1p2u), [weeheavy](https://github.com/weeheavy)
-| Logitech Webcam C615 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi - [gmit2](https://github.com/gmit2)
+| Logitech Webcam C615 | 046d:082c | `-r 1280x720 -f 30` | Tested on Raspberry Pi 3 - [rezin8](https://github.com/rezin8)
 | Logitech 1080p Webcam Pro C910 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [alexncus] (https://github.com/alexncus)
 | Logitech 720p Webcam C209 on a Raspberry Pi | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi; focus stuck at ~ 300mm - [eovnu87435ds](https://github.com/eovnu87435ds)
 | Logitech Webcam C920 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [ryanturner](http://github.com/ryanturner)
