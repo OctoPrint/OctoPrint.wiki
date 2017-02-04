@@ -41,3 +41,4 @@
 Add yours if you do this and it works.
 * Samsung Galaxy S4 - jakevossen5
 * ZTE Speed - anoldguy
+* HTC M7 - lfried-ndd
