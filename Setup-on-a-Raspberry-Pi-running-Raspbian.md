@@ -248,11 +248,11 @@ If you want different camera options put them in /boot/octopi.txt.
 Then, in the system: actions: section of /home/pi/.octoprint/config.yaml put the following:
 
 ``` yaml
-   - action: streamon
+   - name: streamon
      command: /home/pi/scripts/webcam start
      confirm: false
      name: Start video stream
-   - action: streamoff
+   - name: streamoff
      command: /home/pi/scripts/webcam stop
      confirm: false
      name: Stop video stream
