@@ -1,6 +1,6 @@
 ### Basic setup
 
-For the basic package you'll need Python 2.7 (`pacman -Sy python2`). OctoPrint's dependencies will be installed by the `setup.py` script:
+For the basic package you'll need Python 2.7, VirtualEnv, and Gcc (`pacman -Sy python2 python2-virtualenv gcc`). OctoPrint's dependencies will be installed by the `setup.py` script:
 ```bash
     $ cd ~
 ```
