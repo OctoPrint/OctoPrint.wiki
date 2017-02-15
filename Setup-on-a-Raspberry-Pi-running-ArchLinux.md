@@ -34,7 +34,7 @@ You should then be able to start the OctoPrint server:
 
 Create a service:
 ```bash
-    $ nano etc/systemd/system/octo.service
+    $ nano /etc/systemd/system/octo.service
 ```
 Add to the file:
 ```bash
