@@ -8,15 +8,16 @@ Nearly all printers come with no power switch included. In any case getting up f
 
 ## What you need:
 * Raspberry Pi with Octoprint already installed
-* a relay board ([Amazon](http://www.amazon.com/SainSmart-4-Channel-Relay-Module-Arduino/dp/B0057OC5O8) or  [DealExtreme](http://dx.com/s/relay+board) for example)
+* a relay board ([Amazon](http://www.amazon.com/SainSmart-4-Channel-Relay-Module-Arduino/dp/B0057OC5O8) or  [DealExtreme](http://dx.com/s/relay+board) for example) - make sure it supports the currents you are planning to switch with it!
 * a 3D-printer (of course...)
 
 The rest of this tutorial assumes that you bought the one from Amazon, as this is the one I have...
 
-## Wiring:
+## Wiring
+
 **Always double-check your wiring. Never do wiring with the machine plugged in.**
 
-### To the RPI:
+### RPi
 
 Lets first take a look at the GPIO-Pins:
 
@@ -33,13 +34,19 @@ The 6-pin-header is to be connected as follows:
 * connect VCC to the other 5V pin
 * connect IN1-IN4 to the remaining pins
 
-### To the printer:
+### Printer power supply
 
-Cut **one** of the two wires coming from your printers power supply. Bare the resulting ends a little, twist, solder and screw into the designated relay (look this up if it's not obvious).
+Cut **one** of the two wires coming into your printer's power supply. Bare the resulting ends a little, twist, solder and screw into the designated relay (look this up if it's not obvious).
 
 (As an aside I would suggest to cut the live cable (normally Brown in the EU/UK) and switch that one. I was always told that would be safer and is how a wall switch works.)
 
-## Configuring OctoPrint:
+## Configuring OctoPrint
+
+### Easiest way
+
+Install the [PSU Control Plugin](https://github.com/kantlivelong/OctoPrint-PSUControl) via OctoPrint's built-in Plugin Manager (Settings > Plugin Manager > Get More...) and configure it according to your setup.
+
+### Manual way
 
 [This RPi-Wiki side](http://elinux.org/Rpi_Low-level_peripherals) describes all about using the GPIO. From my experience it is the easiest to install WiringPi ([instructions are here](https://projects.drogon.net/raspberry-pi/wiringpi/download-and-install/)) and use its commands.
 
@@ -60,7 +67,7 @@ In our case we only need "gpio -g mode xx out/in". For example (in your config.y
 
 ----
 
-## Alternative solution
+#### Alternative solution
 
 If you have a computer PSU. A cheaper solution (probably) is to have one of the GPIO pins pull PS_ON (green wire on the ATX connector) low. I do this with an NPN transistor: The base is connected to the GPIO pin on the Raspberry Pi in series with a resistor (in my case 5kΩ, but it of course depends on what kind of transistor you are using). The collector is connected to PS_ON, and the emitter is connected to ground on the ATX (any black wire). The RPI and PSU need to have a common ground reference. By having a USB cable connect to the printer electronics, in my case Printrboard, they automatically share ground (maybe not an optimal solution, but it works fine for me!).
 
@@ -81,7 +88,9 @@ In /etc/init.d/octoprint, add the following at line 77, before **RETVAL="$?"**
 
 Where "18" is the GPIO pin you're using. 
 
-Next, add to ~/.octoprint/config.yaml, in the system>actions section:
+Next, use the [PSU Control Plugin](https://github.com/kantlivelong/OctoPrint-PSUControl) mentioned above.
+
+*Alternatively* add to ~/.octoprint/config.yaml, in the system>actions section:
 
     system:
       actions:
