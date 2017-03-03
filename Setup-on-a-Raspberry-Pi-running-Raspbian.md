@@ -299,6 +299,19 @@ Install the plugin using the plugin manager in the octoprint settings. If you wa
 
 Next, create a file `startTouchUI.sh` in ~/ and add:
 
+    #!/bin/bash
+
+    function check_octoprint {
+      pgrep -n octoprint > /dev/null
+      return $?
+    }
+
+    until check_octoprint
+    do
+      sleep 5
+    done
+
+    sleep 5s
     epiphany-browser http://127.0.0.1:5000 --display=:0 &
     sleep 10s;
     xte "key F11" -x:0
