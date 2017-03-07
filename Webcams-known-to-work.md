@@ -45,6 +45,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech 1080p Webcam Pro C910 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [alexncus] (https://github.com/alexncus)
 | Logitech 720p Webcam C209 on a Raspberry Pi | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi; focus stuck at ~ 300mm - [eovnu87435ds](https://github.com/eovnu87435ds)
 | Logitech Webcam C920 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [ryanturner](http://github.com/ryanturner)
+| Logitech Webcam C930 |  | `-r 1920x1080 -f 10` | Tested on Raspberry Pi 3 - [grumpytechie](https://github.com/grumpytechie)
 | Microsoft Lifecam Cinema | 045e: | `-r VGA -f 10` | sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270 - [foosel](https://github.com/foosel)
 | Microsoft LifeCam Cinema | 045e: | `-r HD -f 20` | Tested on CubieBoard2 1280x720 @ 10-15fps - [chron0](https://github.com/chron0)
 | Microsoft Lifecam HD-3000 | 045e: | `-r HD -f 20` | Wade Hovind, can't get it to work - [byteborg](https://github.com/byteborg), tested and restart the Rpi. - neurohide
