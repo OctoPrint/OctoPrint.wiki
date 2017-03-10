@@ -341,6 +341,10 @@ This will also allow you to start/stop/restart the OctoPrint daemon via
 
     sudo service octoprint {start|stop|restart}
 
+If you also want autostart of the webcam you need to add the following line to `/etc/rc.local` (Just make sure to put it above the line that reads `exit 0`).
+
+    /home/pi/scripts/webcam start
+
 System commands
 ---------------
 
