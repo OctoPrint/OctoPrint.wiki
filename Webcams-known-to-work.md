@@ -69,7 +69,8 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Trust Trino 720P | | `-r VGA -f 10` | Tested on OctoPi - [LangBalthazar](https://github.com/LangBalthazar)
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
 | Z-Star Venus | 0ac8:3420 | `-r VGA -f 30 -y` | <img src="http://www.dhresource.com/albu_201686569_00-1.0x0/gsou-t21-pc-webcam-built-in-microphone-pc.jpg" alt="Gsou Webcam" width="75px;"/>
-| Z-Star Vega | 0ac8:c302 | `-r VGA -f 30` | 
+| Z-Star Vega | 0ac8:c302 | `-r VGA -f 30` |
+| Suyin Corp. Acer CrystalEye Webcam | 064e:d101 | Tested on Arch Linux on Raspberry Pi while running Octoprint <img src="http://i.imgur.com/vGb4srs.jpg" alt="Gsou Webcam" width="75px;"/> | 
 
 The Raspberry Pi Camera
 * `./mjpg_streamer -i "input_raspicam.so $camera_usb_options" -o "output_http.so -w ./www"`
