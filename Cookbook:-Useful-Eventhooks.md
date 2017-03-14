@@ -12,27 +12,17 @@ You'll need to install `youtube-upload` first. Assuming you are on a Pi, this ca
     cd youtube-upload-0.7.3
     sudo python setup.py install
 
+After that, you'll need to add the following event subscription to `events.subscriptions` in your `config.yaml`
 
-After that, you'll need to add the following event subscription to `events > subscriptions` in your `config.yaml`
-
-    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
-        --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and 
-        recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
-      event: MovieDone
-      type: system
+    events:
+      subscription:
+        - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
+            --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and 
+            recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
+          event: MovieDone
+          type: system
 
 Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
-
-----
-
-Version for OctoPrint versions less than 1.1.0 to add to `events > systemCommandTrigger > subscriptions`:
-
-    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
-        --title="Timelapse: %(filename)s" --description="Timelapse of %(filename)s, printed and 
-        recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "%(data)s"'
-      event: MovieDone
-
-----
 
 ## Send an email incl. a snapshot of the printed object upon print completion
 
