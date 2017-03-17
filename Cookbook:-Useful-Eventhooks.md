@@ -15,7 +15,7 @@ You'll need to install `youtube-upload` first. Assuming you are on a Pi, this ca
 After that, you'll need to add the following event subscription to `events.subscriptions` in your `config.yaml`
 
     events:
-      subscription:
+      subscriptions:
         - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
             --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and 
             recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
