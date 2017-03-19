@@ -55,7 +55,7 @@ In our case we only need "gpio -g mode xx out/in". For example (in your config.y
     system:
       actions:
       - action: printer off
-        command: gpio mode 7 in
+        command: gpio -g mode 7 in
         confirm: You are about to turn off the printer.
         name: Turn off printer
 
