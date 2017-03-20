@@ -1,6 +1,6 @@
 While OctoPrint's intended use case is to be run on low-powered embedded devices with Linux, it is being developed under Windows 7 and 10 and therefore also compatible to that.
 
-## Installing OctoPrint
+## Installing Python, Git and OctoPrint
 
 To install OctoPrint from source under Windows, you'll need to do the following:
 
@@ -126,7 +126,11 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 
 9. Open a new tab or window in your browser and enter `http://localhost:5000`. You should now be looking at your OctoPrint web interface. If you want to access it from another computer on your local network, substitute `localhost` for your PC's IP, e.g. `http://192.168.1.3:5000`.
 
-Congratulations, you now have a running OctoPrint setup. If you want to stop OctoPrint, hit Ctrl+C in the command prompt window or simply close it.
+Congratulations, you now have a running OctoPrint setup! 
+
+To start your OctoPrint server, open a command prompt and run `C:\OctoPrint\venv\Scripts\octoprint.exe serve`. If you want to stop OctoPrint, hit Ctrl+C in the command prompt window or simply close it.
+
+## Optional: Creating a shortcut
 
 For easier starting of your OctoPrint server in the future you might want to create a shortcut on your desktop or somewhere else you'll easily find again, pointing to `C:\OctoPrint\venv\Scripts\octoprint.exe --serve`: 
 
