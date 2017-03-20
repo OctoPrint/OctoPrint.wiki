@@ -11,10 +11,7 @@ There are two RC release channels because OctoPrint is actually developed on two
   * Maintenance release candidates will be derived from the ``maintenance`` branch, so basically the branch dedicated to    
     moving the current stable releases forward. You can expect "small" releases here, usually consisting of fixes and 
     improvements. They are tagged on the ``rc/maintenance`` branch.
-  * Devel release candidates are not available yet, but once the first release candidate of what is going to be    
-    1.3.0 is tagged, this is where you'll find it. You can expect larger changes here, especially a lot of new and changed
-    features and - at the very beginning - potentially less stable versions for the one or other specific use case than 
-    what you are used to. They are tagged on the ``rc/devel`` branch.
+  * Devel release candidates will be derived from the ``devel`` branch, so basically the branch dedicated to developing the next major release. You can expect larger changes here, especially a lot of new and changed features and - at the very beginning - potentially less stable versions for the one or other specific use case than what you are used to. They are tagged on the ``rc/devel`` branch. This channel will usually only see release candidates when we get close to the next major release - until you see announcements about this showing up on the [OctoBlog](http://octoprint.org/blog/) or social media ([Twitter](https://twitter.com/OctoPrint3D), [G+](https://plus.google.com/+OctoprintOrg/posts) or [Facebook](https://facebook.com/OctoPrint)) you probably should rather stick to the "Maintenance RCs" release channel.
 
 You'll be able to freely switch between release channels right from OctoPrint's UI, and OctoPrint will take care of 
 everything necessary to up/downgrade in the background.
