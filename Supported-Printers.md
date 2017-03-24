@@ -175,6 +175,10 @@ Tested and works
    * Serial connection is 250000 Kbp/s
    * Uses Marlin firmware
 
+* [Monoprice Maker Select Plus] (https://www.monoprice.com/product?p_id=15711)
+   * Tested by [Jedashford](https://github.com/Jedashford) using OctoPrint 1.3.2 running raspberry pi B+
+   * Serial connection is 11520 baud (wouldn't work on 250000)
+
 * [Monoprice Select Mini 3D] (http://www.monoprice.com/product?p_id=15365)
    * Tested by [Ulmeck] (https://github.com/ulmeck)
    * Serial connection is 250000 Kbp/s
