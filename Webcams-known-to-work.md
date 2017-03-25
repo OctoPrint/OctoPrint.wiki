@@ -80,6 +80,7 @@ Playstation Eye
 * I used the settings above; nothing else seemed to work.  The -y made the big difference. - triestelaporte
 * (13th May 2016) Confirming above settings camera_usb_options="-y -q 75 -f 1" with Pi 3, Octoprint Version 1.2.11 (master branch) - gzcwnk
 * (14th August 2016) Had to edit the variable in /root/bin/webcamd instead of /boot/octopi.txt config changes to work, with Pi 3, Octoprint Version 1.2.10 (master branch) - BigRamen
+* This camera does not support MJPG natively, so consumes 100% cpu (of one core) on my Raspberry Pi, 24/7. It never overheated or crashed my RPi, but was still a concern. I switched to the Logitech C270 and it uses no CPU. - JustinHoMi
 
 [Other compatible cameras](http://elinux.org/RPi_USB_Webcams)
 
