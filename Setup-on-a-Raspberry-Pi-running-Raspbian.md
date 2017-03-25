@@ -33,7 +33,7 @@ For the basic package you'll need Python 2.7 (should be installed by default) an
     sudo apt-get install python-pip python-dev python-setuptools python-virtualenv git libyaml-dev build-essential
     git clone --depth 1 https://github.com/foosel/OctoPrint.git
     cd OctoPrint
-    virtualenv venv
+    python -m virtualenv venv
     ./venv/bin/pip install pip --upgrade
     ./venv/bin/python setup.py install
     mkdir ~/.octoprint
