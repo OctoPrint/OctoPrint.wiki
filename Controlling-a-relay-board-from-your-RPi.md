@@ -28,6 +28,7 @@ For this project we will need the 8 top pins.
 Remove the jumper from the relay board, the two pins are connected as follows:
 * connect JD-VDD to one of the 5V pins on the Pi 
 * connect VDD to  3.3V (these two power the relays)
+
 (edit:luke)note:the amazon board(linked above) has JD-VCC and VCC on the jumper pins(VCC being the same rail as on the other header). These instructions state to connect VDD(VCC here) to 3.3V and the other VCC to 5V. This would not be good for the pi as they are shorted together. Going to try to connect VCC to 3.3v and JD-VCC to 5V. will update after verification.
 
 The 6-pin-header is to be connected as follows:
