@@ -23,7 +23,8 @@ Lets first take a look at the GPIO-Pins:
 
 ![RPi GPIO](http://elinux.org/images/2/2a/GPIOs.png)
 
-[GPIO for RPI3](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
+If you need more info on the GPIO pinout, check here:
+[RPI-3 B GPIO pinout article](https://www.element14.com/community/docs/DOC-78315/l/raspberry-pi-gpio-explained)
 
 For this project we will need the 8 top pins.
 
