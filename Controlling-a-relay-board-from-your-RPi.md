@@ -22,6 +22,7 @@ The rest of this tutorial assumes that you bought the one from Amazon, as this i
 Lets first take a look at the GPIO-Pins:
 
 ![RPi GPIO](http://elinux.org/images/2/2a/GPIOs.png)
+[GPIO for RPI3](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
 
 For this project we will need the 8 top pins.
 
