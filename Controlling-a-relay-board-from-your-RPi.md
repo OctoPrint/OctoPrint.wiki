@@ -28,9 +28,13 @@ If you need more info on the GPIO pinout, check here:
 
 For this project we will need the 8 top pins(physical location pin 1-8).
 
+
+
 Remove the 2 pin (JD-VCC to VCC) jumper from the relay board, then connect two pins as follows:
 * connect JD-VCC to one of the 5V pins on the Pi (pin 2 or 4 on GPIO header)(this powers the relays)
 * connect VCC to RPI 3.3V (pin 1 on GPIO header)(this powers the optocouplers)
+
+
 
 The 6-pin-header is to be connected as follows:
 * connect GND to Ground (surprise ;D)
