@@ -26,24 +26,33 @@ Lets first take a look at the GPIO-Pins:
 If you need more info on the GPIO pinout, check here:
 [RPI-3 B GPIO pinout article](https://www.element14.com/community/docs/DOC-78315/l/raspberry-pi-gpio-explained)
 
-For this project we will need the 8 top pins.
+For this project we will need the 8 top pins(physical location pin 1-8).
 
-Remove the jumper from the relay board, the two pins are connected as follows:
-* connect JD-VDD to one of the 5V pins on the Pi 
-* connect VDD to  3.3V (these two power the relays)
-
-(edit:luke)note:the amazon board(linked above) has JD-VCC and VCC on the jumper pins(VCC being the same rail as on the other header). These instructions state to connect VDD(VCC here) to 3.3V and the other VCC to 5V. This would not be good for the pi as they are shorted together. Going to try to connect VCC to 3.3v and JD-VCC to 5V. will update after verification.
+Remove the 2 pin (JD-VCC to VCC) jumper from the relay board, then connect two pins as follows:
+* connect JD-VCC to one of the 5V pins on the Pi (pin 2 or 4 on GPIO header)(this powers the relays)
+* connect VCC to RPI 3.3V (pin 1 on GPIO header)(this powers the optocouplers)
 
 The 6-pin-header is to be connected as follows:
 * connect GND to Ground (surprise ;D)
-* connect VCC to the other 5V pin
 * connect IN1-IN4 to the remaining pins
+* leave VCC unconnected or connect it to the 2 pin header's VCC(pin 1 on GPIO header)(they are the same trace)
+
+# modify the relay board(if needed)
+
+You can drive the Opto-coupled boards with the 3v3 I/O of the RPi.
+In most cases they have a 1000ohm resistor and LED in series with the LED part of the opto-coupler.
+ 
+You simply add another 1k resistor across the existing one, and they'll happily drive from the 3v3 RPi i/o pins.
+You'll need both 5v (for the relays) and 3v3 for the channel drive as these boards are active low 
+(ie you make IN1 LOW to turn on the relay)
+
+![relay board modification](https://www.element14.com/community/servlet/JiveServlet/showImage/2-208880-341237/DSC_2026+%28Small%29.JPG)
 
 ### Printer power supply
 
-Cut **one** of the two wires coming into your printer's power supply. Bare the resulting ends a little, twist, solder and screw into the designated relay (look this up if it's not obvious).
+Cut **one** of the two wires coming into your printer's power supply. Bare the resulting ends a little, twist and screw into the designated relay (look this up if it's not obvious).
 
-(As an aside I would suggest to cut the live cable (normally Brown in the EU/UK) and switch that one. I was always told that would be safer and is how a wall switch works.)
+(As an aside I would suggest to cut the live cable (normally Brown in the EU/UK and White in US) and switch that with the relay. I was always told that would be safer and is how a wall switch works.)
 
 ## Configuring OctoPrint
 
