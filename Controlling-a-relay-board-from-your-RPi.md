@@ -41,7 +41,7 @@ The 6-pin-header is to be connected as follows:
 * connect IN1-IN4 to the remaining pins
 * leave VCC unconnected or connect it to the 2 pin header's VCC(pin 1 on GPIO header)(they are the same trace)
 
-### Modify the relay board to run off of RPI 3.3V GPIO pins
+### Modify the 5V relay board to run off of RPI 3.3V GPIO pins (sainsmart 5V relay from amazon)
 
 You can drive the Opto-coupled boards with the 3v3 I/O of the RPi.
 In most cases they have a 1000ohm resistor and LED in series with the LED part of the opto-coupler.
