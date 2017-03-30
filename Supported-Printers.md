@@ -200,6 +200,11 @@ Tested and works
   * Autodetect of serial device did not work, /dev/ttyUSB0 works at 115200 baud 
   * ([MarcProe](https://github.com/MarcProe))
 
+* Anet A8 (Stock Firmware)
+  * Tested by [Nefalas](https://github.com/Nefalas)
+  * OctoPrint Version 1.3.2
+  * /dev/ttyUSB0 at 115200 baud
+
 Needs a plugin to work
 ----------------------
 
