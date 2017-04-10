@@ -27,6 +27,7 @@
     * [OctoPrint won't cancel when my printer is heating up!](#octoprint-wont-cancel-when-my-printer-is-heating-up)
     * [My SD prints get interrupted when I connect to my printer from OctoPrint!](#my-sd-prints-get-interrupted-when-i-connect-to-my-printer-from-octoprint)
     * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-password-how-can-i-reset-it)
+    * [OctoPrint randomly loses connection to the printer with a "SerialException"](#octoprint-randomly-loses-connection-to-the-printer-with-a-serialexception)
 
   * **When your printer is running the Marlin firmware...**
 
@@ -325,6 +326,18 @@ If you have multiple users configured which you don't want to lose, you have two
    * open the backed up version of ``users.yaml`` in a text editor, locate your user account therein and replace all its lines with those you just copied from the newly created ``users.yaml``
    * delete the newly created ``users.yaml`` and rename your backup version - now modified with your new credentials - into ``users.yaml`` again, e.g. ``mv ~/.octoprint/users.yaml.bck ~/.octoprint.users.yaml``
    * restart OctoPrint, you should then be able to login with your new password
+
+### OctoPrint randomly loses connection to the printer with a "SerialException"
+
+A "SerialException" like e.g. `device reports readiness to read but returned no data` indicates that something a layer beneath OctoPrint broke and the connection to your printer was lost due to that. There's nothing OctoPrint can do about this - as already said the issue happens beneath OctoPrint. It's basically like someone pulled the rug from beneath its feet. 
+
+The most common reasons for this are:
+
+  * You are running OctoPrint on a Raspberry Pi but have not powered said Pi from a good power supply: The Pi is notoriously sensitive with regards to its power supply, and there are a lot of power supplies on the market that don't stand up to this. Make sure your power supply does provide continuous 5V of voltage and at least 2.5A of current/3A for a Pi3. Things like cellphone or tablet chargers or cheap PSUs might claim they do but don't actually, causing your Pi to brownout. A lot of users have reported random disconnect and also other communication issues to go away once they used a different power supply with their Pis, ensuring them to no longer brownout. Monitor the *red* LED on your Pi, it should *not* be flickering. If it does, swap your power supply. See also the discussion in [this issue](https://github.com/foosel/OctoPrint/issues/1603).
+  * You are trying to access your printer's serial connection from another process than OctoPrint at the same time: Don't. Identify the process in question and stop it. OctoPrint can't reliably talk to a printer when half its messages go to another process. Serial ports do not magically multiplex, you can only connect with OctoPrint OR something else.
+  * Your printer's USB cable came loose: Make sure your cable is firmly attached to both your printer and the system you are running OctoPrint on. Ensure no spouses, children or pets are capable of accidentally changing this when you are not in the vicinity.
+  * Your printer's USB cable has some internal breakage: Test if the disconnect can be triggered by wiggling the cable. If so, something inside your cable is broken. Swap the cable.
+  * Your printer's USB cable is not properly shielded and/or too long and/or running next to your printer's motor or heater wiring: Use a properly shielded USB cable with a ferrite bead on the ends (those black heavy cylinder things), as short and possible and not routed next to your printer's motor or heater wiring.
 
 ----
 
