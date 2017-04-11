@@ -59,23 +59,23 @@ Then startup OctoPrint (`octoprint`) and take a look at your translation results
 
 Alternatively you can select that locale in OctoPrint's "Appearance" settings or your user's Usersettings.
 
-### Transifex integration
+## Transifex integration for local installations
 
 You should take a look at the [Transifex client](http://docs.transifex.com/developer/client/) which integrates wonderfully with a fresh OctoPrint git checkout. You can install it via `pip`:
 
     pip install transifex-client
 
-Then (from your OctoPrint source directory) initialize the client:
+After that all `tx` commands should work (see `tx --help` or [the online help](http://docs.transifex.com/developer/client/) for how to use it).
 
-    tx init
-
-After that all `tx` commands will work (see `tx --help` or [the online help](http://docs.transifex.com/developer/client/) for how to use it).
+#### Retrieving translations
 
 To pull the current translation of the locale you wish to translate, do
 
     tx pull -l <locale>
 
-Then edit your translation files either in your favourite text editor or with something like Poedit. Check if everything looks good. If yes, push your changes:
+#### Uploading translations
+
+Edit your translation files either in your favourite text editor or with something like Poedit. [Check if everything looks good](#checking-your-translation). If yes, push your changes:
 
     tx push -l <locale>
 
