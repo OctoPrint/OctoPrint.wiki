@@ -66,6 +66,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | SuperEyes Handheld Microscope B005 | | `-r VGA -y` | Adjustable zoom/focus, can be used as basic webcam (long distance/focus) or <3um resolution precise microscope for X/Y positioning (short distance/focus). - [mirage335] (https://github.com/mirage335)
 | Sweex WC066 | | `-r SVGA -f 15` | Tested on Octopi - [Stefan73] (https://github.com/Stefan73)
 | Tevion MD 85872 | 0ac8:3420| `-r VGA -f 30` | Tested on Octopi 1.3.0 [wlma]; same chip as Z-Star Venus
+| TeckNet C016 | 058f:3841 | `-r VGA -f 1 -y` | Tested on Octopi 1.3.2 - [micdenny](https://github.com/micdenny)
 | Trust Spotlight | 0c45:62c0 | `-r VGA -f 1 -y` | Tested on Octopi
 | Trust Trino 720P | | `-r VGA -f 10` | Tested on OctoPi - [LangBalthazar](https://github.com/LangBalthazar)
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
