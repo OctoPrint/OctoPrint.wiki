@@ -236,7 +236,7 @@ Proper network security management is not OctoPrint's job, and adding security b
 
 Make sure the reverse proxy you are using for SSL termination is setting the ``X-Scheme`` header to ``https`` so OctoPrint knows it is being accessed through HTTPS and not HTTP and knows to generate the correct URLs.
 
-Example: If you've set up your reverse proxy to serve OctoPrit on its address under ``https://<your server>`` you'll need to make it set the header ``X-Scheme: https`` in its requests to OctoPrint.
+Example: If you've set up your reverse proxy to serve OctoPrint on its address under ``https://<your server>`` you'll need to make it set the header ``X-Scheme: https`` in its requests to OctoPrint.
 
 There are [examples on the wiki](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples) on how to set everything up correctly. Alternatively, you can force OctoPrint to always assume HTTPS by [editing the configuration file](https://github.com/foosel/OctoPrint/wiki/Configuration#server).
 
