@@ -43,3 +43,4 @@ Add yours if you do this and it works.
 * ZTE Speed - anoldguy
 * HTC M7 - lfried-ndd
 * SONY Xperia Z3 Compact (D5803) - magiske
+* Samsung Galaxy S7 - magiske
