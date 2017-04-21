@@ -7,13 +7,13 @@ If you find typing `sudo` for each command annoying, become root more permanentl
 On Debian-based distros, this would be:
 ```bash
 apt update
-apt-get install python-pip python-dev python-setuptools python-virtualenv git libyaml-dev build-essential nginx
+apt-get install python-pip python-dev python-setuptools python-virtualenv git libyaml-dev build-essential libjpeg8-dev imagemagick libav-tools libv4l-dev cmake nginx
 ```
 Note: Depending on your distribution, you could get any newer or older version of the stable or mainline branch of Nginx. Add the appropriate repository [from their wiki](https://www.nginx.com/resources/wiki/start/topics/tutorials/install/#official-debian-ubuntu-packages) to install the latest mainline or stable.
 On OpenSUSE:
 ```bash
 zypper refresh
-zypper in python-pip python-setuptools python-virtualenv git libyaml nginx
+zypper in python-pip python-setuptools python-virtualenv git libyaml libjpeg8-devel imagemagick libav-tools libv4l-devel cmake nginx
 zypper in -t pattern devel_C_C++ devel_python
 ```
 
@@ -46,6 +46,10 @@ Then exit back to root:
 ```bash
 exit
 ```
+
+## Camera
+Ironically, the easiest and most reliable way to install MJPEG-Streamer on is to use the Pi version:
+
 
 ## Services
 OctoPrint should start at boot 
