@@ -21,6 +21,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Generic Endoscope eBay | 1908:2311 | `-r VGA -y` | Johnny Lindén
 | Generic GEMBIRD | | `-r 320x200 -f 15 -y` `-r VGA -f 15 -y` | change `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"` in /scripts/webcamdaemon - [Carsten3P](http://github.com/Carsten3P),  (19-2-2016) - [Paco](http://github.com/JupaCreations), (13-may-2016) - gzcwnk
 | Generic IP Camera | | | Access directly using external IP address and port into the stream url (e.g `http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480`) - [LocalSpice](https://github.com/LocalSpice)
+| Genius WideCam F100 | | `-r 1280x720 -f 30` | Tested on OctoPi w/ OctoPrint 1.3.2 and RPI 1 Model B, both via direct connection and via powered USB hub. [kroko](https://github.com/kroko)
 | Gigaware - 25-496 (1.3MP) | | `-r VGA -f 10 -y` | [engunneer](https://github.com/engunneer)
 | Hama PC-Webcam "AC-150" | | `-r VGA -f 10 -y` | Tested on Raspberry Pi - [StefanBurger](https://github.com/StefanBurger)
 | Hercules Twist Webcam | | `-r VGA -f 10` | Tested on Raspberry Pi - nwalkner
