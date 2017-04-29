@@ -205,6 +205,13 @@ Tested and works
   * OctoPrint Version 1.3.2
   * /dev/ttyUSB0 at 115200 baud
 
+* [UltiBots D300VS](https://www.ultibots.com/d300vs-3d-printer-diy-kit/)
+   * Tested by [dookie2000ca](https://github.com/dookie2000ca)
+   * Serial Connection: 250000
+   * Firmware: RepRapFirmware for Duet WiFi 1.15e
+   * OctoPrint Version: 1.3.2 
+   * OctoPi Version: 0.14.0 Beta
+
 Needs a plugin to work
 ----------------------
 
