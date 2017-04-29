@@ -44,3 +44,4 @@ Add yours if you do this and it works.
 * HTC M7 - lfried-ndd
 * SONY Xperia Z3 Compact (D5803) - magiske
 * Samsung Galaxy S7 - magiske
+* Samsung Galaxy Ace S5830 - antigreen
