@@ -132,7 +132,7 @@ To start your OctoPrint server, open a command prompt and run `C:\OctoPrint\venv
 
 ## Optional: Creating a shortcut
 
-For easier starting of your OctoPrint server in the future you might want to create a shortcut on your desktop or somewhere else you'll easily find again, pointing to `C:\OctoPrint\venv\Scripts\octoprint.exe --serve`: 
+For easier starting of your OctoPrint server in the future you might want to create a shortcut on your desktop or somewhere else you'll easily find again, pointing to `C:\OctoPrint\venv\Scripts\octoprint.exe serve`: 
 
 ![Creating a shortcut for starting the server](http://i.imgur.com/ygISMRJ.png)
 
