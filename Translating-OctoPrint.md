@@ -104,4 +104,4 @@ If you are satisfied with your translation result, you can create a language pac
 
     python setup.py babel_pack --locale=<locale>
 
-This will create a ZIP file for you called `OctoPrint-i18n-<locale>-<timestamp>.zip` in the `translations` folder which can be installed by other OctoPrint users. A translation repository similar to the plugin repository will soon be made available to share these language packs, for now it is suggested to upload the file somewhere and announce its availability on the Mailinglist and the G+ Community so others will know about it.
+This will create a ZIP file for you called `OctoPrint-i18n-<locale>-<timestamp>.zip` in the `translations` folder which can be installed by other OctoPrint users. A translation repository similar to the plugin repository will soon be made available to share these language packs, for now it is suggested to upload the file somewhere and announce its availability on the Mailinglist and the G+ Community so others will know about it. Please also link it in [this section on the wiki start page](https://github.com/foosel/OctoPrint/wiki#language-packs)!
