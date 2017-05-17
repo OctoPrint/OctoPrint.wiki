@@ -28,6 +28,7 @@
     * [My SD prints get interrupted when I connect to my printer from OctoPrint!](#my-sd-prints-get-interrupted-when-i-connect-to-my-printer-from-octoprint)
     * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-password-how-can-i-reset-it)
     * [OctoPrint randomly loses connection to the printer with a "SerialException"](#octoprint-randomly-loses-connection-to-the-printer-with-a-serialexception)
+    * ["Upload to SD" takes too long!](#upload-to-sd-takes-too-long)
 
   * **When your printer is running the Marlin firmware...**
 
@@ -338,6 +339,14 @@ The most common reasons for this are:
   * Your printer's USB cable came loose: Make sure your cable is firmly attached to both your printer and the system you are running OctoPrint on. Ensure no spouses, children or pets are capable of accidentally changing this when you are not in the vicinity.
   * Your printer's USB cable has some internal breakage: Test if the disconnect can be triggered by wiggling the cable. If so, something inside your cable is broken. Swap the cable.
   * Your printer's USB cable is not properly shielded and/or too long and/or running next to your printer's motor or heater wiring: Use a properly shielded USB cable with a ferrite bead on the ends (those black heavy cylinder things), as short and possible and not routed next to your printer's motor or heater wiring.
+
+### "Upload to SD" takes too long!
+
+Yes, and this is sadly something OctoPrint won't be able to change. The only way to upload something to your printer's SD when it's connected to your printer is via the (low-bandwidth) serial connection, and in a way that requires each and every command sent to your printer to be acknowledged by it first with an `ok` before the next line can be sent. The file basically needs to be streamed to your printer the same way as if you were printing it (just with an additional command at the start that tells your printer to not print what follows but instead write it to its SD card).
+
+So if you need to upload files to your printer's SD, unplugging the SD and doing that directly on your PC via a card reader is usually the faster option.
+
+There might be additional options with WiFi-enabled SD cards (such as FlashAIR), but those usually need a patched firmware to work in printers, so this should be considered highly experimental and hence there's no supporting plugin for this yet.
 
 ----
 
