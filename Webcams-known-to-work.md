@@ -17,6 +17,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Digitech 720p (Jaycar QC3203) | | `-r VGA -f 30 -y` | Needed to disable webcamd and autorun script to get working. - [Flirtle](https://github.com/Flirtle)
 | EeePC 701 (DEF-299) | | `-q 90 -y` | Tested on OctoPi - [jmceara](https://github.com/jmceara)
 | ELP-USBFHD01M-L28 | 05a3:9230 | `-r HD -f 60` | Tested on RasPi2 - [dpcrook](https://github.com/dpcrook)
+| GearHead WC7500HD | 0c45:6340 | '-r HD -y' | Tested on RasPi3 - Octopi 1.3.2
 | Generic Endoscope Amazon | 090c:037c | `-q 75 -y` | also add device id to broken fps devices in octopi.txt - [tommmtom](https://github.com/tommmtom)
 | Generic Endoscope eBay | 1908:2311 | `-r VGA -y` | Johnny Lindén
 | Generic GEMBIRD | | `-r 320x200 -f 15 -y` `-r VGA -f 15 -y` | change `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"` in /scripts/webcamdaemon - [Carsten3P](http://github.com/Carsten3P),  (19-2-2016) - [Paco](http://github.com/JupaCreations), (13-may-2016) - gzcwnk
