@@ -58,6 +58,16 @@ Then execute with chmod +x ~/SmoothieUpload.sh
 
 When you config.yaml file... make the command: /home/pi/SmoothieUpload.sh
 
+Note: Now with Folder support in Octoprint, you can create a folder called SD and move all files in the SD folder to the SD card by changing the following line in SmoothieUpload.sh
+
+cp /home/pi/.octoprint/uploads/*.g* /media/Smoothie
+
+to 
+
+mv /home/pi/.octoprint/uploads/SD/*.g* /media/Smoothie
+
+This would allow you to keep some gcode files in Octoprint and move only the ones you want to the SD card. Also, this would ensure that files are not copied multiple times to the SD card (which would simply take a long time). This is specially useful for large gcode files with a lot of small moves - that may slow down the printer if streamed through Octoprint. 
+
 # Risky Method
 This is the method I originally used, which mounts the SD card automatically and uploads files directly to it by using it as OctoPrint's uploads folder. Slightly faster, and eliminates a button click, but it has two downsides. First, it means your server and your microcontroller both have access to the card at the same time, which could be dangerous (don't edit files while you're printing!), and second, it makes Octoprint a bit sluggish.
 
