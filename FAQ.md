@@ -303,7 +303,7 @@ Nonetheless, the following works for some boards:
 ```
 stty -F /dev/ttyACM0 -hupcl
 ```
-which will disable "the usual" CTS/DTR, etc -> RESET action
+which will disable "the usual" USB -> Serial -> CTS/DTR, etc -> RESET action
 
 ### I forgot my OctoPrint password, how can I reset it?
 
