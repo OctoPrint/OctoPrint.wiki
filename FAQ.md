@@ -299,6 +299,12 @@ Your printer has a controller board that resets on a new connection via the seri
 
 Since OctoPrint can't query the printer status without connecting to it, it also can't warn you about that before you hit connect (and displaying a warning every time you hit connect would be incredibly annoying to the majority of users who don't run SD prints outside of OctoPrint's control).
 
+Nonetheless, the following works for some boards:
+```
+stty -F /dev/ttyACM0 -hupcl
+```
+which will disable "the usual" CTS/DTR, etc -> RESET action
+
 ### I forgot my OctoPrint password, how can I reset it?
 
 You'll need to do this via the command line (e.g. by SSHing into your Pi or other machine that is running OctoPrint).
