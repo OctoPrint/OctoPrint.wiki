@@ -1,6 +1,6 @@
 ----
 
-**Note: You are playing around with mains voltage here. Errors can be fatal, so if you do not know exactly (!) what you are doing, you shouldn't be doing it!**
+**Note: You are playing around with mains voltage here. Errors can be fatal, so if you do not know exactly (!) what you are doing, you shouldn't be doing it! There are much easier and safer ways, for example sockets which are controllable over TCP/IP or 433MHz radio!**
 
 ----
 
