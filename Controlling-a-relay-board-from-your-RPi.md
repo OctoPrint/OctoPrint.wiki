@@ -56,7 +56,7 @@ You'll need both 5v (for the relays) and 3v3 for the channel drive as these boar
 
 Cut **one** of the two wires coming into your printer's power supply. Bare the resulting ends a little, twist and screw into the designated relay (look this up if it's not obvious).
 
-(As an aside I would suggest to cut the live cable (normally Brown in the EU/UK and White in US) and switch that with the relay. I was always told that would be safer and is how a wall switch works.)
+(As an aside I would suggest to cut the live/hot wire (normally Brown in the EU/UK and Black in the US) and switch that with the relay. I was always told that would be safer and is how a wall switch works.)
 
 ## Configuring OctoPrint
 
