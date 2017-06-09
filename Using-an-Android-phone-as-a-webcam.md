@@ -46,3 +46,4 @@ Add yours if you do this and it works.
 * Samsung Galaxy S7 - magiske
 * Samsung Galaxy Ace S5830 - antigreen
 * Nexus 6 - mparka
+* Samsung Galaxy A3 (old) - R0dri
