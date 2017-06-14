@@ -39,6 +39,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech QuickCam Ultra Vision SE | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [fractalclockwork](https://github.com/fractalclockwork)
 | Logitech Webcam C100 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [ModClovis] (https://github.com/modclovis)
 | Logitech Webcam C110 | 046d:0829 | `-q 75 -y` |  Tested on a Raspberry Pi - [rocket59](https://github.com/rocket59)
+| Logitech Webcam C110 | 046d:0829 | default |  Add `additional_brokenfps_usb_devices=("046d:0829")` to `/boot/octopi.txt`. Runs in MJPG mode, with no high CPU usage as if using `-y` option. Tested on a Raspberry Pi3 - [tfgcampos](https://github.com/tfgcampos)
 | Logitech Webcam C160 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [AndrewBC] (https://github.com/AndrewBCN)
 | Logitech Webcam C170 | 046d: | `-r 1024x760 -f 30` | Tested on Raspberry Pi. Runs in MJPG mode. - [Joske447] (https://github.com/Joske447), confirmed - ringsofdeath. Only 640x480. 
 | Logitech Webcam C210 | 046d:0819 | `-r VGA -f 10` | [Wabba2](https://github.com/Wabba2)
