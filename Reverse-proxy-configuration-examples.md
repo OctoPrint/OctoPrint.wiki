@@ -85,19 +85,16 @@ For Nginx the basic forwarding configuration is something like this:
         server {
             listen       80;
             server_name  localhost;
-       	    client_max_body_size 25M;
             
             location / {
-                proxy_pass http://octoprint/;
-                proxy_set_header Host $host:$server_port;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            }
-    
-            location /sockjs {
                 proxy_pass http://octoprint; # NO trailing slash here!
-                proxy_http_version 1.1; 
-                proxy_set_header Upgrade $http_upgrade;    
-                proxy_set_header Connection "upgrade";    
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection "upgrade";
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+               client_max_body_size 0;    
             }
 
             location /webcam/ {
