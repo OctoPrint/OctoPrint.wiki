@@ -2,27 +2,45 @@ This node's purpose is to collect useful [event hooks](http://docs.octoprint.org
 
 ## Automatically upload timelapses to YouTube
 
-Using [youtube-upload](https://code.google.com/p/youtube-upload/) and the `MovieDone` event hook it is possible to automatically upload finished timelapses to YouTube.
+Using [youtube-upload](https://github.com/tokland/youtube-upload) and the `MovieDone` event hook it is possible to automatically upload finished timelapses to YouTube.
 
-You'll need to install `youtube-upload` first. Assuming you are on a Pi, this can accomplished via
+You'll need to install the dependencies first
+Dependencies
 
-    sudo apt-get install python-gdata
-    wget http://youtube-upload.googlecode.com/files/youtube-upload-0.7.3.tgz   
-    tar xfz youtube-upload-0.7.3.tgz
-    cd youtube-upload-0.7.3
+- Python 2.6/2.7/3.x.
+- Packages: google-api-python-client, progressbar2 (optional).
+
+Check if your operating system provides those packages (check also those deb/rpm/mac files), otherwise install them with pip:
+
+    sudo pip install --upgrade google-api-python-client progressbar2
+
+Then you'll need to install `youtube-upload`. Assuming you are on a Pi, this can accomplished via
+
+    wget https://github.com/tokland/youtube-upload/archive/master.zip
+    unzip master.zip
+    cd youtube-upload-master
     sudo python setup.py install
+
+Latest version of youtube-upload uses OAuth2.0 to authentificate to youtube API, package includes a default ````client_secrets.json```` file. but if you plan to make a heavy use of the script, please [create and use your own OAuth 2.0 file](https://developers.google.com/youtube/registering_an_application), it's a free service. Steps:
+
+- Go to the Google console.
+- Create project.
+- Side menu: APIs & auth -> APIs
+- Top menu: Enabled API(s): Enable all Youtube APIs.
+- Side menu: APIs & auth -> Credentials.
+- Create a Client ID: Add credentials -> OAuth 2.0 Client ID -> Other -> Name: youtube-upload -> Create -> OK
+- Download JSON: Under the section "OAuth 2.0 client IDs". Save the file to your local system.
+- Use this JSON as your credentials file: --client-secrets=CLIENT_SECRETS
 
 After that, you'll need to add the following event subscription to `events.subscriptions` in your `config.yaml`
 
     events:
       subscriptions:
-        - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
-            --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and 
-            recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
+        - command: 'youtube-upload --client-secrets=my_client_secret.json --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and recorded via OctoPrint" --category="Science & Technology" --tags=OctoPrint "{movie}"'
           event: MovieDone
           type: system
 
-Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
+You may need to write the absolute path to the credential file. If you want to make your movie unlisted, add `--privacy unlisted` after the `tags`, if you want to make it private, add `--privacy private`.
 
 ## Send an email incl. a snapshot of the printed object upon print completion
 
