@@ -5,7 +5,6 @@ This node's purpose is to collect useful [event hooks](http://docs.octoprint.org
 Using [youtube-upload](https://github.com/tokland/youtube-upload) and the `MovieDone` event hook it is possible to automatically upload finished timelapses to YouTube.
 
 You'll need to install the dependencies first
-Dependencies
 
 - Python 2.6/2.7/3.x.
 - Packages: google-api-python-client, progressbar2 (optional).
