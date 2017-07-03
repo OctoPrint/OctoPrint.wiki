@@ -202,8 +202,9 @@ Tested and works
 
 * Anet A8 (Stock Firmware)
   * Tested by [Nefalas](https://github.com/Nefalas)
-  * OctoPrint Version 1.3.2
-  * /dev/ttyUSB0 at 115200 baud
+    * OctoPrint Version 1.3.2
+    * /dev/ttyUSB0 at 115200 baud
+  * tested by [cxt666](https://github.com/cxt666), Raspbian Jessie Lite with Octoprint 1.3.4, /dev/ttyUSB0 & 115200 baud
 
 * [UltiBots D300VS](https://www.ultibots.com/d300vs-3d-printer-diy-kit/)
    * Tested by [dookie2000ca](https://github.com/dookie2000ca)
