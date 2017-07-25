@@ -325,15 +325,17 @@ This will launch the mobile webinterface on startup and put it into fullscreen m
 Automatic start up
 ------------------
 
-Adjust the paths to your `octoprint` binary in both ~/OctoPrint/scripts/octoprint.init and ~/OctoPrint/scripts/octoprint.default. If you set it up in a virtualenv as described above make sure your `~/OctoPrint/scripts/octoprint.default` is modified like this and uncommented (without `#` at the start of the line):
-
-    DAEMON=/home/pi/OctoPrint/venv/bin/octoprint
-
-Copy the script files to their respective folders and make the init script executable:
+Copy the included init script files to their respective folders and make the init script executable:
 
     sudo cp ~/OctoPrint/scripts/octoprint.init /etc/init.d/octoprint
     sudo chmod +x /etc/init.d/octoprint
     sudo cp ~/OctoPrint/scripts/octoprint.default /etc/default/octoprint
+
+Adjust the paths to your `octoprint` binary in `/etc/default/octoprint`. If you set it up in a virtualenv as described above make sure your `/etc/default/octoprint` is modified like this:
+
+    DAEMON=/home/pi/OctoPrint/venv/bin/octoprint
+
+Note also the removed `#` at the start of the line, uncommenting it and making it effective!
 
 Then add the script to autostart using `sudo update-rc.d octoprint defaults`.
 
