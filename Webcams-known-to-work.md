@@ -12,7 +12,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Advent AWCAMHD15 | 0bda:58b0 | default | add device id to broken fps devices in octopi.txt - [grafster](https://github.com/grafster)
 | Creative Live! Cam Optia AF | 041e: | `-r VGA -f 10` | Tested on Raspberry Pi; 10-30fps - [daprice](https://github.com/daprice)
 | Creative Live! Cam Vista IM (VF0420) | 041e: | `-r VGA -f 10` | Tested on BeagleBone Black - [imrahil](https://github.com/imrahil)
-| Creative Live! Cam Sync HD (VF0770) | 041e:4095 | `-r HD -f 5` | Tested on Nexx WT3020 running OpenWRT - [sanchosk](https://github.com/sanchosk)
+| Creative Live! Cam Sync HD (VF0770) | 041e:4095 | `-r HD -f 5` | Tested on Nexx WT3020 running OpenWRT - [sanchosk](https://github.com/sanchosk) | 30fps works, too
 | Cubeternet "zoom f=3.85mm Megapixel" | 1e4e:0110 | `-r VGA -f 10 -y` | Try omitting `-f` - [tkoester](https://github.com/tkoester)
 | Digitech 720p (Jaycar QC3203) | | `-r VGA -f 30 -y` | Needed to disable webcamd and autorun script to get working. - [Flirtle](https://github.com/Flirtle)
 | EeePC 701 (DEF-299) | | `-q 90 -y` | Tested on OctoPi - [jmceara](https://github.com/jmceara)
