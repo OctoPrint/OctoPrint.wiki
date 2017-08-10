@@ -21,7 +21,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Generic Endoscope Amazon | 090c:037c | `-q 75 -y` | also add device id to broken fps devices in octopi.txt - [tommmtom](https://github.com/tommmtom)
 | Generic Endoscope eBay | 1908:2311 | `-r VGA -y` | Johnny Lindén
 | Chinese Endoscope 8mm | 038f:6001 | `-r HD -f 30` | Tested on Raspberry Pi 3 with OctoPi 0.13.0 - [michalzielanski](https://github.com/michalzielanski)
-| Generic GEMBIRD | | `-r 320x200 -f 15 -y` `-r VGA -f 15 -y` | change `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"` in /scripts/webcamdaemon - [Carsten3P](http://github.com/Carsten3P),  (19-2-2016) - [Paco](http://github.com/JupaCreations), (13-may-2016) - gzcwnk
+| Generic GEMBIRD | | `-r 320x200 -f 15 -y`<br>`-r VGA -f 15 -y` | change `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"` in /scripts/webcamdaemon - [Carsten3P](http://github.com/Carsten3P),  (19-2-2016) - [Paco](http://github.com/JupaCreations), (13-may-2016) - gzcwnk
 | Generic IP Camera | | | Access directly using external IP address and port into the stream url (e.g `http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480`) - [LocalSpice](https://github.com/LocalSpice)
 | Genius WideCam F100 |  0458:708c | `-r 1920x1080 -f 30` gives full 16:9 frame @30fps<br>`-r 1920x1080 -f 5 -y` gives full 16:9 frame @5fps<br>`-r 1280x720 -f 30` gives full 16:9 frame @30fps<br>`-r 1280x720 -f 8 -y` gives full 16:9 frame @8fps<br>`-r 800x600 -f 30` gives cropped 4:3 frame @30fps<br>`-r 800x600 -f 10 -y` gives cropped 4:3 frame @10fps<br>Lower resolutions `640x360` , `352x288`, `320x240`, `176x144`, `160x120` all operate at `-f 30` both for MJPG as well as YUYV format. | The wide FOV gives the ability to position camera at a super short distance. Note that cropped frames are very usable as the camera is so wide that full 16:9 frame will show surroundings if you place it in corner (120° FOV!), the printbed easily fits within 4:3 cropped area for this webcam.<br>Tested on OctoPi w/ OctoPrint 1.3.2 and Raspberry Pi 1 Model B, both via direct connection and via powered USB hub. [kroko](https://github.com/kroko)
 | Gigaware - 25-496 (1.3MP) | | `-r VGA -f 10 -y` | [engunneer](https://github.com/engunneer)
@@ -48,7 +48,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C500 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi - [mattgolt](https://github.com/mattgolt)
 | Logitech Webcam C525 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [R1p2u](https://github.com/R1p2u), [weeheavy](https://github.com/weeheavy)
 | Logitech Webcam C615 | 046d:082c | `-r 1280x720 -f 30` | Tested on Raspberry Pi 3 - [rezin8](https://github.com/rezin8)
-| Logitech Webcam C905 |  |  | Raspberry Pi2, just plugged it in and it worked [bwaslo]
+| Logitech Webcam C905 |  |default <br>`-r 800x600 -f 10`  | Raspberry Pi2, just plugged it in and it worked [bwaslo]<br> Tested on RPi3 [WaltmanBeta]
 | Logitech 1080p Webcam Pro C910 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [alexncus] (https://github.com/alexncus)
 | Logitech 720p Webcam C209 on a Raspberry Pi | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi; focus stuck at ~ 300mm - [eovnu87435ds](https://github.com/eovnu87435ds)
 | Logitech Webcam C920 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [ryanturner](http://github.com/ryanturner)
@@ -60,7 +60,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Microsoft Lifecam VX-2000 | 045e:0761 | `-r VGA -f 10` | Add additional_brokenfps_usb_devices=("046d:082b" "045e:0761") to /boot/octopi.txt - [jianC](https://github.com/jianC)
 | Microsoft Lifecam VX-3000 | 045e: | `-r VGA -f 10` | [cjmarzano](https://github.com/cjmarzano), please share your settings. VX-3000 does not work by default for me - [I-AM-EXFOLIATING](https://github.com/I-AM-EXFOLIATING)
 | Microsoft Lifecam VX-5000 | 045e: | `-r VGA` | Tested on RasPi2. Needed to remove -f parameter to get it working.
-| Microsoft Xbox360 Vision Camera | 045e: | `-r VGA -f 10` | Tested on OctoPi
+| Microsoft Xbox360 Vision Camera | 045e: | `-r VGA -f 10` <br> `-r 800x600 -f 15`| Tested on OctoPi<br> Tested on RPi3 [WaltmanBeta]
 | Mobius ActionCam | 0603:1002 | `-r VGA -f 10` | Add the USB ID `additional_brokenfps_usb_devices=("046d:082b" "0603:1002")` to /boot/octopi.txt, and remove `-f` in `camera_usb_options="-r VGA "` - [gweber] (https://github.com/gweber)
 | Philips SPC300NC | 0471: | `-r 352x288` | Tested on Ubuntu 13.10 - [superzerg](https://github.com/gluetolf)
 | Philips SPZ3000 | 0471: | `-f 20` | | Manuel
