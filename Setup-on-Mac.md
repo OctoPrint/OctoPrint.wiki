@@ -49,7 +49,7 @@ We utilize [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Pyt
 
   * `cd OctoPrint` – the folder created from the above `git clone`
   * `source venv/bin/activate`
-  * `octoprint`
+  * `octoprint serve`
 
 or
 
