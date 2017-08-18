@@ -52,3 +52,5 @@ Add yours if you do this and it works.
 * Samsung Galaxy Ace S5830 - antigreen
 * Nexus 6 - mparka
 * Samsung Galaxy A3 (old) - R0dri
+* Ulefone Power - D-e-k-k-i-a
+* HTC Desire C (With CyanogenMod 10) - D-e-k-k-i-a
