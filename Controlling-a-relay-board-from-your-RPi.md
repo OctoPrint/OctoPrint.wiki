@@ -52,6 +52,8 @@ You'll need both 5v (for the relays) and 3v3 for the channel drive as these boar
 
 ![relay board modification](https://www.element14.com/community/servlet/JiveServlet/showImage/2-208880-341237/DSC_2026+%28Small%29.JPG)
 
+(in the picture you can see 2 resistors added, the board has 4 relays, you need to add 1 resistor in each relay)
+
 ### Printer power supply
 
 Cut **one** of the two wires coming into your printer's power supply. Bare the resulting ends a little, twist and screw into the designated relay (look this up if it's not obvious).
