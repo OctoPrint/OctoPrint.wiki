@@ -6,7 +6,7 @@
 
 **2. Connect to the internet through your home wifi network and allow access from other computers on your home wifi**
 
-**3. Have external storage storage setup ([extroot](https://wiki.openwrt.org/doc/howto/extroot))**
+**3. Have external storage setup ([extroot](https://wiki.openwrt.org/doc/howto/extroot))**
 
 **You also need a build tree of [Chaos Calmer](https://github.com/openwrt/openwrt/tree/chaos_calmer) which has been compiled with python, libyaml, and python-yaml enabled. You don't have to be running the image this produced but you will need some files from the sources. Your platform needs to be supported by [gcc](https://github.com/openwrt/packages/tree/master/devel/gcc) on OpenWrt.**
 ***
