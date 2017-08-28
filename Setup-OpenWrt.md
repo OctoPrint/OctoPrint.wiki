@@ -106,7 +106,7 @@ target-mipsel_24kec+dsp_uClibc-0.9.33.2 will vary according to the cpu your Open
 
 It will take a few minutes to start up and then you should be able to connect to <your openwrt device's ip address>:5000 and get the OctoPrint webpage.
 
-12. Set up /etc/rc.local to start OctoPrint at startup, rc.local likely has only 4 lines of placeholder text but if there are any commands leave them in place and put these commands before the place holder text:
+12. Set up /etc/rc.local to start OctoPrint when you reboot, rc.local likely has only 4 lines of placeholder text but if there are any commands leave them in place and put these commands before the placeholder text:
 
 chown root:dialout /dev/ttyS1; chmod a+w /dev/ttyS1
 
