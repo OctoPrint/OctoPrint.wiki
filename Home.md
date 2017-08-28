@@ -24,7 +24,7 @@ Assorted Guides
 * [Setup on a BeagleBone Black running Debian](https://github.com/foosel/OctoPrint/wiki/Setup-BeagleBone-Black-Rev-C-(Jessie))
 * [Setup on a Cosino with Mega 2560 extension running Debian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Cosino-with-Mega-2560-extension-running-Debian)
 * [Setup on a PCDuino](http://foreglance.com/20150607/setup-3d-printer-server-octoprint-on-pcduino/) [external link]
-* [Setup on OpenWrt Chaos Calmer](https://github.com/foosel/OctoPrint/wiki/Setup-OpenWrt/) **[WIP]**
+* [Setup on OpenWrt Chaos Calmer](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-on-OpenWrt/) **[WIP]**
 * [Setup on Windows](https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows)
 * [Setup on Mac](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac)
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
