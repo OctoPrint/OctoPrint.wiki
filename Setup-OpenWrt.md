@@ -60,7 +60,7 @@ target-mipsel_24kec+dsp_uClibc-0.9.33.2 will vary according to the cpu your Open
 
 5. Logout of your ssh session to the OpenWrt platform as root and log back in as octoprint (use the password you set at the end of step 2)
 
-6. Download Octoprint and switch to the branch you want to use (I strongly recommend 1.3.4 since this is what I tested):
+6. Download Octoprint and switch to the branch you want to use (1.3.4 is what I tested):
 
     \~$cd /home/octoprint
 
