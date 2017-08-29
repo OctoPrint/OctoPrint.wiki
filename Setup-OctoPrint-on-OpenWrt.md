@@ -94,7 +94,7 @@ target-mipsel_24kec+dsp_uClibc-0.9.33.2 will vary according to the cpu your Open
 
     (venv) \~$python setup.py install
 
-10. webassets ends up without any plugins installed so uninstall and reinstall it:
+10. webassets ends up without any filters installed so uninstall and reinstall it:
 
     (venv) \~$pip uninstall webassets
 
