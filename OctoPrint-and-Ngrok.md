@@ -26,7 +26,7 @@ It will then unzip.
 
 5. Type `ls` to LIST the files.  You should see the zip file (in red) and a program (in green) called ngrok as well as the various octoprint folders (in blue).
 
-![LIST the files](https://doc-0c-1o-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/49pqj2f9ousugrv3dfq3t67jchek2ifg/1483056000000/11473775372778791402/*/0B3LA9MRhiELrYlQwb3lpRE5yWm8)
+![LIST the files](https://i.imgur.com/XHNtfeT.png)
 
 6. Type rm [zip file name] to delete the zip file now we have unzipped it, so at the time of writing:
 
@@ -38,7 +38,7 @@ It will then unzip.
 
 and you should see a page similar to this:
 
-![ngrok started](https://doc-0s-1o-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/et4s8kr4h0qebjksdf5b5f8bmj6g008c/1483056000000/11473775372778791402/*/0B3LA9MRhiELraGNYU1JTeWxPaUU)
+![ngrok started](https://i.imgur.com/ddO7Ajt.png)
 
 
 great it works!  Now `control+c` to quit.
@@ -65,7 +65,7 @@ This gives nano (a text editor) super user security privilage, allowing us to ed
 `sudo -u pi /user/bin/nohup /home/pi/ngrok http 80 &`
 
 It should look like this:
-![edited rc local](https://doc-14-1o-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/b3tmrademo74udu9ih48ubbnffo4odp6/1483056000000/11473775372778791402/*/0B3LA9MRhiELrWndMRXRxN01FOHM)
+![edited rc local](https://i.imgur.com/sn61J0P.png)
 
 `control+x` to exit, y to save, enter to keep the file name.
 
