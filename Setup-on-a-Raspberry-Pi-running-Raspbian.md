@@ -21,7 +21,7 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 **OctoPrint support for 250000 baudrate on a Raspberry Pi running Raspbian**
 
-In this guide, it is assumed you are going to be using the latest version of Raspbian available from the Raspberry Foundation. In any case, please check this [OctoPrint wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian) for a detailed discussion about this issue.
+In this guide, it is assumed you are going to be using the latest version of Raspbian available from the Raspberry Foundation. If you are using the latest versions of Raspbian and OctoPrint, there is no need to patch pyserial as it was described int [this wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian). However, there are printers that are not compatible with 250000 baudrate, even with the right version of pyserial.
 
 Before installing OctoPrint on a virgin copy of Raspbian, first run "sudo apt-get update" to ensure that you are installing to the latest updates as there are a few routines that are not current that OctoPrint will need.
 
@@ -108,7 +108,7 @@ Webcam
 If you also want webcam and timelapse support, you'll need to download and compile MJPG-Streamer:
 
     cd ~
-    sudo apt-get install subversion libjpeg8-dev imagemagick libav-tools libv4l-dev cmake
+    sudo apt-get install subversion libjpeg62-turbo-dev imagemagick libav-tools libv4l-dev cmake
     git clone https://github.com/jacksonliam/mjpg-streamer.git
     cd mjpg-streamer/mjpg-streamer-experimental
     export LD_LIBRARY_PATH=.
