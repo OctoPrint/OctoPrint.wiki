@@ -45,7 +45,7 @@ You may need to add the pi user to the dialout group and tty so that the user ca
 
 You should then be able to start the OctoPrint server:
 
-    pi@raspberrypi ~ $ ~/OctoPrint/venv/bin/octoprint
+    pi@raspberrypi ~ $ ~/OctoPrint/venv/bin/octoprint serve
      * Running on http://0.0.0.0:5000/
 
 ### Updating & Switching Branches
