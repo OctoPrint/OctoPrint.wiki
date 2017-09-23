@@ -214,6 +214,19 @@ Tested and works
    * OctoPrint Version: 1.3.2 
    * OctoPi Version: 0.14.0 Beta
 
+* Tevo Tarantula
+   * Tested by [TheAssassin](https://github.com/TheAssassin)
+   * Test device: Raspberry Pi 1 B with OctoPi
+   * Connected via USB (`/dev/ttyUSB0`), baudrate 25000
+   * Printer firmware:
+     * Used for tests: Marlin (Customized version based on https://github.com/JimBrown/MarlinTarantula)
+     * Did not test stock firmware, as some steppers were turning in the wrong direction, so I had to flash Marlin to get it to print at all
+   * Printer mainboard: stock (ATmega2560)
+   * [Wikipedia reference](http://bit.ly/2jCG1sw)
+   * OctoPrint Version: 1.3.4 
+   * OctoPi Version: 0.14.0 (`2017-06-21-octopi-jessie-lite-0.14.0.img`)
+   * User experience: works fine, except for being a bit laggy
+
 Needs a plugin to work
 ----------------------
 
