@@ -69,7 +69,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | SJCAM SJ4000 | | `-r VGA -f 30` | Tested on OctoPi - [vidschofelix](https://github.com/vidschofelix)
 | SJCAM SJ5000X | | `-r VGA -f 30` `-r HD -f 50`  | Tested on OctoPi - [N-Aero]
 | Sony PlayStation Eye | 1415:2000 | `-f 1 -q 75 -y` | Tested on Raspberry Pi; See talk below - [gluetolf](https://github.com/gluetolf)
-| Sony PlayStation 2 EyeToy | | `-r 640x480 -f 10` | Tested on Raspberry Pi 3B running Octopi 1.3.0 [I-am-me] (https://github.com/I-am-me)
+| Sony PlayStation 2 EyeToy | | `-r 640x480 -f 10 -y` | Tested on Raspberry Pi 3B running Octopi 1.3.0 [I-am-me] (https://github.com/I-am-me)
 | SuperEyes Handheld Microscope B005 | | `-r VGA -y` | Adjustable zoom/focus, can be used as basic webcam (long distance/focus) or <3um resolution precise microscope for X/Y positioning (short distance/focus). - [mirage335] (https://github.com/mirage335)
 | Sweex WC066 | | `-r SVGA -f 15` | Tested on Octopi - [Stefan73] (https://github.com/Stefan73)
 | Tevion MD 85872 | 0ac8:3420| `-r VGA -f 30` | Tested on Octopi 1.3.0 [wlma]; same chip as Z-Star Venus
