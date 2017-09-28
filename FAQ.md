@@ -28,6 +28,8 @@
     * [My SD prints get interrupted when I connect to my printer from OctoPrint!](#my-sd-prints-get-interrupted-when-i-connect-to-my-printer-from-octoprint)
     * [I forgot my OctoPrint password, how can I reset it?](#i-forgot-my-octoprint-password-how-can-i-reset-it)
     * [OctoPrint randomly loses connection to the printer with a "SerialException"](#octoprint-randomly-loses-connection-to-the-printer-with-a-serialexception)
+    * [OctoPrint keeps running into communication errors and timeouts](#octoprint-keeps-running-into-communication-errors-and-timeouts)
+    * [OctoPrint can't connect to my printer](#octoprint-cant-connect-to-my-printer)
     * ["Upload to SD" takes too long!](#upload-to-sd-takes-too-long)
 
   * **When your printer is running the Marlin firmware...**
@@ -345,6 +347,24 @@ The most common reasons for this are:
   * Your printer's USB cable came loose: Make sure your cable is firmly attached to both your printer and the system you are running OctoPrint on. Ensure no spouses, children or pets are capable of accidentally changing this when you are not in the vicinity.
   * Your printer's USB cable has some internal breakage: Test if the disconnect can be triggered by wiggling the cable. If so, something inside your cable is broken. Swap the cable.
   * Your printer's USB cable is not properly shielded and/or too long and/or running next to your printer's motor or heater wiring: Use a properly shielded USB cable with a ferrite bead on the ends (those black heavy cylinder things), as short and possible and not routed next to your printer's motor or heater wiring.
+  * If all of the above is fine, you are running OctoPrint from a Pi and you are still running into issues you might also want to try the following. Some people report that their Raspberry Pi's internal USB hub is resetting on its own, causing all USB connections to be reset. Apparently adding `dwc_otg.speed=1` to `/boot/cmdline.txt` (or just `cmdline.txt` when using your Pi's SD card like a thumb drive) and rebooting to force the USB speed down can help here, even though this should be fixed with recent kernel versions. Mind that this will make any high-speed USB devices (e.g. keyboards, webcams, ...) most likely stop functioning. See also [this thread](https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=8010&start=125#p1016892) and [this ticket](https://github.com/foosel/OctoPrint/issues/2125).
+
+### OctoPrint keeps running into communication errors and timeouts
+
+The most common reasons for this are - believe it or not - the same as for [random SerialExceptions](#octoprint-randomly-loses-connection-to-the-printer-with-a-serialexception). So make sure to check those points given there.
+
+Other things to check:
+
+  * If you are running into a timeout right on connect, your printer might not be ready for a handshake fast enough. Make sure "Wait for `start` on connect" is checked under Settings > Features. If that doesn't help, try increasing the Connection timeout under Settings > Serial Connection.
+  * Your firmware variant might "block" on commands and don't report anything back to OctoPrint while waiting for user input directly on the printer (`M600` is a prime candidate for this on a lot of firmwares). Since there's no "heartbeat" in the communication protocol that your printer talks, OctoPrint has no way to distinguish between a printer that actually crashed or otherwise went AWOL and a printer that simply is giving it the silent treatment due to an improperly implemented GCODE command. OctoPrint errs on the side of caution and assumes the worst to alert the user. You can add such commands to the list of "long running commands" under Settings > Serial Connection > Advanced options - that will only increase the timeout though, not completely ignore it. You can also disable consecutive timeout detection during long running commands at the same location, that should also help. This is only working around a firmware issue however. There are hundreds if not thousands of firmware variants out there that vendors ship with their printers, never update from the mainline distributions and which are usually also heavily modified without any thought about breaking established communication standards. The result of that are issues like this. So please also complain to your firmware supplier/printer vendor about these kinds of problems, in the hopes they might fix their stuff.
+
+### OctoPrint can't connect to my printer
+
+There are a number of possible reasons for this:
+
+  * You selected "AUTO" as the port to connect to but your printer isn't compatible to OctoPrint's way of auto detection. Try selecting the printer port manually, like it tells you to in the Terminal tab.
+  * Your printer is resetting on connect and not getting ready fast enough for OctoPrint to perform a communication handshake in time. Make sure "Wait for `start` on connect" is checked under Settings > Features. If that doesn't help, try increasing the Connection timeout under Settings > Serial Connection.
+  * Your printer does not support the communication protocol that OctoPrint speaks. You might need to install a plugin to be able to run your printer, e.g. the [GPX plugin](http://plugins.octoprint.org/plugins/gpx/) for Makerbot printer up to Gen 3 and various FlashForge, QIDI and other brand printers, or the [M33Fio plugin](http://plugins.octoprint.org/plugins/m33fio/) for M3D Micro printers. If no plugin is available, it might be possible to write one, but that can only be done by someone with access to the printer model in question - a job for the community, that's what the plugin system is in place for!
 
 ### "Upload to SD" takes too long!
 
