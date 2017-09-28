@@ -32,7 +32,7 @@ OpenWrt will need some extra packages but most of OctoPrint's dependencies will 
 
     \~# opkg update
 
-    \~# opkg install python-setuptools python-pip gcc wget unzip tar picocom libyaml git diffutils shadow-groupadd shadow-useradd shadow-su sudo
+    \~# opkg install python-setuptools python-pip gcc wget unzip tar picocom libyaml git diffutils shadow-groupadd shadow-useradd shadow-su sudo ca-bundle
 
 2. Setup a group that can access the serial port (replace ttyS1 with the port you will be using below) and add a user for OctoPrint in this group:
 
