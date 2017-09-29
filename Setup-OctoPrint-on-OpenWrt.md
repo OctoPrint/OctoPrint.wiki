@@ -2,7 +2,7 @@
 
 **This guide assumes you have your OpenWrt Platform setup to:**
 
-**1. Run the Chaos Calmer version of OpenWrt**
+**1. Run the Chaos Calmer version of OpenWrt (Also tested with Lede 17.01.2)**
 
 **2. Connect to the internet through your home wifi network and allow access from other computers on your home wifi**
 
