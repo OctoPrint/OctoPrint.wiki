@@ -36,6 +36,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logilink UA0072a | | `-r VGA -f 30 -y` | Simply add the variable to `/boot/octopi.txt`. Tested on Raspberry Pi - [raffaCH](https://github.com/raffaCH)
 | Logitech Quickcam E3500 | 046d: | `-r QVGA -f 35` | Tested on Raspberry Pi - [foosel](https://github.com/foosel)
 | Logitech Quickcam for Notebooks Pro V-UAR38 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - OneEyeLeft
+| Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720 -f 10` | Tested on Raspberry Pi3 - MetalRush
 | Logitech Quickcam Pro 9000 | 046d: | `-r VGA` | Tested on a Raspberry Pi - [voxSchurman](http://github.com/voxSchurman),  First Video: http://youtu.be/32B-ezaCKe8 - [jbarberillo](http://github.com/jbarberillo)
 | Logitech QuickCam Ultra Vision SE | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [fractalclockwork](https://github.com/fractalclockwork)
 | Logitech Webcam C100 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [ModClovis] (https://github.com/modclovis)
