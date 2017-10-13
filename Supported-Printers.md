@@ -131,13 +131,13 @@ Tested and works
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, stock Marlin firmware with baudrate of 250000 out of the box.
 * 3DRAG
   * tested by [neurohide], works flawlessly using RPi,stock firmware. Baudrate 250000.
-* [3DR Reprap] (http://richrap.blogspot.com/2013/07/3dr-reprap-delta-printer-part-1-release.html)
+* [3DR Reprap](http://richrap.blogspot.com/2013/07/3dr-reprap-delta-printer-part-1-release.html)
   * tested by [Sniglet](mike@millertwinracing.com), works great using RPi, reprapdiscount.com RUMBA, 250000 baud, Marlin.
 * DiamondMind v2
    * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Baudrate 115200. Works flawlessly using RPi and all defaults.  
-* [RigidBot] (http://www.inventapart.com/)
+* [RigidBot](http://www.inventapart.com/)
    *  tested by [Wildvuur](https://github.com/Wildvuur), works on Raspberry Pi with Octopi, stock firmware is Marlin @ 115200 baudrate. [Here](http://rigidtalk.com/wiki/) is a nice wiki for RigidBot. RigidBot is funded on [kickstarter](https://www.kickstarter.com/projects/1650950769/rigidbot-3d-printer)
-* [KLONER3D 240] (http://kloner3d.com/index-en.html)
+* [KLONER3D 240](http://kloner3d.com/index-en.html)
    *  tested by [Cavelot](https://github.com/cavelot) with Octopi+PiTFT @ 115200 baudrate on Chrome, Explorer and Firefox web browsers.
 * Custom milling platform w/Xylotex - XS-3525/8S-3 motor drivers
    * tested by [WayneBuckhanan](https://github.com/WayneBuckhanan), Raspberry Pi running Raspbian @ 115200 baud rate
@@ -155,36 +155,36 @@ Tested and works
 * [Series 1](http://www.typeamachines.com/products/series1-3dprinter)
    * tested by [matobago](https://github.com/matobago), BeagleBone Black on Ubuntu 12.04.2 LTS (GNU/Linux 3.12.1-bone8-00067-g87e8a8a armv7l), Marlin Firmware in RUMBA with baudrate of 230400
 
-* [Renkforce RF1000] (http://www.conrad.de/ce/de/product/1007507/3D-Drucker-Bausatz-Renkforce-RF1000-Single-Extruder)
+* [Renkforce RF1000](http://www.conrad.de/ce/de/product/1007507/3D-Drucker-Bausatz-Renkforce-RF1000-Single-Extruder)
    *  tested by [r0oland](https://github.com/r0oland) with Octopi @250000 baudrate running on Model B+ and using Chrome
 
-* [Tinkerine Ditto Pro] (http://store.tinkerine.com/products/ditto-pro)
+* [Tinkerine Ditto Pro](http://store.tinkerine.com/products/ditto-pro)
    *  tested by [manticorp](https://github.com/manticorp) with all standard settings on a Raspberry Pi 2 Model B+ using Chrome
 
-* [Gen-7 electronics] (http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
+* [Gen-7 electronics](http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
    * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
-* [Dagoma Discovery 200] (http://dagoma.fr/)
+* [Dagoma Discovery 200](http://dagoma.fr/)
    * This printer has been replaced by the DiscoEasy 200. It is mostly found in France.
    * Tested with Octoprint 1.2.15 (Octopi distribution) running on an old Raspberry Pi Model B.
    * The printer electronics board is a Melzi with Marlin firmware. Serial connection is 250000 Kbp/s.
    * I get occasional serial disconnect when not printing.
 
-* [Monoprice Maker Ultimate 3D] (http://www.monoprice.com/product?c_id=107&cp_id=10724&cs_id=1072403&p_id=15710&seq=1&format=2)
+* [Monoprice Maker Ultimate 3D](http://www.monoprice.com/product?c_id=107&cp_id=10724&cs_id=1072403&p_id=15710&seq=1&format=2)
    * Tested by [revolutionlabs](https://github.com/revolutionlabs) using OctoPrint 1.2.16 running on Ubuntu Xenial (16.04.1 LTS) hosted by a Acer Aspire AR1600 mini PC
    * Serial connection is 250000 Kbp/s
    * Uses Marlin firmware
 
-* [Monoprice Maker Select Plus] (https://www.monoprice.com/product?p_id=15711)
+* [Monoprice Maker Select Plus](https://www.monoprice.com/product?p_id=15711)
    * Tested by [Jedashford](https://github.com/Jedashford) using OctoPrint 1.3.2 running raspberry pi B+
    * Serial connection is 11520 baud (wouldn't work on 250000)
 
-* [Monoprice Select Mini 3D] (http://www.monoprice.com/product?p_id=15365)
+* [Monoprice Select Mini 3D](http://www.monoprice.com/product?p_id=15365)
    * Tested by [Ulmeck] (https://github.com/ulmeck)
    * Serial connection is 250000 Kbp/s
    * Closed hardware and firmware, but Marlin compatible (mostly)
 
-* [Monoprice Maker Select (v2.0)] (http://www.monoprice.com/product?p_id=13860)
+* [Monoprice Maker Select (v2.0)](http://www.monoprice.com/product?p_id=13860)
    * Tested by [naschorr] (https://github.com/naschorr) using OctoPrint 1.3.0 (OctoPi version) on a Raspberry Pi B+ at 11520 baud
    * The printer itself is running the stock Maker Select firmware (Repetier based?)
 
