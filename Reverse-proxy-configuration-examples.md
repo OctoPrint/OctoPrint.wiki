@@ -131,32 +131,35 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
 
 ## Apache
 
-For Apache with `mod_proxy` the basic configuration is something among these lines:
+For Apache (with `mod_proxy` and `mod_headers` enabled) the basic configuration is something among these lines:
 
     <Location />
-      ProxyPass http://<myOctoPrintHost>:5000
-      ProxyPassReverse http://<myOctoPrintHost>:5000
+      ProxyPass http://<myOctoPrintHost>:5000/
+      ProxyPassReverse http://<myOctoPrintHost>:5000/
+    </Location>
 
-      RequestHeader set X-SCHEME http
+or with https:
+
+    <Location />
+      ProxyPass http://<myOctoPrintHost>:5000/
+      ProxyPassReverse http://<myOctoPrintHost>:5000/
+      RequestHeader set X-SCHEME https
     </Location>
 
 If you want to use a different base URL, the configuration needs to reflect this:
 
-    <Location /octoprint>
-      ProxyPass http://<myOctoPrintHost>:5000
-      ProxyPassReverse http://<myOctoPrintHost>:5000
-  
-      RequestHeader set X-SCRIPT-NAME /octoprint
-      RequestHeader set X-SCHEME http
+    <Location /octoprint/>
+      ProxyPass http://<myOctoPrintHost>:5000/
+      ProxyPassReverse http://<myOctoPrintHost>:5000/
+      RequestHeader set X-SCRIPT-NAME /octoprint/
     </Location>
 
 If you also want to use https:
 
-    <Location /octoprint>
-      ProxyPass http://<myOctoPrintHost>:5000
-      ProxyPassReverse http://<myOctoPrintHost>:5000
-  
-      RequestHeader set X-SCRIPT-NAME /octoprint
+    <Location /octoprint/>
+      ProxyPass http://<myOctoPrintHost>:5000/
+      ProxyPassReverse http://<myOctoPrintHost>:5000/
+      RequestHeader set X-SCRIPT-NAME /octoprint/
       RequestHeader set X-SCHEME https
     </Location>
 
