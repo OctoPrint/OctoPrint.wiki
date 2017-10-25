@@ -67,6 +67,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Philips SPC300NC | 0471: | `-r 352x288` | Tested on Ubuntu 13.10 - [superzerg](https://github.com/gluetolf)
 | Philips SPZ3000 | 0471: | `-f 20` | | Manuel
 | Rocketfish 720p HD | | `-r VGA` | Tested on Raspberry Pi with Occidentalis - [jwygralak67](https://github.com/jwygralak67)
+| SiGma Micro | 1c4f:3000 |  | Remove ALL settings except for USB and streams
 | SJCAM SJ4000 | | `-r VGA -f 30` | Tested on OctoPi - [vidschofelix](https://github.com/vidschofelix)
 | SJCAM SJ5000X | | `-r VGA -f 30` `-r HD -f 50`  | Tested on OctoPi - [N-Aero]
 | Sony PlayStation Eye | 1415:2000 | `-f 1 -q 75 -y` | Tested on Raspberry Pi; See talk below - [gluetolf](https://github.com/gluetolf)
