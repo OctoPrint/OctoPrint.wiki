@@ -48,6 +48,7 @@
     * [OctoPrint tells me I have an update available but I can't apply it](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it)
     * [I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart)
     * [I'm running 1.2.16, I tried to update to a newer version via the software update plugin but I get an error!](#im-running-1216-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-i-get-an-error)
+    * [I'm running OctoPi 0.12 and trying to upgrade kills my server](#im-running-octopi-012-and-trying-to-upgrade-kills-my-server)
     * [How can I roll back to an earlier version after an update?](#how-can-i-roll-back-to-an-earlier-version-after-an-update)
 
   * **OctoPi**
@@ -474,6 +475,26 @@ Please see [the release notes of 1.2.8](https://github.com/foosel/OctoPrint/rele
 There is a a bug in 1.2.16 that might prevent updating OctoPrint if you have never saved the settings since installing 1.2.16. To fix this, simply open the Settings dialog and directly click "Save" (you don't have to change anything). That should get things working again.
 
 For more details please see [the release notes of 1.2.17](https://github.com/foosel/OctoPrint/releases/tag/1.2.17).
+
+### I'm running OctoPi 0.12 and trying to upgrade kills my server
+
+This is caused by the somewhat old versions of `pip` and `setuptools` on this image which cannot cope with a change made to the python package index on October 26th 2017, causing dependencies to no longer be able to resolve.
+
+You can fix this with two lines:
+
+  1. ``~/oprint/bin/pip install --index-url https://pypi.python.org/simple --upgrade pip``
+  2. ``printf -- "[easy_install]\nindex-url = https://pypi.python.org/simple\n" > ~/.pydistutils.cfg``
+
+and then triggering a manual install:
+
+```
+cd ~/OctoPrint
+git pull
+~/oprint/bin/python setup.py install
+sudo service octoprint restart
+```
+
+See also [this blog post on the matter](http://octoprint.org/blog/2017/11/01/octopi-0.12-pip-issues/).
 
 ### How can I roll back to an earlier version after an update?
 
