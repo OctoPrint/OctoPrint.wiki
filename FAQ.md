@@ -53,6 +53,7 @@
 
   * **OctoPi**
 
+    * [How can I find out the version of OctoPi I'm running](#how-can-i-find-out-the-version-of-octopi-im-running)
     * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
     * [How can I update the OctoPrint installation on my OctoPi image?](#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
     * [How can I revert to an older version of the OctoPrint installation on my OctoPi image?](#how-can-i-revert-to-an-older-version-of-the-octoprint-installation-on-my-octopi-image)
@@ -515,6 +516,10 @@ Then restart OctoPrint.
 **Note**: If you did not follow the [general installation instructions](https://github.com/foosel/OctoPrint#installation) or any of the manual setup guides on the wiki, you might have to adjust the path to the virtual environment into which you installed OctoPrint (`venv` in the above steps).
 
 ## OctoPi
+
+### How can I find out the version of OctoPi I'm running?
+
+You can find out your OctoPi version by SSHing into your OctoPi instance and then doing `cat /etc/octopi_version`. OctoPi 0.14 and newer will also print the version directly on login via SSH.
 
 ### How do I have to configure the webcam URLs in OctoPrint so that everything will work?
 
