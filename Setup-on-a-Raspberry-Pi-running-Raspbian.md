@@ -30,6 +30,7 @@ Before installing OctoPrint on a virgin copy of Raspbian, first run "sudo apt-ge
 For the basic package you'll need Python 2.7 (should be installed by default) and pip. OctoPrint's dependencies will be installed by the `setup.py` script:  
 
     cd ~
+    sudo apt-get update
     sudo apt-get install python-pip python-dev python-setuptools python-virtualenv git libyaml-dev build-essential
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
