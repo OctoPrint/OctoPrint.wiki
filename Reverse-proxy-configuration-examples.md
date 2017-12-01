@@ -89,12 +89,13 @@ For Nginx the basic forwarding configuration is something like this:
             location / {
                 proxy_pass http://octoprint; # NO trailing slash here!
                 proxy_set_header Host $http_host;
-                proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection "upgrade";
+                proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Scheme $scheme;
 
-               client_max_body_size 0;    
+                client_max_body_size 0;    
             }
 
             location /webcam/ {
@@ -109,24 +110,19 @@ For Nginx the basic forwarding configuration is something like this:
         }
     }
 
-If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprint`), you'll need to adjust the `location` definition slightly:
+If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprint/`), you'll need to adjust its `location` definition slightly by changing the `location` path itself, the `proxy_pass` target and adding the `X-Script-Name` header:
 
     location /octoprint/ {
-        proxy_pass http://octoprint/;
+        proxy_pass http://octoprint/; # make sure to add trailing slash here!
         proxy_set_header Host $http_host;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Scheme $scheme;
         proxy_set_header X-Script-Name /octoprint;
-    }
-    
-    location /octoprint/sockjs {
-        proxy_pass http://octoprint/sockjs; # NO trailing slash here!
-        proxy_http_version 1.1;
-        proxy_redirect off;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "upgrade";
-        proxy_set_header Host $http_host;
-        proxy_set_header X-Real-IP $remote_addr;
+
+        client_max_body_size 0;    
     }
 
 ## Apache
