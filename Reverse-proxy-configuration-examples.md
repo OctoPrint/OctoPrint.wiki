@@ -57,6 +57,7 @@ If you also want to run it SSL encrypted with HAProxy being the SSL terminator, 
 
 For Nginx the basic forwarding configuration is something like this:
 
+```nginx
     worker_processes  1;
     
     events {
@@ -109,9 +110,11 @@ For Nginx the basic forwarding configuration is something like this:
             }
         }
     }
+```
 
 If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprint/`), you'll need to adjust its `location` definition slightly by changing the `location` path itself, the `proxy_pass` target and adding the `X-Script-Name` header:
 
+```nginx
     location /octoprint/ {
         proxy_pass http://octoprint/; # make sure to add trailing slash here!
         proxy_set_header Host $http_host;
@@ -124,6 +127,7 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
 
         client_max_body_size 0;    
     }
+```
 
 ## Apache
 
