@@ -8,16 +8,28 @@ Nearly all printers come with no power switch included. In any case getting up f
 
 ## What you need:
 * Raspberry Pi with Octoprint already installed
-* a relay board ([Amazon](http://www.amazon.com/SainSmart-4-Channel-Relay-Module-Arduino/dp/B0057OC5O8) or  [DealExtreme](http://dx.com/s/relay+board) for example) - make sure it supports the currents you are planning to switch with it!
+* a relay board ([Amazon](http://www.amazon.com/SainSmart-4-Channel-Relay-Module-Arduino/dp/B0057OC5O8) or  [DealExtreme](http://dx.com/s/relay+board) for example) - make sure it supports the currents you are planning to switch with it!  It will need a small modification with a 1kohm resistor to work with 3.3v, described below.
 * a 3D-printer (of course...)
 
 The rest of this tutorial assumes that you bought the one from Amazon, as this is the one I have...
 
 ## Wiring
+### Modify the 5V relay board to run off of RPI 3.3V GPIO pins (sainsmart 5V relay from amazon)
+
+You can drive the Opto-coupled boards with the 3v3 I/O of the RPi.
+In most cases they have a 1000ohm resistor and LED in series with the LED part of the opto-coupler.
+ 
+You simply add another 1k resistor across the existing one, and they'll happily drive from the 3v3 RPi i/o pins.
+You'll need both 5v (for the relays) and 3v3 for the channel drive as these boards are active low 
+(ie you make IN1 LOW to turn on the relay)
+
+![relay board modification](https://www.element14.com/community/servlet/JiveServlet/showImage/2-208880-341237/DSC_2026+%28Small%29.JPG)
+
+(in the picture you can see 2 resistors added, the board has 4 relays, you need to add 1 resistor in each relay)
 
 **Always double-check your wiring. Never do wiring with the machine plugged in.**
 
-### RPi
+### Connect to RPi
 
 Lets first take a look at the GPIO-Pins:
 
@@ -41,18 +53,6 @@ The 6-pin-header is to be connected as follows:
 * connect IN1-IN4 to the remaining pins
 * leave VCC unconnected or connect it to the 2 pin header's VCC(pin 1 on GPIO header)(they are the same trace)
 
-### Modify the 5V relay board to run off of RPI 3.3V GPIO pins (sainsmart 5V relay from amazon)
-
-You can drive the Opto-coupled boards with the 3v3 I/O of the RPi.
-In most cases they have a 1000ohm resistor and LED in series with the LED part of the opto-coupler.
- 
-You simply add another 1k resistor across the existing one, and they'll happily drive from the 3v3 RPi i/o pins.
-You'll need both 5v (for the relays) and 3v3 for the channel drive as these boards are active low 
-(ie you make IN1 LOW to turn on the relay)
-
-![relay board modification](https://www.element14.com/community/servlet/JiveServlet/showImage/2-208880-341237/DSC_2026+%28Small%29.JPG)
-
-(in the picture you can see 2 resistors added, the board has 4 relays, you need to add 1 resistor in each relay)
 
 ### Printer power supply
 
