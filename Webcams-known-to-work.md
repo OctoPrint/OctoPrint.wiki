@@ -29,6 +29,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Hama PC-Webcam "AC-150" | | `-r VGA -f 10 -y` | Tested on Raspberry Pi - [StefanBurger](https://github.com/StefanBurger)
 | Hercules Twist Webcam | | `-r VGA -f 10` | Tested on Raspberry Pi - nwalkner
 | HP HD2300 | | `-r VGA -f 10` | Tested on Raspberry Pi - [c4sfer](https://github.com/c4sfer)
+| HP Webcam 3110 | | `-r VGA -f 10` | Tested on Raspberry Pi - [morcant]
 | IPEVO Point 2 View | 1778:0204 | `-r 640x480 -f 30` | Tested on Raspberry Pi with OctoPi - [Miker525](https://github.com/miker525)
 | Kodak Dual Webcam D101 | | `-y` | Tested on Raspberry Pi 3 - [michaelfdeberry](https://github.com/michaelfdeberry)
 | Kodak S101 Webcam (Jeilin Technology Corp) | | `-r QVGA -f 15 -y` | Tested on Raspberry Pi - [morriscode](https://github.com/morriscode)
