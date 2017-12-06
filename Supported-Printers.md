@@ -226,6 +226,10 @@ Tested and works
    * OctoPrint Version: 1.3.4 
    * OctoPi Version: 0.14.0 (`2017-06-21-octopi-jessie-lite-0.14.0.img`)
    * User experience: works fine, except for being a bit laggy
+* JGAurora A5
+   * Tested by Florian Werbinek
+   * Test device: Raspberry Pi 3 with OctoPi
+   * Connected via USB (`/dev/ttyUSB0`), baudrate Auto
 
 Needs a plugin to work
 ----------------------
