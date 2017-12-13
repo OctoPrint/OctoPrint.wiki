@@ -48,7 +48,8 @@
     * [OctoPrint tells me I have an update available but I can't apply it](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it)
     * [I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart)
     * [I'm running 1.2.16, I tried to update to a newer version via the software update plugin but I get an error!](#im-running-1216-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-i-get-an-error)
-    * [I'm running OctoPi 0.12 and trying to upgrade kills my server](#im-running-octopi-012-and-trying-to-upgrade-kills-my-server)
+    * [I'm running OctoPi 0.12 and trying to update kills my server](#im-running-octopi-012-and-trying-to-update-kills-my-server)
+    * [I got some error about "no suitable distribution" during update and now my server won't start](#i-got-some-error-about-no-suitable-distribution-during-update-and-now-my-server-wont-start)
     * [How can I roll back to an earlier version after an update?](#how-can-i-roll-back-to-an-earlier-version-after-an-update)
 
   * **OctoPi**
@@ -478,9 +479,21 @@ There is a a bug in 1.2.16 that might prevent updating OctoPrint if you have nev
 
 For more details please see [the release notes of 1.2.17](https://github.com/foosel/OctoPrint/releases/tag/1.2.17).
 
-### I'm running OctoPi 0.12 and trying to upgrade kills my server
+### I'm running OctoPi 0.12 and trying to update kills my server
 
-This is caused by the somewhat old versions of `pip` and `setuptools` on this image which cannot cope with a change made to the python package index on October 26th 2017, causing dependencies to no longer be able to resolve.
+See ["I got some error about "no suitable distribution" during update and now my server won't start"](#i-got-some-error-about-no-suitable-distribution-during-update-and-now-my-server-wont-start).
+
+### I got some error about "no suitable distribution" during update and now my server won't start
+
+This is caused by somewhat old versions of `pip` and `setuptools` which cannot cope with a [change made to the python package index on October 26th 2017](https://mail.python.org/pipermail/distutils-sig/2017-October/031712.html), causing dependencies to no longer be able to resolve, which causes issues during update. An example output of this kind of problem follows:
+
+```
+Scanning index of all packages (this may take a while)
+Reading http://pypi.python.org/simple
+Couldn't find index page for 'futures' (maybe misspelled?)
+No local packages or download links found for futures>=3.1.1,<3.2
+error: Could not find suitable distribution for Requirement.parse('futures>=3.1.1,<3.2')
+```
 
 You can fix this with two lines:
 
@@ -496,7 +509,7 @@ git pull
 sudo service octoprint restart
 ```
 
-See also [this blog post on the matter](http://octoprint.org/blog/2017/11/01/octopi-0.12-pip-issues/).
+See also [this blog post on the matter](https://octoprint.org/blog/2017/11/01/octopi-0.12-pip-issues/).
 
 ### How can I roll back to an earlier version after an update?
 
