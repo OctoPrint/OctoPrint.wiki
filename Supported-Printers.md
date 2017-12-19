@@ -158,6 +158,9 @@ Tested and works
 * [Renkforce RF1000](http://www.conrad.de/ce/de/product/1007507/3D-Drucker-Bausatz-Renkforce-RF1000-Single-Extruder)
    *  tested by [r0oland](https://github.com/r0oland) with Octopi @250000 baudrate running on Model B+ and using Chrome
 
+* [Renkforce RF100](https://www.conrad.nl/nl/3d-printer-renkforce-rf100-incl-filament-1507428.html)
+   *  tested by [easytarget](https://github.com/easytarget) with Octopi @115200 baudrate running on Model 3.
+
 * [Tinkerine Ditto Pro](http://store.tinkerine.com/products/ditto-pro)
    *  tested by [manticorp](https://github.com/manticorp) with all standard settings on a Raspberry Pi 2 Model B+ using Chrome
 
