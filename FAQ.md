@@ -49,6 +49,7 @@
     * [I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart)
     * [I'm running 1.2.16, I tried to update to a newer version via the software update plugin but I get an error!](#im-running-1216-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-i-get-an-error)
     * [I'm running OctoPi 0.12 and trying to update kills my server](#im-running-octopi-012-and-trying-to-update-kills-my-server)
+    * [I got some error after attempting to install "monotonic" or "futures" during update and now my server won't start)(#i-got-some-error-after-attempting-to-install-monotonic-or-futures-during-update-and-now-my-server-wont-start)
     * [I got some error about "no suitable distribution" during update and now my server won't start](#i-got-some-error-about-no-suitable-distribution-during-update-and-now-my-server-wont-start)
     * [How can I roll back to an earlier version after an update?](#how-can-i-roll-back-to-an-earlier-version-after-an-update)
 
@@ -480,6 +481,10 @@ There is a a bug in 1.2.16 that might prevent updating OctoPrint if you have nev
 For more details please see [the release notes of 1.2.17](https://github.com/foosel/OctoPrint/releases/tag/1.2.17).
 
 ### I'm running OctoPi 0.12 and trying to update kills my server
+
+See ["I got some error about "no suitable distribution" during update and now my server won't start"](#i-got-some-error-about-no-suitable-distribution-during-update-and-now-my-server-wont-start).
+
+### I got some error after attempting to install "monotonic" or "futures" during update and now my server won't start
 
 See ["I got some error about "no suitable distribution" during update and now my server won't start"](#i-got-some-error-about-no-suitable-distribution-during-update-and-now-my-server-wont-start).
 
