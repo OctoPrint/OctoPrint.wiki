@@ -1,4 +1,4 @@
-While OctoPrint doesn't directly support webcams, using a webcam together with [`mjpg-streamer`](http://sourceforge.net/apps/mediawiki/mjpg-streamer/index.php?title=Main_Page) is the recommended procedure to get visual feedback.
+While OctoPrint doesn't directly support webcams, using a webcam together with [`mjpg-streamer`](https://sourceforge.net/projects/mjpg-streamer/) is the recommended procedure to get visual feedback.
 
 If you have a webcam in use with `mjpg-streamer` that is not listed here already, please add it to help people get a grasp of what works.
 
