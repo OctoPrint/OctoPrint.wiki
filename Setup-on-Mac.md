@@ -25,12 +25,14 @@ The old instructions can still be found [in the history of this page](https://gi
 
 ### Install [Homebrew](http://brew.sh/) and use it to install Python
 
-A version of Python is already installed within OS X. However, it's best to run with a more actively maintained, up to date and community supported version. OctoPrint employs Python 2.7, the default version installed by Homebrew, as follows:
+A version of Python 3 is already installed within OS X; however, OcoPrint requires Python 2.7, which can be installed with Homebrew as follows:
 
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * `brew install python`
 
 ### Install virtualenv
+
+**Note:** for users with Anaconda or multiple python versions installed, make sure to use Python 2.7 from Homebrew. Homebrew uses this default directory: `/usr/local/opt/python/libexec/bin`. If needed, replace two of the below commands with `/usr/local/opt/python/libexec/bin/python -m pip install virtualenv` and `/usr/local/opt/python/libexec/bin/python -m virtualenv venv`.
 
 We utilize [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Python environment for OctoPrint development. This prevents other, global Python libraries or updates from breaking OctoPrint. While not strictly required, `virtualenv` can save us from headaches, down the road. See the [virtualdev docs](https://virtualenv.pypa.io/) for more detail.
 
@@ -57,4 +59,4 @@ or
 
 -----
 
-Updated 2016-06-05 by @gruvin. Corrections welcomed!
+Updated 2017-12-27 by @kyleking ([all revision history](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac/_history)). Corrections welcomed!
