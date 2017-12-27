@@ -330,6 +330,17 @@ sed -i -e 's/firstRun: false/firstRun: true/g' ~/.octoprint/config.yaml
 sudo service octoprint restart
 ```
 
+**If you are running an Octoprint Server on OS X**
+
+A similar process applies but the location of the users.yaml file and config.yaml reside in ~/Library/Application Support.
+
+Ensure the OctoPrint server is stopped.
+
+```
+rm ~/Library/Application\ Support/OctoPrint/users.yaml
+sed -i -e 's/firstRun: false/firstRun: true/g' ~/Library/Application\ Support/OctoPrint/config.yaml
+```
+
 If you have multiple users configured which you don't want to lose, you have two options:
 
 1. If you have another user that's configured with admin rights, ask them to reset your password via "Settings" > "Access Control"
