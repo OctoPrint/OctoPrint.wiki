@@ -17,7 +17,7 @@ The old instructions can still be found [in the history of this page](https://gi
 ### Install Xcode's Command Line Tools 
 
   * `xcode-select --install` – this may ask you to accept the Xcode user license.
-  * It doesn't hurt to also run `sudo xcodebuild`, to be sure the license acceptance process completed.
+  * It doesn't hurt to also run `sudo xcodebuild`, to be sure the license acceptance process completed. If successful, you should see something like this: `The directory /Users/myusername does not contain an Xcode project.`
 
   * If you have more than one version of Xcode installed (unlikely -- you will know if you do) then ...
 
