@@ -44,7 +44,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C110 | 046d:0829 | `-q 75 -y` |  Tested on a Raspberry Pi - [rocket59](https://github.com/rocket59)
 | Logitech Webcam C110 | 046d:0829 | default |  Add `additional_brokenfps_usb_devices=("046d:0829")` to `/boot/octopi.txt`. Runs in MJPG mode, with no high CPU usage as if using `-y` option. Tested on a Raspberry Pi3 - [tfgcampos](https://github.com/tfgcampos)
 | Logitech Webcam C160 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [AndrewBC] (https://github.com/AndrewBCN)
-| Logitech Webcam C170 | 046d: | `-r 1024x760 -f 30` | Tested on Raspberry Pi. Runs in MJPG mode. - [Joske447] (https://github.com/Joske447), confirmed - ringsofdeath. Only 640x480. 
+| Logitech Webcam C170 | 046d:082b | `-r 1024x768 -f 30` or `-r 1024x768 -f 15` | Tested on Raspberry Pi. Runs in MJPG mode. - [Joske447] (https://github.com/Joske447), confirmed - ringsofdeath.,changes in /boot/octopi.txt for 1024x768 - cr4nk89 
 | Logitech Webcam C210 | 046d:0819 | `-r VGA -f 10` | [Wabba2](https://github.com/Wabba2)
 | Logitech Webcam C270 | 046d:0825 | `-r 1280x960 -f 15 ` or `-r VGA -f 10` | Tested on Raspberry Pi - [foosel](https://github.com/foosel), [stoneburner](https://github.com/stoneburner), [rocket59](https://github.com/rocket59), [VictorLamoine](https://github.com/VictorLamoine), [apazga](https://github.com/apazga)
 | Logitech Webcam C310 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi Zero, VGA@10fps ~15% CPU, HD@25fps ~35% CPU, HD@30 ~50% - [benhowes](https://github.com/benhowes), [ryanturner](http://github.com/ryanturner), [quixotic120](https://github.com/quixotic120)
