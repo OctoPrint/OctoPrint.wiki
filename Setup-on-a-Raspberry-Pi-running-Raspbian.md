@@ -155,7 +155,7 @@ Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add
     webcam:
       stream: http://<your Raspi's IP>:8080/?action=stream
       snapshot: http://127.0.0.1:8080/?action=snapshot
-      ffmpeg: /usr/bin/avconv
+      ffmpeg: /usr/bin/ffmpeg (/usr/bin/avconv _in Raspbian Jessie_)
 
 Restart the OctoPrint server, _clear the cache on your browser_ and reload the OctoPrint page. You should now see the stream from the webcam in the "Control" tab, and a "Timelapse" tab with options.
 
