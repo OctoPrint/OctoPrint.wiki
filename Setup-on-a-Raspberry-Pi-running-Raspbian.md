@@ -150,12 +150,12 @@ Please be aware that YUV mode will put additional strain on your Raspi's CPU whi
 
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps. (If you get an error message about missing files or directories calling the output plugin with -o "./output_http.so -w ./www" should help.)
 
-Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it:
+Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it ( (use /usr/bin/avconv if you are using Jessie):
 
     webcam:
       stream: http://<your Raspi's IP>:8080/?action=stream
       snapshot: http://127.0.0.1:8080/?action=snapshot
-      ffmpeg: /usr/bin/ffmpeg (/usr/bin/avconv _in Raspbian Jessie_)
+      ffmpeg: /usr/bin/ffmpeg
 
 Restart the OctoPrint server, _clear the cache on your browser_ and reload the OctoPrint page. You should now see the stream from the webcam in the "Control" tab, and a "Timelapse" tab with options.
 
