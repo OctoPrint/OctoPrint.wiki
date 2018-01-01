@@ -53,4 +53,5 @@ Add yours if you do this and it works.
 * Nexus 6 - mparka
 * Samsung Galaxy A3 (old) - R0dri
 * Ulefone Power - D-e-k-k-i-a
+* Ulefone S8 - unixb0y
 * HTC Desire C (With CyanogenMod 10) - D-e-k-k-i-a
