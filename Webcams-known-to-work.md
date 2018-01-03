@@ -65,7 +65,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Microsoft Lifecam VX-3000 | 045e: | `-r VGA -f 10` | [cjmarzano](https://github.com/cjmarzano), please share your settings. VX-3000 does not work by default for me - [I-AM-EXFOLIATING](https://github.com/I-AM-EXFOLIATING)
 | Microsoft Lifecam VX-5000 | 045e: | `-r VGA` | Tested on RasPi2. Needed to remove -f parameter to get it working.
 | Microsoft Xbox360 Vision Camera | 045e: | `-r VGA -f 10` <br> `-r 800x600 -f 20`| Tested on OctoPi<br> Tested on RPi3 [WaltmanBeta]
-| Microsoft Xbox360 Kinect | | -r 640x480| Tested on OctoPi<br> Tested on RPi3 [pepex150]
+| Microsoft Xbox360 Kinect | | -r 640x480| Tested on OctoPi<br> Tested on RPi3 [pepex150](https://github.com/pepex150)
 | Mobius ActionCam | 0603:1002 | `-r VGA -f 10` | Add the USB ID `additional_brokenfps_usb_devices=("046d:082b" "0603:1002")` to /boot/octopi.txt, and remove `-f` in `camera_usb_options="-r VGA "` - [gweber] (https://github.com/gweber)
 | Philips SPC300NC | 0471: | `-r 352x288` | Tested on Ubuntu 13.10 - [superzerg](https://github.com/gluetolf)
 | Philips SPZ3000 | 0471: | `-f 20` | | Manuel
