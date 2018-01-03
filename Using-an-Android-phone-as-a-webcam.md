@@ -33,7 +33,7 @@
 2. Open Settings.
 3. Select Webcam & Timelapse on the left hand side
 4. Next to Stream URL, enter `http://[androidPhoneIP]:8080/video` replacing androidPhoneIP from the IP you got earlier.
-5. Next to Snapshot URL, enter `http://[androidPhoneIP]:8080/shot.jpg` replacing androidPhoneIP from the IP you got earlier.
+5. Next to Snapshot URL, enter `http://[androidPhoneIP]:8080/shot.jpg` replacing androidPhoneIP from the IP you got earlier. If you get "Could not retrieve snapshot URL, please double check the URL" try `http://[androidPhoneIP]:8080/photo.jpg` instead.
 6. Change the orientation/rotation to suite your needs. 
 
 ## Getting it to work outside your network
