@@ -53,6 +53,7 @@ Addons and supporting projects
 * [PrinterView](https://github.com/quillford/PrinterView): a simple web app for viewing the status of multiple OctoPrint instances. Also works well on mobile.
 * [OctoControl (Pebble)](https://github.com/quillford/OctoControl-Pebble): A Pebble smartwatch app for controlling your printer
 * [Octowatch](https://github.com/jjg/octowatch) by [Jason Gullickson](https://github.com/jjg): A [Pebble](https://getpebble.com/) app for monitoring your printing progress directly on your wrist.
+* [OctoPrint-TFT](https://github.com/mcuadros/OctoPrint-TFT): A OctoPrint touch interface for TFT touch modules
 
 Plugins
 -------
