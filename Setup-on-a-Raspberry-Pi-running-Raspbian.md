@@ -109,11 +109,25 @@ Webcam
 If you also want webcam and timelapse support, you'll need to download and compile MJPG-Streamer:
 
     cd ~
-    sudo apt-get install subversion libjpeg62-turbo-dev imagemagick libav-tools libv4l-dev cmake
+    sudo apt-get install subversion libjpeg62-turbo-dev imagemagick ffmpeg libv4l-dev cmake
     git clone https://github.com/jacksonliam/mjpg-streamer.git
     cd mjpg-streamer/mjpg-streamer-experimental
     export LD_LIBRARY_PATH=.
     make
+
+---
+
+**Heads-up**: The required packages depend on the underlying version of Debian! The above is what should work on the current Debian Stretch based images of Raspbian.
+
+For Jessie use:
+
+    sudo apt-get install subversion libjpeg62-turbo-dev imagemagick libav-tools libv4l-dev cmake
+
+For Wheezy or older (you should update...) use:
+
+    sudo apt-get install subversion libjpeg8-dev imagemagick libav-tools libv4l-dev cmake
+
+---
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:
 
@@ -148,6 +162,8 @@ Please be aware that YUV mode will put additional strain on your Raspi's CPU whi
 
     ./mjpg_streamer -i "./input_raspicam.so -fps 5" -o "./output_http.so" 
 
+----
+
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps. (If you get an error message about missing files or directories calling the output plugin with -o "./output_http.so -w ./www" should help.)
 
 Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it:
@@ -155,7 +171,20 @@ Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add
     webcam:
       stream: http://<your Raspi's IP>:8080/?action=stream
       snapshot: http://127.0.0.1:8080/?action=snapshot
+      ffmpeg: /usr/bin/ffmpeg
+
+---
+
+**Heads-up**: If you are still using a Raspbian image based on Debian Jessie or older, this should be
+
+    webcam:
+      stream: http://<your Raspi's IP>:8080/?action=stream
+      snapshot: http://127.0.0.1:8080/?action=snapshot
       ffmpeg: /usr/bin/avconv
+
+instead.
+
+---
 
 Restart the OctoPrint server, _clear the cache on your browser_ and reload the OctoPrint page. You should now see the stream from the webcam in the "Control" tab, and a "Timelapse" tab with options.
 
