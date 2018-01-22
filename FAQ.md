@@ -32,15 +32,6 @@
     * [OctoPrint can't connect to my printer](#octoprint-cant-connect-to-my-printer)
     * ["Upload to SD" takes too long!](#upload-to-sd-takes-too-long)
 
-  * **When your printer is running the Marlin firmware...**
-
-    * [I cannot select files on the printer's SD card](#i-cannot-select-files-on-the-printers-sd-card)
-    * [I cannot select and start printing files on the printer's SD card](#i-cannot-select-and-start-printing-files-on-the-printers-sd-card)
-    * [I cannot write to files on the printer's SD card](#i-cannot-write-to-files-on-the-printers-sd-card)
-    * [When I delete a file from the printer's SD card, the communication stalls](#when-i-delete-a-file-from-the-printers-sd-card-the-communication-stalls)
-    * [Messages I sent to the printer via M117 are truncated](#messages-i-sent-to-the-printer-via-m117-are-truncated)
-    * [I have my printer set to a language that is not english and OctoPrint doesn't work properly](#i-have-my-printer-set-to-a-language-that-is-not-english-and-octoprint-doesnt-work-properly)
-
   * **Updating OctoPrint**
 
     * [Changes in OctoPrint are not reflected on the UI](#changes-in-octoprint-are-not-reflected-on-the-ui)
@@ -53,7 +44,21 @@
     * [I got some error about "no suitable distribution" during update and now my server won't start](#i-got-some-error-about-no-suitable-distribution-during-update-and-now-my-server-wont-start)
     * [How can I roll back to an earlier version after an update?](#how-can-i-roll-back-to-an-earlier-version-after-an-update)
 
-  * **OctoPi**
+  * **Firmware related**
+    * **Marlin**
+      * [I cannot select files on the printer's SD card](#i-cannot-select-files-on-the-printers-sd-card)
+      * [I cannot select and start printing files on the printer's SD card](#i-cannot-select-and-start-printing-files-on-the-printers-sd-card)
+      * [I cannot write to files on the printer's SD card](#i-cannot-write-to-files-on-the-printers-sd-card)
+      * [When I delete a file from the printer's SD card, the communication stalls](#when-i-delete-a-file-from-the-printers-sd-card-the-communication-stalls)
+      * [Messages I sent to the printer via M117 are truncated](#messages-i-sent-to-the-printer-via-m117-are-truncated)
+      * [I have my printer set to a language that is not english and OctoPrint doesn't work properly](#i-have-my-printer-set-to-a-language-that-is-not-english-and-octoprint-doesnt-work-properly)
+
+  * **Printer model related**
+    * **Original Prusa**
+      * [Prints on my MK2/MK2s/MK3 running firmware 3.1.0 keep stalling!](#prints-on-my-mk2mk2smk3-running-firmware-310-keep-stalling)
+      * [OctoPrint keeps running into endless communication issues running firmware 3.1.0 to 3.1.1 RC4](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-RC4)
+
+  * **OctoPi related**
 
     * [How can I find out the version of OctoPi I'm running](#how-can-i-find-out-the-version-of-octopi-im-running)
     * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
@@ -68,6 +73,7 @@
     * [I need to change the port OctoPrint is listening on because I want to do a port forward and that port is already used in my router!](#i-need-to-change-the-port-octoprint-is-listening-on-because-i-want-to-do-a-port-forward-and-that-port-is-already-used-in-my-router)
     * [I want to flash a new image, how do I backup my OctoPrint settings](#i-want-to-flash-a-new-image-how-do-i-backup-my-octoprint-settings)
 
+----
 ----
 
 ## General
@@ -391,39 +397,6 @@ So if you need to upload files to your printer's SD, unplugging the SD and doing
 There might be additional options with WiFi-enabled SD cards (such as FlashAIR), but those usually need a patched firmware to work in printers, so this should be considered highly experimental and hence there's no supporting plugin for this yet.
 
 ----
-
-## When your printer is running the Marlin firmware...
-
-### I cannot select files on the printer's SD card
-
-There existed a bug in Marlin that truncated the last character of commands sent to it for `M23` (select file), `M28` and `M928` (start writing to file), `M30` (delete file), `M32` (select file and start printing it) and `M117` (display message on printer's LCD) under certain conditions. In the case of the SD card handling commands, that leads to truncating the last character of the file's name, thus leading to problems further down the road (the file not being found etc).
-
-Please make sure your version of Marlin includes [this commit that fixes the truncation](https://github.com/MarlinFirmware/Marlin/commit/2d22902d080b08c65ebdf5f8b3f03529ccd58144) or at least replicates it. If you don't compile your firmware yourself, please urge whoever is maintaining it for you (the vendor of your 3D printer or someone else) to make sure that fix is included in it.
-
-### I cannot select and start printing files on the printer's SD card
-
-Please refer to ["I cannot select files on the printer's SD card"](#i-cannot-select-files-on-the-printers-sd-card), this is caused by the same issue.
-
-### I cannot write to files on the printer's SD card
-
-Please refer to ["I cannot select files on the printer's SD card"](#i-cannot-select-files-on-the-printers-sd-card), this is caused by the same issue.
-
-### When I delete a file from the printer's SD card, the communication stalls
-
-There existed a bug in Marlin that caused the acknowledgement for the deletion of a file on the SD card to be formatted wrong (according to the common protocol -- the `ok` that finalizes the command processing was not on a different line but directly concatenated with the `File deleted:<filename>` message), making the mandatory `ok` look like it was part of the deleted file's name.
-
-Please make sure your version of Marlin includes [this commit which fixes the format of the acknowledgement](https://github.com/MarlinFirmware/Marlin/commit/0de826160ef590fbf2576d69299c8c4640fc9d94) or at least replicates it. If you don't compile your firmware yourself, please urge whoever is maintaining it for you (the vendor of your 3D printer or someone else) to make sure that fix is included in it.
-
-### Messages I sent to the printer via M117 are truncated
-
-Please refer to ["I cannot select files on the printer's SD card"](#i-cannot-select-files-on-the-printers-sd-card), this is caused by the same issue.
-
-### I have my printer set to a language that is not english and OctoPrint doesn't work properly
-
-The communication between hosts (e.g. OctoPrint) and printer firmware (e.g. Marlin) underlies a agreed upon protocol, readable by humans and machines, in english language. Marlin used to contain code that sadly also translated the protocol messages into the selected display language (e.g. German, Spanish, Italian, ...). 
-
-Please make sure your version of Marlin includes [this commit that returns the protocol messages back to english-only](https://github.com/MarlinFirmware/Marlin/commit/1e9dc851489c4abde5530741136e33d63b6ee5a1) or at least replicates it. If you don't compile your firmware yourself, please urge whoever is maintaining it for you (the vendor of your 3D printer or someone else) to make sure that fix is included in it.
-
 ----
 
 ## Updating OctoPrint
@@ -545,7 +518,66 @@ Then restart OctoPrint.
 
 **Note**: If you did not follow the [general installation instructions](https://github.com/foosel/OctoPrint#installation) or any of the manual setup guides on the wiki, you might have to adjust the path to the virtual environment into which you installed OctoPrint (`venv` in the above steps).
 
-## OctoPi
+----
+----
+
+## Firmware related
+
+### Marlin
+
+#### I cannot select files on the printer's SD card
+
+There existed a bug in Marlin that truncated the last character of commands sent to it for `M23` (select file), `M28` and `M928` (start writing to file), `M30` (delete file), `M32` (select file and start printing it) and `M117` (display message on printer's LCD) under certain conditions. In the case of the SD card handling commands, that leads to truncating the last character of the file's name, thus leading to problems further down the road (the file not being found etc).
+
+Please make sure your version of Marlin includes [this commit that fixes the truncation](https://github.com/MarlinFirmware/Marlin/commit/2d22902d080b08c65ebdf5f8b3f03529ccd58144) or at least replicates it. If you don't compile your firmware yourself, please urge whoever is maintaining it for you (the vendor of your 3D printer or someone else) to make sure that fix is included in it.
+
+#### I cannot select and start printing files on the printer's SD card
+
+Please refer to ["I cannot select files on the printer's SD card"](#i-cannot-select-files-on-the-printers-sd-card), this is caused by the same issue.
+
+#### I cannot write to files on the printer's SD card
+
+Please refer to ["I cannot select files on the printer's SD card"](#i-cannot-select-files-on-the-printers-sd-card), this is caused by the same issue.
+
+#### When I delete a file from the printer's SD card, the communication stalls
+
+There existed a bug in Marlin that caused the acknowledgement for the deletion of a file on the SD card to be formatted wrong (according to the common protocol -- the `ok` that finalizes the command processing was not on a different line but directly concatenated with the `File deleted:<filename>` message), making the mandatory `ok` look like it was part of the deleted file's name.
+
+Please make sure your version of Marlin includes [this commit which fixes the format of the acknowledgement](https://github.com/MarlinFirmware/Marlin/commit/0de826160ef590fbf2576d69299c8c4640fc9d94) or at least replicates it. If you don't compile your firmware yourself, please urge whoever is maintaining it for you (the vendor of your 3D printer or someone else) to make sure that fix is included in it.
+
+#### Messages I sent to the printer via M117 are truncated
+
+Please refer to ["I cannot select files on the printer's SD card"](#i-cannot-select-files-on-the-printers-sd-card), this is caused by the same issue.
+
+#### I have my printer set to a language that is not english and OctoPrint doesn't work properly
+
+The communication between hosts (e.g. OctoPrint) and printer firmware (e.g. Marlin) underlies a agreed upon protocol, readable by humans and machines, in english language. Marlin used to contain code that sadly also translated the protocol messages into the selected display language (e.g. German, Spanish, Italian, ...). 
+
+Please make sure your version of Marlin includes [this commit that returns the protocol messages back to english-only](https://github.com/MarlinFirmware/Marlin/commit/1e9dc851489c4abde5530741136e33d63b6ee5a1) or at least replicates it. If you don't compile your firmware yourself, please urge whoever is maintaining it for you (the vendor of your 3D printer or someone else) to make sure that fix is included in it.
+
+----
+----
+
+## Printer model related
+
+### Original Prusa
+
+#### Prints on my MK2/MK2s/MK3 running firmware 3.1.0 keep stalling!
+
+It looks like this firmware version has a [bug that causes resend requests to (sometimes?) be sent without the needed `ok`](https://github.com/prusa3d/Prusa-Firmware/issues/331),
+causing OctoPrint to stall since it doesn't get a signal from the firmware to proceed with sending lines to it.
+
+OctoPrint does have a workaround for this in place that should solve this until a firmware side fix is in place. Check Settings >
+Serial Connection > Advanced Options > Simulate an additional `ok` for resend requests.
+
+#### OctoPrint keeps running into endless communication issues running firmware 3.1.0 to 3.1.1 RC4
+
+[This is a known issueat least with firmware 3.1.1 RC1 through RC4 on the MK3](https://shop.prusa3d.com/forum/original-prusa-i3-mk3-f30/octoprint-issues-and-tips-t13156.html#p58789). Make sure to use 3.1.1 RC5 or later which is supposed to fix this. 
+
+----
+----
+
+## OctoPi related
 
 ### How can I find out the version of OctoPi I'm running?
 
