@@ -180,7 +180,7 @@ Tested and works
 
 * [Monoprice Maker Select Plus](https://www.monoprice.com/product?p_id=15711)
    * Tested by [Jedashford](https://github.com/Jedashford) using OctoPrint 1.3.2 running raspberry pi B+
-   * Serial connection is 11520 baud (wouldn't work on 250000)
+   * Serial connection is 115200 baud (wouldn't work on 250000)
 
 * [Monoprice Select Mini 3D](http://www.monoprice.com/product?p_id=15365)
    * Tested by [Ulmeck] (https://github.com/ulmeck)
@@ -188,7 +188,7 @@ Tested and works
    * Closed hardware and firmware, but Marlin compatible (mostly)
 
 * [Monoprice Maker Select (v2.0)](http://www.monoprice.com/product?p_id=13860)
-   * Tested by [naschorr] (https://github.com/naschorr) using OctoPrint 1.3.0 (OctoPi version) on a Raspberry Pi B+ at 11520 baud
+   * Tested by [naschorr] (https://github.com/naschorr) using OctoPrint 1.3.0 (OctoPi version) on a Raspberry Pi B+ at 115200 baud
    * The printer itself is running the stock Maker Select firmware (Repetier based?)
 
 * [Robo 3D R1 Plus](http://bit.ly/2jCSUDh)
@@ -220,7 +220,7 @@ Tested and works
 * Tevo Tarantula
    * Tested by [TheAssassin](https://github.com/TheAssassin)
    * Test device: Raspberry Pi 1 B with OctoPi
-   * Connected via USB (`/dev/ttyUSB0`), baudrate 25000
+   * Connected via USB (`/dev/ttyUSB0`), baudrate 250000
    * Printer firmware:
      * Used for tests: Marlin (Customized version based on https://github.com/JimBrown/MarlinTarantula)
      * Did not test stock firmware, as some steppers were turning in the wrong direction, so I had to flash Marlin to get it to print at all
