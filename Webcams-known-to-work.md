@@ -81,7 +81,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Tevion MD 85872 | 0ac8:3420| `-r VGA -f 30` | Tested on Octopi 1.3.0 [wlma]; same chip as Z-Star Venus
 | TeckNet C016 | 058f:3841 | `-r VGA -f 1 -y` | Tested on Octopi 1.3.2 - [micdenny](https://github.com/micdenny)
 | TeckNet HTD205 | 058f:3832 | `-r FHD` | Tested on RaspPI 3 - Octopi 1.3.2
-| Teslong Borescope | f007:a999 | `-r 640x480 -f 10 -y`<br>`-r 1280x720 -f 10 -y`<br>`-r 1600x1200 -f 10 -y` | **Add to octopi.txt:**<br>`additional_brokenfps_usb_devices=("f007:a999")` to octopi.txt<br><br><p>Tested on Raspberry Pi 3 running Octoprint v1.3.6, OctoPi 0.14.0<p>The Teslong Borescope is commonly sold under the "Potensic" brand.  This version is 2-megapixels, semi-rigid inspection cable with an LED dimmer control on the cable.  Runs in MJPG mode.
+| Teslong Borescope | f007:a999 | `-r 640x480 -f 10 -y`<br>`-r 1280x720 -f 10 -y`<br>`-r 1600x1200 -f 10 -y` | **Add to octopi.txt:**<br>`additional_brokenfps_usb_devices=("f007:a999")` <br><br><p>Tested on Raspberry Pi 3 running Octoprint v1.3.6, OctoPi 0.14.0<p>The Teslong Borescope is commonly sold under the "Potensic" brand.  This version is 2-megapixels, semi-rigid inspection cable with an LED dimmer control on the cable.  Runs in MJPG mode.
 | Trust Spotlight | 0c45:62c0 | `-r VGA -f 1 -y` | Tested on Octopi
 | Trust Trino 720P | | `-r VGA -f 10` | Tested on OctoPi - [LangBalthazar](https://github.com/LangBalthazar)
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
