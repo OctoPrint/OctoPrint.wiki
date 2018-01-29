@@ -55,8 +55,8 @@
 
   * **Printer model related**
     * **Original Prusa**
-      * [Prints on my MK2/MK2s/MK3 running firmware 3.1.0 keep stalling!](#prints-on-my-mk2mk2smk3-running-firmware-310-keep-stalling)
-      * [OctoPrint keeps running into endless communication issues running firmware 3.1.0 to 3.1.1 RC4](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-RC4)
+      * [Prints on my MK2/MK2s/MK3 running firmware 3.1.0 keep stalling!](#prints-keep-stalling-after-a-resend-request)
+      * [OctoPrint keeps running into endless communication issues running firmware 3.1.0 to 3.1.1 RC4](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-rc4)
 
   * **OctoPi related**
 
@@ -563,9 +563,9 @@ Please make sure your version of Marlin includes [this commit that returns the p
 
 ### Original Prusa
 
-#### Prints on my MK2/MK2s/MK3 keep stalling!
+#### Prints keep stalling after a resend request from the firmware!
 
-If you are running firmware 3.1.0 to 3.1.1 RC4 [please continue reading here](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-RC4) since that firmware versions are known to cause severe serial communication issues thanks to the Linear Advance feature being enabled. For earlier firmware versions read on.
+If you are running firmware 3.1.0 to 3.1.1 RC4 [please continue reading here](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-rc4) since that firmware versions are known to cause severe serial communication issues thanks to the Linear Advance feature being enabled. For earlier firmware versions read on.
 
 It looks like the Prusa firmware up until 3.1.1 RC5 has a [bug that causes resend requests to (sometimes?) be sent without the needed `ok`](https://github.com/prusa3d/Prusa-Firmware/issues/331),
 causing OctoPrint to stall since it doesn't get a signal from the firmware to proceed with sending lines to it.
