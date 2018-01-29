@@ -563,17 +563,23 @@ Please make sure your version of Marlin includes [this commit that returns the p
 
 ### Original Prusa
 
-#### Prints on my MK2/MK2s/MK3 running firmware 3.1.0 keep stalling!
+#### Prints on my MK2/MK2s/MK3 keep stalling!
 
-It looks like this firmware version has a [bug that causes resend requests to (sometimes?) be sent without the needed `ok`](https://github.com/prusa3d/Prusa-Firmware/issues/331),
+If you are running firmware 3.1.0 to 3.1.1 RC4 [please continue reading here](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-RC4) since that firmware versions are known to cause severe serial communication issues thanks to the Linear Advance feature being enabled. For earlier firmware versions read on.
+
+It looks like the Prusa firmware up until 3.1.1 RC5 has a [bug that causes resend requests to (sometimes?) be sent without the needed `ok`](https://github.com/prusa3d/Prusa-Firmware/issues/331),
 causing OctoPrint to stall since it doesn't get a signal from the firmware to proceed with sending lines to it.
 
 OctoPrint does have a workaround for this in place that should solve this until a firmware side fix is in place. Check Settings >
-Serial Connection > Advanced Options > Simulate an additional `ok` for resend requests.
+Serial Connection > Advanced Options > Simulate an additional `ok` for resend requests. 
 
 #### OctoPrint keeps running into endless communication issues running firmware 3.1.0 to 3.1.1 RC4
 
-[This is a known issueat least with firmware 3.1.1 RC1 through RC4 on the MK3](https://shop.prusa3d.com/forum/original-prusa-i3-mk3-f30/octoprint-issues-and-tips-t13156.html#p58789). Make sure to use 3.1.1 RC5 or later which is supposed to fix this. 
+[This is a known issue at least with firmware 3.1.1 RC1 through RC4 on the MK3](https://shop.prusa3d.com/forum/original-prusa-i3-mk3-f30/octoprint-issues-and-tips-t13156.html#p58789) and also [3.1.0 on MK2/MK2s](https://github.com/prusa3d/Prusa-Firmware/issues/410). Apparently the "Linear Advance" feature causes severe issues in general serial communication due to timing and overload issues. 
+
+For MK2/MK2s downgrade to [3.0.12](https://github.com/prusa3d/Prusa-Firmware/releases/tag/v3.0.12) (without Linear Advance) until a fixed build is available.
+
+For MK3 make sure to use [3.1.1-RC5](https://github.com/prusa3d/Prusa-Firmware/releases/tag/v3.1.1-RC5) or later (also without Linear Advance) which is supposed to fix this. 
 
 ----
 ----
