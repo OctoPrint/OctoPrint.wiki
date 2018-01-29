@@ -55,7 +55,7 @@
 
   * **Printer model related**
     * **Original Prusa**
-      * [Prints on my MK2/MK2s/MK3 running firmware 3.1.0 keep stalling!](#prints-keep-stalling-after-a-resend-request-from-the-firmware)
+      * [Prints keep stalling after a resend request from the firmware!](#prints-keep-stalling-after-a-resend-request-from-the-firmware)
       * [OctoPrint keeps running into endless communication issues running firmware 3.1.0 to 3.1.1 RC4](#octoprint-keeps-running-into-endless-communication-issues-running-firmware-310-to-311-rc4)
 
   * **OctoPi related**
