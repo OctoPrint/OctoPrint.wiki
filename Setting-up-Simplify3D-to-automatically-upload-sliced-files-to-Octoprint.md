@@ -15,4 +15,6 @@ In Simplify3D select edit process and change to the scripts tab.  In additional 
 ` curl -k -H "X-Api-Key: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -F "select=false" -F "print=false" -F "file=@[output_filepath]" "http://IPADDRESS/api/files/local"
 {STRIP ";   postProcessing"} `
 
-the {STRIP ";   postProcessing"} line is missing from other guides for this.  Without this line the above code is added as part of the uploaded GCODE file, exposing your API key.  This way is more secure.  Enjoy!
+the {STRIP ";   postProcessing"} line is missing from other guides for this.  Without this line the above code is added as part of the uploaded GCODE file, exposing your API key.  This way is more secure. 
+
+To finally upload the gcode to Octoprint, you save the gcode from Simplify3D to a temporary folder. As soon as you save the file, the gcode automatically get uploaded to Octoprint. You can delete the temporary created gcode later. Enjoy!
