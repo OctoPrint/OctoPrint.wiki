@@ -55,3 +55,4 @@ Add yours if you do this and it works.
 * Ulefone Power - D-e-k-k-i-a
 * Ulefone S8 - unixb0y
 * HTC Desire C (With CyanogenMod 10) - D-e-k-k-i-a
+* Motorola Droid MAXX 1 - axstepko
