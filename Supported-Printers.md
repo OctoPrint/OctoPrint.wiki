@@ -229,6 +229,19 @@ Tested and works
    * OctoPrint Version: 1.3.4 
    * OctoPi Version: 0.14.0 (`2017-06-21-octopi-jessie-lite-0.14.0.img`)
    * User experience: works fine, except for being a bit laggy
+
+* Tevo Tornado
+   * Tested by [Skystriker](https://github.com/Skystriker)
+   * Test device: Raspberry Pi 1 B with OctoPi
+   * Connected via USB, baudrate 150200, dwc_otg.speed=1 has be inserted into /boot/cmdline.txt
+   * Printer firmware:
+     * Used for tests: Marlin (Customized version)
+     * Stock firmware does NOT work with Octoprint
+   * Printer mainboard: stock (RAMPS 1.4)
+   * [Wikipedia reference](http://reprap.org/wiki/RAMPS_1.4)
+   * OctoPrint Version: 1.3.6 
+   * User experience: works fine, compatible with Plugins
+
 * JGAurora A5
    * Tested by Florian Werbinek
    * Test device: Raspberry Pi 3 with OctoPi
