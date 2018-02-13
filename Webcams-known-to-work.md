@@ -60,7 +60,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C930e |  | `-r 1920x1080 -f 10` | Tested on Raspberry Pi 3 - [grumpytechie](https://github.com/grumpytechie)
 | Microsoft Lifecam Cinema | 045e: | `-r VGA -f 10` | sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270 - [foosel](https://github.com/foosel)
 | Microsoft LifeCam Cinema | 045e: | `-r HD -f 20` | Tested on CubieBoard2 1280x720 @ 10-15fps - [chron0](https://github.com/chron0)
-| Microsoft Lifecam HD-3000 | 045e: | `-r HD -f 20` | Wade Hovind, can't get it to work - [byteborg](https://github.com/byteborg), tested and restart the Rpi. - neurohide
+| Microsoft Lifecam HD-3000 | 045e: | `-r HD -f 20` | Wade Hovind, can't get it to work - [byteborg](https://github.com/byteborg), tested and restart the Rpi. - neurohide, works out of the box with a RPi 2 - landei
 | Microsoft Lifecam Show | 045e: | `-r SVGA -f 20` | Tested on Raspberry Pi 3 - [gregington](http://github.com/gregington)
 | Microsoft Lifecam VX-2000 | 045e:0761 | `-r VGA -f 10` | Add additional_brokenfps_usb_devices=("046d:082b" "045e:0761") to /boot/octopi.txt - [jianC](https://github.com/jianC)
 | Microsoft Lifecam VX-3000 | 045e: | `-r VGA -f 10` | [cjmarzano](https://github.com/cjmarzano), please share your settings. VX-3000 does not work by default for me - [I-AM-EXFOLIATING](https://github.com/I-AM-EXFOLIATING)
