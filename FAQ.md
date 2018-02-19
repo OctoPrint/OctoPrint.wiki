@@ -31,6 +31,7 @@
     * [OctoPrint keeps running into communication errors and timeouts](#octoprint-keeps-running-into-communication-errors-and-timeouts)
     * [OctoPrint can't connect to my printer](#octoprint-cant-connect-to-my-printer)
     * ["Upload to SD" takes too long!](#upload-to-sd-takes-too-long)
+    * [I get something about there being a new pip version, is this a problem and how do I make this message go away?](#i-get-something-about-there-being-a-new-pip-version-is-this-a-problem-and-how-do-i-make-this-message-go-away)
 
   * **Updating OctoPrint**
 
@@ -71,7 +72,7 @@
     * [How can I change mjpg-streamer parameters on OctoPi?](#how-can-i-change-mjpg-streamer-parameters-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
     * [I need to change the port OctoPrint is listening on because I want to do a port forward and that port is already used in my router!](#i-need-to-change-the-port-octoprint-is-listening-on-because-i-want-to-do-a-port-forward-and-that-port-is-already-used-in-my-router)
-    * [I want to flash a new image, how do I backup my OctoPrint settings](#i-want-to-flash-a-new-image-how-do-i-backup-my-octoprint-settings)
+    * [I want to flash a new image, how do I backup my OctoPrint settings](#i-want-to-flash-a-new-image-how-do-i-backup-my-octoprint-settings) 
 
 ----
 ----
@@ -396,6 +397,32 @@ Yes, and this is sadly something OctoPrint won't be able to change. The only way
 So if you need to upload files to your printer's SD, unplugging the SD and doing that directly on your PC via a card reader is usually the faster option.
 
 There might be additional options with WiFi-enabled SD cards (such as FlashAIR), but those usually need a patched firmware to work in printers, so this should be considered highly experimental and hence there's no supporting plugin for this yet.
+
+### I get something about there being a new pip version, is this a problem and how do I make this message go away?
+
+``pip`` is Python's package manager. It is not a part of OctoPrint, but OctoPrint uses it for managing plugins and also updating itself. ``pip`` likes to tell users if there's a new version of itself via a message looking like this:
+
+```
+You are using pip version 8.1.1, however version 9.0.1 is available.
+You should consider upgrading via the 'pip install --upgrade pip' command.
+```
+
+This is nothing to get alarmed about and most importantly it is not an error in any way. OctoPrint will just happily continue to use the current ``pip`` version, but it can't stop ``pip`` from printing out this message.
+
+If you nevertheless really want to update ``pip``, you need to do some steps on the command line. **If you are running OctoPi**, connect to your instance via SSH and then run these commands:
+
+```
+source ~/oprint/bin/activate
+pip install --upgrade pip
+```
+
+If you've performed a manual install of OctoPrint however, it will be something along the lines of this instead:
+
+```
+cd /path/to/OctoPrint
+source ./venv/bin/activate
+pip install --upgrade pip
+```
 
 ----
 ----
