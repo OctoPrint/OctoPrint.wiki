@@ -588,7 +588,9 @@ For MK3 make sure to use [3.1.1-RC5](https://github.com/prusa3d/Prusa-Firmware/r
 
 ### How can I find out the version of OctoPi I'm running?
 
-You can find out your OctoPi version by SSHing into your OctoPi instance and then doing `cat /etc/octopi_version`. OctoPi 0.14 and newer will also print the version directly on login via SSH.
+If you are running OctoPrint 1.3.6 or higher, your version of OctoPi will be displayed next to OctoPrint's version in the lower left corner of the web interface.
+
+You can also find out your OctoPi version by SSHing into your OctoPi instance and then doing `cat /etc/octopi_version`. OctoPi 0.14 and newer will also print the version directly on login via SSH.
 
 ### How do I have to configure the webcam URLs in OctoPrint so that everything will work?
 
