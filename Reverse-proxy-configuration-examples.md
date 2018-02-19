@@ -136,6 +136,10 @@ For Apache (with `mod_proxy` and `mod_headers` enabled) the basic configuration 
     <Location />
       ProxyPass http://<myOctoPrintHost>:5000/
       ProxyPassReverse http://<myOctoPrintHost>:5000/
+      RewriteEngine on
+      RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC]
+      RewriteCond %{HTTP:CONNECTION} Upgrade$ [NC]
+      RewriteRule .* ws://<myOctoPrintHost>:5000%{REQUEST_URI} [P]
     </Location>
 
 or with https:
@@ -144,6 +148,10 @@ or with https:
       ProxyPass http://<myOctoPrintHost>:5000/
       ProxyPassReverse http://<myOctoPrintHost>:5000/
       RequestHeader set X-SCHEME https
+      RewriteEngine on
+      RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC]
+      RewriteCond %{HTTP:CONNECTION} Upgrade$ [NC]
+      RewriteRule .* ws://<myOctoPrintHost>:5000%{REQUEST_URI} [P]
     </Location>
 
 If you want to use a different base URL, the configuration needs to reflect this:
@@ -152,6 +160,10 @@ If you want to use a different base URL, the configuration needs to reflect this
       ProxyPass http://<myOctoPrintHost>:5000/
       ProxyPassReverse http://<myOctoPrintHost>:5000/
       RequestHeader set X-SCRIPT-NAME /octoprint/
+      RewriteEngine on
+      RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC]
+      RewriteCond %{HTTP:CONNECTION} Upgrade$ [NC]
+      RewriteRule .* ws://<myOctoPrintHost>:5000%{REQUEST_URI} [P]
     </Location>
 
 If you also want to use https:
@@ -161,6 +173,8 @@ If you also want to use https:
       ProxyPassReverse http://<myOctoPrintHost>:5000/
       RequestHeader set X-SCRIPT-NAME /octoprint/
       RequestHeader set X-SCHEME https
+      RewriteEngine on
+      RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC]
+      RewriteCond %{HTTP:CONNECTION} Upgrade$ [NC]
+      RewriteRule .* ws://<myOctoPrintHost>:5000%{REQUEST_URI} [P]
     </Location>
-
-**Note** SockJS will not be able to communicate via native websockets with this, but it will fall back gracefully on XHR-Streaming.
