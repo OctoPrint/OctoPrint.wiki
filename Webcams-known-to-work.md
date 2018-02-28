@@ -11,6 +11,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 |--------|-------|--------------------|-----------------|
 | Advent AWCAMHD15, AUSDOM AW615 | 0bda:58b0 | default | add device id to broken fps devices in octopi.txt - [grafster](https://github.com/grafster)
 | Cimkiz A871 | 1908:2310 | `-r 640x680` | Does not work with -f. Tested on RasPi 3, OctoPi 0.14.0 
+| Wilko W460186 GEMBIRD | 1908:2310 | `-r 640x480 -f 15` | Only works at 30 or 15 fps. Tested on Raspi 3, Octopi 1.3.6.
 | Creative Live! Cam Optia AF | 041e: | `-r VGA -f 10` | Tested on Raspberry Pi; 10-30fps - [daprice](https://github.com/daprice)
 | Creative Live! Cam Vista IM (VF0420) | 041e: | `-r VGA -f 10` | Tested on BeagleBone Black - [imrahil](https://github.com/imrahil)
 | Creative Live! Cam Sync HD (VF0770) | 041e:4095 | `-r HD -f 5` | Tested on Nexx WT3020 running OpenWRT - [sanchosk](https://github.com/sanchosk) | 30fps works, too
