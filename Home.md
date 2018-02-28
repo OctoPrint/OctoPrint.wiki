@@ -84,6 +84,7 @@ Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Transl
 
 * [french pack for 1.3.0](http://213.245.227.149:180/openupload/www/?a=d&i=JUOTqWDm39)
 * [Polish (pl_PL) pack for OctoPrint 1.3.1+](https://github.com/julianking/Polish-pl_PL-language-pack-for-OctoPrint)
+* [Catalan pack for 1.3.6](https://www.dropbox.com/s/0zauq0ny10xw8ip/OctoPrint-i18n-ca.zip)
 
 Compatibility
 -------------
