@@ -10,19 +10,20 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Camera | USBID | camera_usb_options | Tester Comments |
 |--------|-------|--------------------|-----------------|
 | Advent AWCAMHD15, AUSDOM AW615 | 0bda:58b0 | default | add device id to broken fps devices in octopi.txt - [grafster](https://github.com/grafster)
+| Chinese Endoscope 8mm | 038f:6001 | `-r HD -f 30` | Tested on Raspberry Pi 3 with OctoPi 0.13.0 - [michalzielanski](https://github.com/michalzielanski)
 | Cimkiz A871 | 1908:2310 | `-r 640x680` | Does not work with -f. Tested on RasPi 3, OctoPi 0.14.0 
-| Wilko W460186 GEMBIRD | 1908:2310 | `-r 640x480 -f 15` | Only works at 30 or 15 fps. Tested on Raspi 3, Octopi 1.3.6.
+| Clone - Generic |   | `-r VGA -f 30 -y` | Tested on Octopi 1.3.4 with Pi 3 <br/><img src="http://www.atera.com.br/imgadic/WC5MP-10041.1.jpg" alt="Clone Webcam" width="100px;"/><br/>[fabiocolella](https://github.com/fabiocolella)
 | Creative Live! Cam Optia AF | 041e: | `-r VGA -f 10` | Tested on Raspberry Pi; 10-30fps - [daprice](https://github.com/daprice)
 | Creative Live! Cam Vista IM (VF0420) | 041e: | `-r VGA -f 10` | Tested on BeagleBone Black - [imrahil](https://github.com/imrahil)
 | Creative Live! Cam Sync HD (VF0770) | 041e:4095 | `-r HD -f 5` | Tested on Nexx WT3020 running OpenWRT - [sanchosk](https://github.com/sanchosk) | 30fps works, too
 | Cubeternet "zoom f=3.85mm Megapixel" | 1e4e:0110 | `-r VGA -f 10 -y` | Try omitting `-f` - [tkoester](https://github.com/tkoester)
 | Digitech 720p (Jaycar QC3203) | | `-r VGA -f 30 -y` | Needed to disable webcamd and autorun script to get working. - [Flirtle](https://github.com/Flirtle)
+| Docooler USB 2.0 12 Megapixel HD Camera Web Cam Model #:LYSB00OB88HI4-CMPTRACCS |  |`-r 640x480 -f30 `|Tested on Octopi 1.3.4 with Pi3 , only 30fps 
 | EeePC 701 (DEF-299) | | `-q 90 -y` | Tested on OctoPi - [jmceara](https://github.com/jmceara)
 | ELP-USBFHD01M-L28 | 05a3:9230 | `-r HD -f 60` | Tested on RasPi2 - [dpcrook](https://github.com/dpcrook)
 | GearHead WC7500HD | 0c45:6340 | `-r HD -y` | Tested on RasPi3 - Octopi 1.3.2
 | Generic Endoscope Amazon | 090c:037c | `-q 75 -y` | also add device id to broken fps devices in octopi.txt - [tommmtom](https://github.com/tommmtom)
 | Generic Endoscope eBay | 1908:2311 | `-r VGA -y` | Johnny Lindén
-| Chinese Endoscope 8mm | 038f:6001 | `-r HD -f 30` | Tested on Raspberry Pi 3 with OctoPi 0.13.0 - [michalzielanski](https://github.com/michalzielanski)
 | Generic GEMBIRD | | `-r 320x200 -f 15 -y`<br>`-r VGA -f 15 -y` | change `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"` in /scripts/webcamdaemon - [Carsten3P](http://github.com/Carsten3P),  (19-2-2016) - [Paco](http://github.com/JupaCreations), (13-may-2016) - gzcwnk
 | Generic IP Camera | | | Access directly using external IP address and port into the stream url (e.g `http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480`) - [LocalSpice](https://github.com/LocalSpice)
 | Genius WideCam F100 |  0458:708c | `-r 1920x1080 -f 30` gives full 16:9 frame @30fps<br>`-r 1920x1080 -f 5 -y` gives full 16:9 frame @5fps<br>`-r 1280x720 -f 30` gives full 16:9 frame @30fps<br>`-r 1280x720 -f 8 -y` gives full 16:9 frame @8fps<br>`-r 800x600 -f 30` gives cropped 4:3 frame @30fps<br>`-r 800x600 -f 10 -y` gives cropped 4:3 frame @10fps<br>Lower resolutions `640x360` , `352x288`, `320x240`, `176x144`, `160x120` all operate at `-f 30` both for MJPG as well as YUYV format. | The wide FOV gives the ability to position camera at a super short distance. Note that cropped frames are very usable as the camera is so wide that full 16:9 frame will show surroundings if you place it in corner (120° FOV!), the printbed easily fits within 4:3 cropped area for this webcam.<br>Tested on OctoPi w/ OctoPrint 1.3.2 and Raspberry Pi 1 Model B, both via direct connection and via powered USB hub. [kroko](https://github.com/kroko) <br> If the camera isn't working, try to set the FPS up to 30, 25 FPS might not work! [kr0l](https://github.com/kr0l)
@@ -37,6 +38,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Kodak S101 Webcam (Jeilin Technology Corp) | | `-r QVGA -f 15 -y` | Tested on Raspberry Pi - [morriscode](https://github.com/morriscode)
 | LG AN-VC500 | 043e:3012 | `-r VGA -f 10` | OctoPi - [tapiau] (https://github.com/tapiau)
 | Logilink UA0072a | | `-r VGA -f 30 -y` | Simply add the variable to `/boot/octopi.txt`. Tested on Raspberry Pi - [raffaCH](https://github.com/raffaCH)
+| LogiLink WebCam (Microdia Sonix USB 2.0 Camera) | 0c45:62c0 |`-r 320x240 -f 5 -y`|Tested on Octopi 1.3.2 with Pi one, 5-30fps - [xeonqq](https://github.com/xeonqq) <br> <img src="https://asset.conrad.com/media10/isa/160267/c1/-/de/990561_LB_00_FB/webcam-640-x-480-pixel-logilink-webcam-usb-mit-led-beleuchtung-klemm-halterung.jpg?x=520&y=520" width="75px;"/>|
 | Logitech Quickcam E3500 | 046d: | `-r QVGA -f 35` | Tested on Raspberry Pi - [foosel](https://github.com/foosel)
 | Logitech Quickcam for Notebooks Pro V-UAR38 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - OneEyeLeft
 | Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720 -f 10` | Tested on Raspberry Pi3 - MetalRush
@@ -78,6 +80,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | SJCAM SJ5000X | | `-r VGA -f 30` `-r HD -f 50`  | Tested on OctoPi - [N-Aero]
 | Sony PlayStation Eye | 1415:2000 | `-f 1 -q 75 -y` | Tested on Raspberry Pi; See talk below - [gluetolf](https://github.com/gluetolf)
 | Sony PlayStation 2 EyeToy | | `-r 640x480 -f 10 -y` | Tested on Raspberry Pi 3B running Octopi 1.3.0 [I-am-me] (https://github.com/I-am-me)
+| Suyin Corp. Acer CrystalEye Webcam | 064e:d101 | -f 25 -y | Tested on Arch Linux on Raspberry Pi while running Octoprint <br> <img src="http://i.imgur.com/vGb4srs.jpg" alt="Gsou Webcam" width="100px;"/> | 
 | SuperEyes Handheld Microscope B005 | | `-r VGA -y` | Adjustable zoom/focus, can be used as basic webcam (long distance/focus) or <3um resolution precise microscope for X/Y positioning (short distance/focus). - [mirage335] (https://github.com/mirage335)
 | Sweex WC066 | | `-r SVGA -f 15` | Tested on Octopi - [Stefan73] (https://github.com/Stefan73)
 | Tevion MD 85872 | 0ac8:3420| `-r VGA -f 30` | Tested on Octopi 1.3.0 [wlma]; same chip as Z-Star Venus
@@ -86,12 +89,11 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Teslong Borescope | f007:a999 | `-r 640x480 -f 10 -y`<br>`-r 1280x720 -f 10 -y`<br>`-r 1600x1200 -f 10 -y` | **Add to octopi.txt:**<br>`additional_brokenfps_usb_devices=("f007:a999")` <br><br><p>Tested on Raspberry Pi 3 running Octoprint v1.3.6, OctoPi 0.14.0<p>The Teslong Borescope is commonly sold under the "Potensic" brand.  This version is 2-megapixels, semi-rigid inspection cable with an LED dimmer control on the cable.  Runs in MJPG mode.
 | Trust Spotlight | 0c45:62c0 | `-r VGA -f 1 -y` | Tested on Octopi
 | Trust Trino 720P | | `-r VGA -f 10` | Tested on OctoPi - [LangBalthazar](https://github.com/LangBalthazar)
+| Wilko W460186 GEMBIRD | 1908:2310 | `-r 640x480 -f 15` | Only works at 30 or 15 fps. Tested on Raspi 3, Octopi 1.3.6.
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
 | Z-Star Venus | 0ac8:3420 | `-r VGA -f 30 -y` | <img src="http://www.dhresource.com/albu_201686569_00-1.0x0/gsou-t21-pc-webcam-built-in-microphone-pc.jpg" alt="Gsou Webcam" width="75px;"/>
 | Z-Star Vega | 0ac8:c302 | `-r VGA -f 30` |
-| Suyin Corp. Acer CrystalEye Webcam | 064e:d101 | -f 25 -y | Tested on Arch Linux on Raspberry Pi while running Octoprint <br> <img src="http://i.imgur.com/vGb4srs.jpg" alt="Gsou Webcam" width="100px;"/> | 
-|LogiLink WebCam (Microdia Sonix USB 2.0 Camera) | 0c45:62c0 |`-r 320x240 -f 5 -y`|Tested on Octopi 1.3.2 with Pi one, 5-30fps - [xeonqq](https://github.com/xeonqq) <br> <img src="https://asset.conrad.com/media10/isa/160267/c1/-/de/990561_LB_00_FB/webcam-640-x-480-pixel-logilink-webcam-usb-mit-led-beleuchtung-klemm-halterung.jpg?x=520&y=520" width="75px;"/>|
-|Docooler USB 2.0 12 Megapixel HD Camera Web Cam Model #:LYSB00OB88HI4-CMPTRACCS |  |`-r 640x480 -f30 `|Tested on Octopi 1.3.4 with Pi3 , only 30fps 
+
 
 The Raspberry Pi Camera
 * `./mjpg_streamer -i "input_raspicam.so $camera_usb_options" -o "output_http.so -w ./www"`
