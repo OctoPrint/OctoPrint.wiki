@@ -53,7 +53,7 @@ Running on http://0.0.0.0:5000/
 
 Create a service:
 ```
-$ nano /etc/systemd/system/octo.service
+# nano /etc/systemd/system/octo.service
 ```
 
 Add to the file:
