@@ -1,6 +1,6 @@
 Welcome to the OctoPrint wiki!
 
-[Frequently Asked Questions](https://github.com/foosel/OctoPrint/wiki/FAQ)
+[Frequently Asked Questions](https://discourse.octoprint.org/c/support/faq)
 --------------------------------------------------------------------------
 
 Configuring OctoPrint
