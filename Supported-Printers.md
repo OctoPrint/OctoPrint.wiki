@@ -31,6 +31,10 @@ Tested and works
     * /dev/ttyUSB0 at 115200 baud
   * tested by [cxt666](https://github.com/cxt666), Raspbian Jessie Lite with Octoprint 1.3.4, /dev/ttyUSB0 & 115200 baud
 
+* Anet E10 (Stock Firmware) Raspi3 on USB
+ * Auto settings
+  * Working (https://github.com/MrKekson/)
+
 * Bukobot
   * tested by [whosawhatsis](https://github.com/whosawhatsis), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 
