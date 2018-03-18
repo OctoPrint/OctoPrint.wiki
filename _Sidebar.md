@@ -1,6 +1,6 @@
-[Frequently Asked Questions](https://github.com/foosel/OctoPrint/wiki/FAQ)
+[Frequently Asked Questions](https://FAQ.octoprint.org)
 
-[How to file a bug report](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
+[How to file a bug report](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md#how-to-file-a-bug-report)
 
 [Documentation of the REST API, Events and Plugins](http://docs.octoprint.org/)
 
