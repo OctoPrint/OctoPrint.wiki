@@ -32,7 +32,7 @@ Tested and works
   * tested by [cxt666](https://github.com/cxt666), Raspbian Jessie Lite with Octoprint 1.3.4, /dev/ttyUSB0 & 115200 baud
 
 * Anet E10 (Stock Firmware) Raspi3 on USB
- * Auto settings
+  * Auto settings
   * Working (https://github.com/MrKekson/)
 
 * Bukobot
