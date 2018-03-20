@@ -25,14 +25,14 @@ Assorted Guides
 * [Setup on a Cosino with Mega 2560 extension running Debian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Cosino-with-Mega-2560-extension-running-Debian)
 * [Setup on a PCDuino](http://foreglance.com/20150607/setup-3d-printer-server-octoprint-on-pcduino/) [external link]
 * [Setup on OpenWrt Chaos Calmer](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-on-OpenWrt/) **[WIP]**
-* [Setup on Windows](https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows)
+* [Setup on Windows](https://discourse.octoprint.org/t/setting-up-octoprint-on-windows/383)
 * [Setup on Mac](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac)
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
 * [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 * [Cura integration: adding Cura as a slicing engine to OctoPrint](https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
 * [Reverse proxy configuration examples](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)
 * [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
-* [Using Release Channels](https://github.com/foosel/OctoPrint/wiki/Using-Release-Channels)
+* [Using Release Channels](https://discourse.octoprint.org/t/how-to-use-the-release-channels-to-help-test-release-candidates/402)
 * [OctoPrint and Ngrok](https://github.com/foosel/OctoPrint/wiki/OctoPrint-and-Ngrok)
 * [Using an Android phone as a webcam](https://github.com/foosel/OctoPrint/wiki/Using-an-Android-phone-as-a-webcam)
 
