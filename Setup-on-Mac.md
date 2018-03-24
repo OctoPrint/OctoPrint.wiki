@@ -28,7 +28,7 @@ The old instructions can still be found [in the history of this page](https://gi
 A version of Python 3 is already installed within OS X; however, OcoPrint requires Python 2.7, which can be installed with Homebrew as follows:
 
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-  * `brew install python`
+  * `brew install python@2`
 
 ### Install virtualenv
 
