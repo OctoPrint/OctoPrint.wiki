@@ -132,6 +132,10 @@ This is the easiest part. Just edit your OctoPrint configuration file, adding th
              type: command
              command: M81
 
+If you are not comfortable editing the ./octoprint/config.yaml file directly, you can also use the [Custom Control Editor](https://plugins.octoprint.org/plugins/customControl/) to add a section and the buttons.  
+
+If you would like to use the [PSU Control Plugin](https://github.com/kantlivelong/OctoPrint-PSUControl) then you can configure it this way as well: 
+
 
 Restart OctoPrint to reload the configuration file and under the Control tab you should see something like this:
 
