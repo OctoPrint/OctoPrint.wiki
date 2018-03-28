@@ -125,7 +125,6 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Scheme $scheme;
         proxy_set_header X-Script-Name /octoprint;
-
         proxy_http_version 1.1;
 
         client_max_body_size 0;    
