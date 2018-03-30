@@ -35,6 +35,10 @@ Tested and works
   * Auto settings
   * Working (https://github.com/MrKekson/)
 
+* Anycubic I3 MEGA
+  * Raspberry Pi running OctoPi @ 250000 baud rate, OctoPrint 1.3.6
+  * Tested by [HaraldMuehlhoffCC](https://github.com/HaraldMuehlhoffCC)
+
 * Bukobot
   * tested by [whosawhatsis](https://github.com/whosawhatsis), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 
