@@ -313,12 +313,15 @@ Needs a plugin to work
 Tested and definitely do not work
 ---------------------------------
 
+* Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
+
+* Flashforge Dreamer / Dremel: proprietary protocol and connection, nothing to be done, please complain to Flashforge or Dremel
+
+* Makerbot
+  * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot
+  * earlier versions: see the [GPX plugin](http://plugins.octoprint.org/plugins/gpx/)
+
 * Tinkerine [Ditto+](http://www.tinkerine.com/store/3d-printers/ditto-plus/)
   * Octopi cannot connect over usb out of the box.
   * Should probably work just fine though by [configuring an additional port pattern](https://github.com/foosel/OctoPrint/wiki/Configuration#serial) `/dev/cu.usbmodem*` like described [here](http://www.tinkerine.com/forum/?page_id=5/pronterface/using-pronterface-for-ditto#p109), can anyone confirm this (@rillian?)
   * Tested with Tinkerine Ditto Pro - works fine out of the box, no extra configuration needed.
-* Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
-* Makerbot
-  * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot
-  * earlier versions: see the [GPX plugin](http://plugins.octoprint.org/plugins/gpx/)
-* Flashforge Dreamer / Dremel: proprietary protocol and connection, nothing to be done, please complain to Flashforge or Dremel
