@@ -30,7 +30,7 @@ Assorted Guides
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
 * [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 * [Cura integration: adding Cura as a slicing engine to OctoPrint](https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
-* [Reverse proxy configuration examples](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)
+* [Reverse proxy configuration examples](https://discourse.octoprint.org/t/reverse-proxy-configuration-examples/1107)
 * [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
 * [Using Release Channels](https://discourse.octoprint.org/t/how-to-use-the-release-channels-to-help-test-release-candidates/402)
 * [OctoPrint and Ngrok](https://github.com/foosel/OctoPrint/wiki/OctoPrint-and-Ngrok)
