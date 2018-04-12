@@ -93,6 +93,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Trust Trino 720P | | `-r VGA -f 10` | Tested on OctoPi - [LangBalthazar](https://github.com/LangBalthazar)
 | Trust Multicover widescreen 720P |145f:016f | `-r 640x480 -f 10`<br />`-r 800x600 -f 10`<br />`-r 1280x720 -f 10`<br />Works also without the -f parameter | [145f:016f](https://www.trust.com/fr/product/16588-multicover-widescreen-hd-720p-webcam), Tested on OctoPrint 1.4-dev but should work with earlier releases. Seems to not support framerate under 10fps - [Gege2B](https://github.com/gege2b)
 | Wilko W460186 GEMBIRD | 1908:2310 | `-r 640x480 -f 15` | Only works at 30 or 15 fps. Tested on Raspi 3, Octopi 1.3.6.
+| YoLuke 720P Webcam | | `-r VGA -f 20` | Tested on OctoPi 1.3.7 with Pi 2B  - [Kryket](https://github.com/Kryket)
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
 | Z-Star Venus | 0ac8:3420 | `-r VGA -f 30 -y` | <img src="http://www.dhresource.com/albu_201686569_00-1.0x0/gsou-t21-pc-webcam-built-in-microphone-pc.jpg" alt="Gsou Webcam" width="75px;"/>
 | Z-Star Vega | 0ac8:c302 | `-r VGA -f 30` |
