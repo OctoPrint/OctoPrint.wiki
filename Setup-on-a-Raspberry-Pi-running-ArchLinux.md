@@ -1,6 +1,22 @@
-## The AUR way
+## Arch User Repository
 
-If you want to install OctoPrint without an virtualenv, you can use the packaged version from the AUR. If you are using an AUR helper like yaourt, simply install the `octoprint` package. If not, proceed as follows:
+### `octoprint-venv` virtualenv package 
+
+The dependencies from the official Arch Repos are too new for octoprint, therefore it is recommended to install in a python virtualenv, which just contains the correct/required dependency versions.
+
+Instead of going through the manual installation, you can use the [octoprint-venv AUR package](https://aur.archlinux.org/packages/octoprint-venv/) to do this.
+It will automatically install into a virtualenv placed in `/opt/octoprint`, create an specific octoprint user with the needed permissions and the systemd `octoprint.service`. 
+
+### `octoprint` package using system python dependencies 
+
+If you want to install OctoPrint without an virtualenv, you can use the [octoprint AUR package](https://aur.archlinux.org/packages/octoprint/)
+
+Please keep in mind that this is not the officially supported way, this AUR package uses patches to support newer versions of dependencies that the stable version of OctoPrint would not support just yet. It is currently not maintained and outdated though, see [the AUR package's detail page](https://aur.archlinux.org/packages/octoprint/).
+
+
+### Instructions
+
+If you are using an AUR helper like yaourt, simply install the `octoprint-venv` or `octoprint` package. If not, proceed as follows:
 
 1. Install the `base-devel` group and the `git` package: `pacman -S base-devel git`
 
@@ -10,9 +26,9 @@ If you want to install OctoPrint without an virtualenv, you can use the packaged
 
 4. Start building and installing the `octoprint` package: `makepkg -si`
 
-Please keep in mind that this is not the officially supported way, however, the AUR package uses patches to support newer versions of dependencies that the stable version of OctoPrint would not support just yet. Technically everything should work fine, if you encounter any issues it would be great if you could leave a comment on [the AUR package's detail page](https://aur.archlinux.org/packages/octoprint/).
+For more detailed information take a look at the [Arch Wiki](https://wiki.archlinux.org/index.php/Arch_User_Repository#Installing_packages).
 
-## The Virtualenv way
+## Manual installation
 ### Basic setup
 
 For the basic package you'll need Python 2.7, VirtualEnv, and GCC (`pacman -Sy python2 python2-virtualenv gcc`). OctoPrint's dependencies will be installed by the `setup.py` script:
