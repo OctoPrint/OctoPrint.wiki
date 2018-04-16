@@ -73,6 +73,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Microsoft Xbox360 Vision Camera | 045e: | `-r VGA -f 10` <br> `-r 800x600 -f 20`| Tested on OctoPi<br> Tested on RPi3 [WaltmanBeta]
 | Microsoft Xbox360 Kinect | | -r 640x480| Tested on OctoPi running Octoprint 1.3.6 <br> Tested on RPi3 [pepex150](https://github.com/pepex150)<br> Works but consumes 80% of cpu of 1 core.<br> Streaming doesn't work properly, you need to refresh the page to get a new frame.
 | Mobius ActionCam | 0603:1002 | `-r VGA -f 10` | Add the USB ID `additional_brokenfps_usb_devices=("046d:082b" "0603:1002")` to /boot/octopi.txt, and remove `-f` in `camera_usb_options="-r VGA "` - [gweber] (https://github.com/gweber)
+| Papalook PA150 | 0c45:6340 | `-r 64x360 -f 15 q=40` | needs `max_usb_current=1` added to /boot/config.txt, also works with `-r 1280x720` and `-f 30` but becomes laggy. Tested on RPi 3B - [lienbacher](https://github.com/lienbacher)
 | Philips SPC300NC | 0471: | `-r 352x288` | Tested on Ubuntu 13.10 - [superzerg](https://github.com/gluetolf)
 | Philips SPZ3000 | 0471: | `-f 20` | | Manuel
 | Potensic "2-in-1" Semi-Rigid Waterproof Borescope Inspection Camera | f007:a999 | `-r 640x480 -f 10 -y`<br>`-r 1280x720 -f 10 -y`<br>`-r 1600x1200 -f 10 -y` | **Add to octopi.txt:**<br>`additional_brokenfps_usb_devices=("f007:a999")`<br><br><p>Tested on Raspberry Pi 3 running Octoprint v1.3.6, OctoPi 0.14.0<p>This version is a rebranded "Teslong" 2-megapixel borescope that has an LED dimmer control on the cable.  Runs in MJPG mode.
