@@ -23,7 +23,7 @@ You simply add another 1k resistor across the existing one, and they'll happily 
 You'll need both 5v (for the relays) and 3v3 for the channel drive as these boards are active low 
 (ie you make IN1 LOW to turn on the relay)
 
-![relay board modification](https://www.element14.com/community/servlet/JiveServlet/showImage/2-208880-341237/DSC_2026+%28Small%29.JPG)
+![relay board modification](https://i.imgur.com/895pmdv.jpg)
 
 (in the picture you can see 2 resistors added, the board has 4 relays, you need to add 1 resistor in each relay)
 
