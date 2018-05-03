@@ -10,6 +10,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Camera | USBID | camera_usb_options | Tester Comments |
 |--------|-------|--------------------|-----------------|
 | Advent AWCAMHD15, AUSDOM AW615 | 0bda:58b0 | default | add device id to broken fps devices in octopi.txt - [grafster](https://github.com/grafster)
+| Chicony Electronics (HP Webcam) | 04f2:b016 | `-r 640x480 -f 10` | pulled from a HP DV2000 (pinout Yellow>Data+ Orange>Data- Red>5v Brown>NC Black>Gnd) - [war6000](https://github.com/war6000)|
 | Chinese Endoscope 8mm | 038f:6001 | `-r HD -f 30` | Tested on Raspberry Pi 3 with OctoPi 0.13.0 - [michalzielanski](https://github.com/michalzielanski)
 | Cimkiz A871 | 1908:2310 | `-r 640x680` | Does not work with -f. Tested on RasPi 3, OctoPi 0.14.0 
 | Clone - Generic |   | `-r VGA -f 30 -y` | Tested on Octopi 1.3.4 with Pi 3 <br/><img src="http://www.atera.com.br/imgadic/WC5MP-10041.1.jpg" alt="Clone Webcam" width="100px;"/><br/>[fabiocolella](https://github.com/fabiocolella)
