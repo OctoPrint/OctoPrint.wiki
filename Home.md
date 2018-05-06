@@ -53,6 +53,7 @@ Addons and supporting projects
 * [OctoControl (Pebble)](https://github.com/quillford/OctoControl-Pebble): A Pebble smartwatch app for controlling your printer
 * [Octowatch](https://github.com/jjg/octowatch) by [Jason Gullickson](https://github.com/jjg): A [Pebble](https://getpebble.com/) app for monitoring your printing progress directly on your wrist.
 * [OctoPrint-TFT](https://github.com/mcuadros/OctoPrint-TFT): A OctoPrint touch interface for TFT touch modules
+* [OctoClient](https://itunes.apple.com/app/apple-store/id1260531874?mt=8): iOS app for OctoPrint
 
 Plugins
 -------
