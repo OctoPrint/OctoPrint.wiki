@@ -303,6 +303,10 @@ Tested and works
 * Ultimaker2
   * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
 
+  * tested by [rneurink](https://github.com/rneurink), Baudrade 250000, [RaspiCam](http://www.raspberrypi.org/camera).
+    Using the [stock firmware](https://github.com/Ultimaker/Ultimaker2Marlin). The firmware needs to be edited if you want to be able to select sd files via the printer menu. The edited firmware can be found [here](https://github.com/rneurink/Ultimaker2Marlin)
+
+
 * Velleman K8200
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, stock Marlin firmware with baudrate of 250000 out of the box.
 
