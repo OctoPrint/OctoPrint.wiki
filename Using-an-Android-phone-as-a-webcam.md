@@ -56,3 +56,4 @@ Add yours if you do this and it works.
 * Ulefone S8 - unixb0y
 * HTC Desire C (With CyanogenMod 10) - D-e-k-k-i-a
 * Motorola Droid MAXX 1 - axstepko
+* Motorola MOTO G 4G 1st gen. - freerom
