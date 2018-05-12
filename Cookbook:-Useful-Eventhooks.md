@@ -145,6 +145,30 @@ The event hook will just do a simple CURL request:
       type: system
 
 ---
+## Push notifications for Android / iOS via IFTTT
+Since [IFTTT](https://ifttt.com/discover) added [maker webhooks](https://ifttt.com/maker_webhooks) you can now send notifications to your device of choice using via OctoPrint.
+
+- Go to [https://ifttt.com/maker_webhooks](https://ifttt.com/maker_webhooks) and click the Connect button
+- On the next page click [Settings](https://ifttt.com/services/maker_webhooks/settings)
+- Below 'Account Info' take note of your key at the end of your URL (after `/use/`): `https://maker.ifttt.com/use/example_WfkaP8ARec4jvrJm3Uk0tzlAeUDS`
+- Paste the following into your config.yaml, replacing the string of 'x' characters with your key:
+```yaml
+events:
+  enabled: True
+  subscriptions:
+  - event: PrintDone
+    command: curl -s
+      -F "value1={name}"
+      https://maker.ifttt.com/trigger/print_done/with/key/xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    type: system
+```
+- Save & restart OctoPrint
+- In the IFTTT app create a new applet and in the Search field for selecting a trigger service type `hook`. The only result will be 'Webhooks'. Click that, then click 'Receive a web request' on the next screen.
+- On the next screen, 'Complete trigger', type in `print_done` for the Event Name, then click 'Continue'
+- Click '+That' and choose 'Notifications' (or whatever you like) and then click 'Send a notification from the IFTTT app'
+- For the message, I erased what was there, typed in `Print done`, clicked 'Add ingredient' then 'Value1' (`Value1` will give you the file name that just printed). When done click 'Create action'.
+- Click 'Finish' and you're done!
+---
 ## Push notifications to iOS via Mail
 
 Pushover is nice, but not free. 
