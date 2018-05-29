@@ -305,7 +305,7 @@ To do this simply add iptables rules like this:
 
 Replace the interface with eth0, if you happen to use ethernet.
 
-To make them persistenst, they need to be saved. In order to be restored at boot time, the easiest way is to install iptables-persist:
+To make them persistent, they need to be saved. In order to be restored at boot time, the easiest way is to install iptables-persist:
 
     sudo apt-get install iptables-persistent
 
