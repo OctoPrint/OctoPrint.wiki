@@ -9,9 +9,9 @@ The premise of this method is to create a script that auto-mounts, transfers fil
 ```bash
 sudo mkdir /media/Smoothie
 ```
-3. Create an upload script. In this example, I created it in the folder ~/Scripts.
+3. Create an upload script. In this example, I created it in the folder ~/scripts.
 ```bash
-nano ~/Scripts/SmoothieUpload.sh
+nano ~/scripts/SmoothieUpload.sh
 ```
 4. Copy and paste the following text into SmoothieUpload.sh. Note that I am assuming the name of the SD card is 'Smoothie'. Either rename your card, or change /dev/disk/by-label/Smoothie to /dev/disk/by-label/\<YOUR_CARD_NAME\>.
 ```bash
@@ -30,14 +30,14 @@ Then save file ^X, Y (for yes), and then click enter to save under the name.
 
 5. Make the file executable.
 ```bash
-chmod +x ~/Scripts/SmoothieUpload.sh
+chmod +x ~/scripts/SmoothieUpload.sh
 ```
 5. Add the following to your config.yaml file by typing: sudo nano ~/.octoprint/config.yaml
 ```yaml
 system:
   actions:
   - action: copy
-    command: /home/pi/Scripts/SmoothieUpload.sh
+    command: /home/pi/scripts/SmoothieUpload.sh
     confirm: You are about to copy files to SD
     name: Copy to SD
 ```
@@ -47,17 +47,28 @@ system:
 9. You will be notified when the upload is complete. This usually takes a minute or two for large (>10Mb) files.
 10. Refresh SD files, and you're ready to print! I recommend you delete the locally-stored copies of the files so later on you don't continually re-upload them.
 
-
+**Troubleshooting:**
 If you get an error when you try to save that says "No such file exists", save the SmoothieUpload.sh to home/pi by typing:
 
-nano ~/SmoothieUpload.sh
+* nano ~/SmoothieUpload.sh
 
-Then insert the text in #4 as mentioned above ^.
+* Then insert the text in #4 as mentioned above ^.
 
-Then execute with chmod +x ~/SmoothieUpload.sh
+* Then execute with chmod +x ~/SmoothieUpload.sh
 
-When you config.yaml file... make the command: /home/pi/SmoothieUpload.sh
+* When you config.yaml file... make the command: /home/pi/SmoothieUpload.sh
 
+If you receive a sudo error after executing "Copy to SD" from the system menu inside Octoprint then try and add script commands (mount, umount and sync) to the sudo password exclusion list for the user pi as follows:
+
+* SSH into the pi
+
+* sudo visudo
+
+* add the following line to the end of the file: pi ALL = NOPASSWD: /bin/mount, /bin/unmount, /bin/sync
+
+* save the file and reboot (sudo reboot now)
+
+**Optional folder handling:**
 Note: Now with Folder support in Octoprint, you can create a folder called SD and move all files in the SD folder to the SD card by changing the following line in SmoothieUpload.sh
 
 cp /home/pi/.octoprint/uploads/*.g* /media/Smoothie
