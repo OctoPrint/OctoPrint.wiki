@@ -17,7 +17,7 @@ Assorted Guides
 
 * [How to use Github](http://opentechschool.github.io/social-coding/)
 * [Setup on Android through Debian Kit](https://github.com/foosel/OctoPrint/wiki/Installation-on-Android-through-Debian-Kit) **[Experimental!]**
-* [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
+* [Setup on a Raspberry Pi running Raspbian](https://discourse.octoprint.org/t/setup-on-a-raspberry-pi-running-raspbian/2337)
 * [Setup on a Raspberry Pi running Minibian](https://github.com/foosel/OctoPrint/wiki/Setup-on-Raspberry-Pi-running-Minibian)
 * [Setup on a Raspberry Pi running ArchLinux](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-ArchLinux)
 * [Setup on a BeagleBone Black running Ångström](https://github.com/foosel/OctoPrint/wiki/Setup-on-BeagleBone-Black-running-%C3%85ngstr%C3%B6m) **[WIP]**
