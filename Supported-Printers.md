@@ -219,6 +219,20 @@ Tested and works
   * Marlin firmware
   * [Wikipedia reference](http://bit.ly/2jCG1sw)
 
+* [Robo 3D C2](http://robo.fyi/robo-c2)
+  * Tested by [OutsourcedGuru](https://github.com/OutsourcedGuru)
+  * Serial connection 115200 baud
+  * Robo-forked Marlin firmware
+  * Robo-forked OctoPi
+  * Works with native OctoPi (minus TFT support)
+
+* [Robo 3D R2](http://robo.fyi/robo-r2)
+  * Tested by [OutsourcedGuru](https://github.com/OutsourcedGuru)
+  * Serial connection 115200 baud
+  * Robo-forked Marlin firmware
+  * Robo-forked OctoPi
+  * Works with native OctoPi (minus TFT support)
+
 * RostockMax
   * tested by [daftscience](https://github.com/daftscience). Raspberry Pi with Raspian, Repetier Firmare on a RAMBo 1.0 board. Used a baudrate of 57600.
   * tested my [mhackney](https://github.com/mhackney). Raspberry Pi with Raspian, Repetier Firmware on a RAMBo 1.1 board. Wifi setup on Raspberry Pi.Connect to printer at 230400 baud.
