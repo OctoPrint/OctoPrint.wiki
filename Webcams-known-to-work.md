@@ -23,6 +23,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Docooler USB 2.0 12 Megapixel HD Camera Web Cam Model #:LYSB00OB88HI4-CMPTRACCS |  |`-r 640x480 -f30 `|Tested on Octopi 1.3.4 with Pi3 , only 30fps 
 | EeePC 701 (DEF-299) | | `-q 90 -y` | Tested on OctoPi - [jmceara](https://github.com/jmceara)
 | ELP-USBFHD01M-L28 | 05a3:9230 | `-r HD -f 60` | Tested on RasPi2 - [dpcrook](https://github.com/dpcrook)
+| ELP-USB8MP02G-MFV | | `-r HD -f 60` | Tested on RasPi3 - You can also set resolution to full 4k.
 | GearHead WC7500HD | 0c45:6340 | `-r HD -y` | Tested on RasPi3 - Octopi 1.3.2
 | GearHead WC8500HD | 0c45:6340 | `-r 1920x1080 -q 85` | Tested on RasPi3 - Octopi 1.3.4
 | Generic Endoscope Amazon | 090c:037c | `-q 75 -y` | also add device id to broken fps devices in octopi.txt - [tommmtom](https://github.com/tommmtom)
