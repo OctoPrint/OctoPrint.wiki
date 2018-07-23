@@ -58,7 +58,7 @@ Tested and works
   * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Baudrate 115200. Works flawlessly using RPi and all defaults.
 
 * Ender 3
-  * tested by [hasanen](https://github.com/hasanen)
+  * tested by [hasanen](https://github.com/hasanen). Using `/dev/ttyUSB0` as serialport, baudrate in `AUTO`. 
 
 * Felix 2.0/3.0
   * Cubieboard2 /w gentoo @ 250000 baud - tested by [chron0](https://github.com/chron0/) 2013-12-18 @ [Details of 3D printer setup](https://apollo.open-resource.org/mission:resources:picoprint)
