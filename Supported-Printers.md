@@ -63,6 +63,13 @@ Tested and works
 * Felix 2.0/3.0
   * Cubieboard2 /w gentoo @ 250000 baud - tested by [chron0](https://github.com/chron0/) 2013-12-18 @ [Details of 3D printer setup](https://apollo.open-resource.org/mission:resources:picoprint)
 
+* [FlashForge Creator Pro](http://www.flashforge.com/creator-pro-3d-printer/)
+  * tested by [OutsourcedGuru](support@outsourced.guru)
+    * GPX Plugin: Machine Type = Replicator 1 (Dual); Gcode Flavor = MakerBot
+    * config.yaml -> serial section = alwaysSendChecksum: false; baudrate: 115200
+    * Profile: Form Factor = rectangular; Origin = center; Heated Bed = checked; 227mm/148mm/150mm; no; 2500 (inverted), 2500 (not inverted), 200 (inverted), 300; 0.4mm, 2 extruders, 0mm/0mm
+    * Printing from SD card in the printer (only)
+
 * [Gen-7 electronics](http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
   * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
