@@ -58,3 +58,4 @@ Add yours if you do this and it works.
 * Motorola Droid MAXX 1 - axstepko
 * Motorola MOTO G 4G 1st gen. - freerom
 * Huawei P9/P9 Plus - Gremson
+* Samsung Galaxy Tab A
