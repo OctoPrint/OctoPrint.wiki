@@ -57,6 +57,9 @@ Tested and works
 * DiamondMind v2
   * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Baudrate 115200. Works flawlessly using RPi and all defaults.
 
+* Ender 2
+  * tested by [essys](https://github.com/essys). Using `/dev/ttyUSB0` as serialport, baudrate in `AUTO`. 
+
 * Ender 3
   * tested by [hasanen](https://github.com/hasanen). Using `/dev/ttyUSB0` as serialport, baudrate in `AUTO`. 
 
