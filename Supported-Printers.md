@@ -81,7 +81,7 @@ Tested and works
   * Test device: Raspberry Pi 3 with OctoPi
   * Connected via USB (`/dev/ttyUSB0`), baudrate Auto
 
-*JGAurora Z-603S
+* JGAurora Z-603S
   * Tested by [DeskRabbit11]
   * Test device: Raspberry Pi 3 Model B+ with OctoPi
   * Connected Via USB, Serial Port Auto, Baudrate Auto 
