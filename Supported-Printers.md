@@ -81,6 +81,11 @@ Tested and works
   * Test device: Raspberry Pi 3 with OctoPi
   * Connected via USB (`/dev/ttyUSB0`), baudrate Auto
 
+*JGAurora Z-603S
+  * Tested by [DeskRabbit11]
+  * Test device: Raspberry Pi 3 Model B+ with OctoPi
+  * Connected Via USB, Serial Port Auto, Baudrate Auto 
+
 * [KLONER3D 240](http://kloner3d.com/index-en.html)
   *  tested by [Cavelot](https://github.com/cavelot) with Octopi+PiTFT @ 115200 baudrate on Chrome, Explorer and Firefox web browsers.
 
