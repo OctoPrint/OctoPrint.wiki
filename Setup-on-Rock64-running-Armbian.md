@@ -95,3 +95,16 @@ Now as root start `armbian-config` and look into some areas:
 
 3. Octoprint installation
 -----------
+
+Basically you can follow the normal Raspberry Pi - Raspian Guide from fossel. But there are a few snags you will hit along the road.
+
+Install all the libraries for octoprint:
+
+`apt install python-pip python-dev python-setuptools python-virtualenv git libyaml-dev build-essential virtualenv subversion libjpeg62-turbo-dev imagemagick ffmpeg libv4l-dev cmake`
+After that execute this command:
+`update-command-not-found`
+
+Now follow the normal guide till you get to the section with the autostart of octoprint. This does not work with Armbian and you have to put this in `/etc/rc.local`:
+`sudo -H -u toni /home/toni/OctoPrint/venv/bin/octoprint serve &
+sudo -H -u toni /home/toni/scripts/webcam start
+`
