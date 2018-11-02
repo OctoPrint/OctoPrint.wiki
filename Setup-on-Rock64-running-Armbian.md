@@ -88,9 +88,13 @@ And set the governor to `performance` in `/etc/rc.local`, add:
 Now as root start `armbian-config` and look into some areas:
 
 -> Network -> Fixed ip -> Wlan password etc
+
 -> Keyboard layout -> Choose what you like
+
 -> Software -> remove cups if you like
+
 -> Install the full Firmware package
+
 -> SSH root login
 
 # 3. Octoprint installation
@@ -111,10 +115,15 @@ Now follow the normal guide till you get to the section with the autostart of oc
 `
 Another thing is the command to restart octoprint. For this you need this little script here:
 `restart_octo.sh`
+
 > #!/bin/bash
+
 > ALIVE=$(ps aux | grep octoprint | grep python2 | awk '{print }')
+
 > kill $ALIVE
+
 > sleep 1
+
 > /home/toni/OctoPrint/venv/bin/octoprint serve  > /dev/null 2>&1 &
 
 # 4. Webcam
@@ -126,4 +135,6 @@ Here are just some notes:
 For some reason it can happen, that octoprint does not find the path to ffmpeg. I assume it could be the virtualenv from python but im not sure. However after a few tries it did find the path.
 
 Also note that the command i used in my raspi v2 für the USB camera options did not work so well on the rock.
-I have a F100 Wide Cam and i ended up useing for the livestream: `camera_usb_options="-r 1024x720 -f 8 -y"`
+I have a F100 Wide Cam and i ended up useing for the livestream: 
+
+`camera_usb_options="-r 1024x720 -f 8 -y"`
