@@ -112,12 +112,18 @@ Now follow the normal guide till you get to the section with the autostart of oc
 Another thing is the command to restart octoprint. For this you need this little script here:
 `restart_octo.sh`
 > #!/bin/bash
-
 > ALIVE=$(ps aux | grep octoprint | grep python2 | awk '{print }')
-
 > kill $ALIVE
-
 > sleep 1
+> /home/toni/OctoPrint/venv/bin/octoprint serve  > /dev/null 2>&1 &
 
-> /home/toni/OctoPrint/venv/bin/octoprint serve 2>&1 /dev/null &
+# 4. Webcam
+------------
+Use the normal guide from fossel. 
 
+Here are just some notes:
+
+For some reason it can happen, that octoprint does not find the path to ffmpeg. I assume it could be the virtualenv from python but im not sure. However after a few tries it did find the path.
+
+Also note that the command i used in my raspi v2 für the USB camera options did not work so well on the rock.
+I have a F100 Wide Cam and i ended up useing for the livestream: `camera_usb_options="-r 1024x720 -f 8 -y"`
