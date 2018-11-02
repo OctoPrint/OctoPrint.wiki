@@ -83,6 +83,7 @@ Overclock it a bit:
 `sed -i "s/MAX_SPEED=.*/MAX_SPEED=1510000/" /etc/default/cpufrequtils`
 
 And set the governor to `performance` in `/etc/rc.local`, add:
+
 `echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
 
 Now as root start `armbian-config` and look into some areas:
@@ -111,8 +112,9 @@ After that execute this command:
 Now follow the normal guide till you get to the section with the autostart of octoprint. This does not work with Armbian and you have to put this in `/etc/rc.local`:
 
 `sudo -H -u toni /home/toni/OctoPrint/venv/bin/octoprint serve &`
-`sudo -H -u toni /home/toni/scripts/webcam start
-`
+
+`sudo -H -u toni /home/toni/scripts/webcam start`
+
 Another thing is the command to restart octoprint. For this you need this little script here:
 `restart_octo.sh`
 
