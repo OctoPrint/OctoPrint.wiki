@@ -16,6 +16,7 @@ Assorted Guides
 ---------------
 
 * [How to use Github](http://opentechschool.github.io/social-coding/)
+* [Setup on a Rock64 running Armbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-Rock64-running-Armbian) **[WIP]**
 * [Setup on Android through Debian Kit](https://github.com/foosel/OctoPrint/wiki/Installation-on-Android-through-Debian-Kit) **[Experimental!]**
 * [Setup on a Raspberry Pi running Raspbian](https://discourse.octoprint.org/t/setup-on-a-raspberry-pi-running-raspbian/2337)
 * [Setup on a Raspberry Pi running Minibian](https://github.com/foosel/OctoPrint/wiki/Setup-on-Raspberry-Pi-running-Minibian)
