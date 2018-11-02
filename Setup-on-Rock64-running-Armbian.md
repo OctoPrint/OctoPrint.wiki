@@ -39,7 +39,25 @@ Now mount the sdcard and change in `/etc/ssh/sshd_config`  `PermitRootLogin` to 
 
 The trick here is that openmediavault does not allow root login with ssh and the user is has created (admin) does not have privileges to use ssh. So you are basicly locked out.
 
-### Reset passwords
+#### Reset passwords
 Another thing that happened to me was, that the password supplied on the homepage did not match with the one in the image. I hope it gets changed but if it also happens to you here is how to fix that.
 
-Open '/etc/shadow' and 
+Open '/etc/shadow' and look for root and admin. Replace the the string between : and : with this: "$1$salty$SzJsU4qDcXp536Acnlp6I." without quotation marks. Safe the file. 
+
+Now the passord for root and admin are both: password
+
+unmount the sd-card and place it in the Rock.
+
+Boot it up.
+
+## Flashing the u-boot
+
+Now you can go to the ip-adress of the rock and load the webpage. You sould see the openmediavault homepage. Login if you want (admin/password) and check if ssh is indeed enabled for root.
+
+Now ssh to the rock and log in.
+
+If you are successfully logged in, download the flash tool:
+
+`wget https://github.com/ayufan-rock64/linux-u-boot/releases/download/2017.09-rockchip-ayufan-1035-gd646df03ac/u-boot-rockchip-rock64-2017.09-rockchip-ayufan-1035-gd646df03ac.deb`
+
+
