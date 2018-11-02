@@ -21,7 +21,7 @@ Basic workflow
 3. Install of octoprint
 4. Webcam for octoprint
 
-1. Flash U-boot
+# 1. Flash U-boot
 -----------
 We will use the openmediavault image as a solution here to successfully boot up the ROCK as other images require u-boot (wich is not present at the moment) or do not boot up in the 4gb model.
 
