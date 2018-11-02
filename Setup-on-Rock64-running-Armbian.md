@@ -93,6 +93,8 @@ Now as root start `armbian-config` and look into some areas:
 -> Install the full Firmware package
 -> SSH root login
 
+1. Flash U-boot
+-----------
 3. Octoprint installation
 -----------
 
@@ -105,6 +107,7 @@ After that execute this command:
 `update-command-not-found`
 
 Now follow the normal guide till you get to the section with the autostart of octoprint. This does not work with Armbian and you have to put this in `/etc/rc.local`:
-`sudo -H -u toni /home/toni/OctoPrint/venv/bin/octoprint serve &
-sudo -H -u toni /home/toni/scripts/webcam start
+
+`sudo -H -u toni /home/toni/OctoPrint/venv/bin/octoprint serve &`
+`sudo -H -u toni /home/toni/scripts/webcam start
 `
