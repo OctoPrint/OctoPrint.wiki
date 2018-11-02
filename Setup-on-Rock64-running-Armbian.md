@@ -109,3 +109,15 @@ Now follow the normal guide till you get to the section with the autostart of oc
 `sudo -H -u toni /home/toni/OctoPrint/venv/bin/octoprint serve &`
 `sudo -H -u toni /home/toni/scripts/webcam start
 `
+Another thing is the command to restart octoprint. For this you need this little script here:
+`restart_octo.sh`
+> #!/bin/bash
+
+> ALIVE=$(ps aux | grep octoprint | grep python2 | awk '{print }')
+
+> kill $ALIVE
+
+> sleep 1
+
+> /home/toni/OctoPrint/venv/bin/octoprint serve 2>&1 /dev/null &
+
