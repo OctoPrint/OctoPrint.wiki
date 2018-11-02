@@ -79,10 +79,7 @@ First login is: root/1234
 
 You need to change the password on first login and create a user. I choose **toni** as my username.
 
-Overclock it a bit:
-`sed -i "s/MAX_SPEED=.*/MAX_SPEED=1510000/" /etc/default/cpufrequtils`
-
-And set the governor to `performance` in `/etc/rc.local`, add:
+Set the governor to `performance` in `/etc/rc.local`, add:
 
 `echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
 
