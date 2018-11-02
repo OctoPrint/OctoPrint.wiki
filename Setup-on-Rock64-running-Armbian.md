@@ -66,7 +66,7 @@ Wait till finished and don't switch your rock off.
 
 Now we have u-boot and can boot from many devices and we are finished with the first part :-)
 
-2. Armbian installation
+# 2. Armbian installation
 -----------
 
 Download the newest armbian image: Armbian_5.65_Rock64_Debian_stretch_default_4.4.162_desktop.img
@@ -93,9 +93,7 @@ Now as root start `armbian-config` and look into some areas:
 -> Install the full Firmware package
 -> SSH root login
 
-1. Flash U-boot
------------
-3. Octoprint installation
+# 3. Octoprint installation
 -----------
 
 Basically you can follow the normal Raspberry Pi - Raspian Guide from fossel. But there are a few snags you will hit along the road.
