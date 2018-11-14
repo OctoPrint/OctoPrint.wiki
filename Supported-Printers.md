@@ -76,6 +76,11 @@ Tested and works
 * [Gen-7 electronics](http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
   * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
+* Geeetech A30
+  * Tested by Chase Cromwell
+  * Test device: Raspberry Pi 2B+ with OctoPi
+  * Connected via USB
+
 * JGAurora A5
   * Tested by Florian Werbinek
   * Test device: Raspberry Pi 3 with OctoPi
