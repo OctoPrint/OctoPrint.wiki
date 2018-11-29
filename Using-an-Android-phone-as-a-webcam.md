@@ -69,7 +69,7 @@ You can also add these commands to the scripts section in Octolapse (dev release
 ## Other
 ### Tested Devices
 Add yours if you do this and it works.
-* Samsung Galaxy S4 - jakevossen5
+* Samsung Galaxy S4 - jakevossen5, kurtjacobson
 * ZTE Speed - anoldguy
 * HTC M7 - lfried-ndd
 * SONY Xperia Z3 Compact (D5803) - magiske
