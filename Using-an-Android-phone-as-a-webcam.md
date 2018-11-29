@@ -40,7 +40,7 @@ This is beyond the scope of this tutorial, but here is how you would go about do
 ## Controlling the Camera using adb (Optional)
 This section is optional - it allows you to switch on and off the camera using system commands. Keeps the phone cool and doesn't over-heat the camera for no reason.
 
-###Enable ADB over Wifi on your phone
+### Enable ADB over Wifi on your phone
 http://codetheory.in/android-debug-bridge-adb-wireless-debugging-over-wi-fi/
 
 1. Connect your phone using a usb cable to your main computer / laptop
@@ -50,14 +50,14 @@ http://codetheory.in/android-debug-bridge-adb-wireless-debugging-over-wi-fi/
 `adb connect [androidPhoneIP]`
 Once this works - your phone would enable adb over IP. Unfortunately, this needs to be done every time the phone restarts. I have not been able to get adb over usb working on raspbian. If anyone knows - that may be an easier way.
 
-###Install ADB on Raspberry Pi
+### Install ADB on Raspberry Pi
 
 SSH into your octopi instance and run the following commands in terminal:
 
 `sudo apt-get update`
 `sudo apt-get install -y android-tools-adb android-tools-fastboot`
 
-###Controlling IP Webcam through Octoprint:
+### Controlling IP Webcam through Octoprint:
 
 Got the following to work with help from Pavel Khlebovich (develope of IP Webcam). You can control the IP Webcam using the following commands (and these can be setup as a system menu item in octoprint):
 
