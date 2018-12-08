@@ -122,6 +122,17 @@ Playstation Eye
 * (14th August 2016) Had to edit the variable in /root/bin/webcamd instead of /boot/octopi.txt config changes to work, with Pi 3, Octoprint Version 1.2.10 (master branch) - BigRamen
 * This camera does not support MJPG natively, so consumes 100% cpu (of one core) on my Raspberry Pi 3, 24/7. It never overheated or crashed my RPi, but was still a concern. I switched to the Logitech C270 and it uses no CPU. - JustinHoMi
 
+Old CPIA camera (by dpeddi)
+* make sure you have gspca-cpia1.ko or appropriate gspca driver for your camera
+* use https://sourceforge.net/code-snapshots/svn/m/mj/mjpg-streamer/code/mjpg-streamer-code-r182-mjpg-streamer.zip
+* apt-get install libv4l-dev libv4l-0 (i'm using armbian on orangepiwin, on raspbian may differ)
+* uncomment PLUGINS += input_gspcav1.so on Makefile
+* edit vi plugins/input_gspcav1/spcav4l.h and add in the beginning  #define BASE_VIDIOCPRIVATE   192
+* edit vi plugins/input_gspcav1/spcav4l.h and plugins/input_gspcav1/utils.c and replace linux/videodev.h with libv4l1-videodev.h
+* make 
+* LD_PRELOAD=/usr/lib/aarch64-linux-gnu/libv4l/v4l1compat.so LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "input_gspcav1.so -f r16 -r VGA"
+
+
 [Other compatible cameras](http://elinux.org/RPi_USB_Webcams)
 
 
