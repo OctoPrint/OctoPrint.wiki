@@ -347,6 +347,12 @@ Tested and works
 * Velleman K8200
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, stock Marlin firmware with baudrate of 250000 out of the box.
 
+* Wanhao Duplicator 10
+  * OctoPrint 1.3.8 and newer (OctoPi 0.15.1 on RPi 3B+)
+  * Connected over USB (set to auto)
+  * Stock firmware (Marlin 1.1.8)
+  * Tested by doasfan
+
 Needs a plugin to work
 ----------------------
 
