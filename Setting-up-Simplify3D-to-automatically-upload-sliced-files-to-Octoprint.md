@@ -12,7 +12,7 @@ Open the zip, browse to bin and extract curl.exe and libcurl.dll to windows\syst
 
 In Simplify3D select edit process and change to the scripts tab.  In additional terminal commands for post processing, paste the code below and replace the list of A's with your API key and also replace IPADDRESS.  You can change select to true to automatically select the file and change print to true to automatically print.  The post processing is saved as part of the Simplify3D profile, so it is possible to upload to different printers.
 
-` curl -k -H "X-Api-Key: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -F "select=false" -F "print=false" -F "file=@[output_filepath]" "http://IPADDRESS/api/files/local"
+` curl -k -H "X-Api-Key: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -F "select=false" -F "print=false" -F "file=@[output_filepath]" "http://IPADDRESS:PORT/api/files/local"
 {STRIP ";   postProcessing"} `
 
 the {STRIP ";   postProcessing"} line is missing from other guides for this.  Without this line the above code is added as part of the uploaded GCODE file, exposing your API key.  This way is more secure. 
