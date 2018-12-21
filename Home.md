@@ -77,6 +77,7 @@ Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Transl
 * [Polish (pl_PL) pack for OctoPrint 1.3.1+](https://github.com/julianking/Polish-pl_PL-language-pack-for-OctoPrint)
 * [Catalan pack for 1.3.6](https://www.dropbox.com/s/0zauq0ny10xw8ip/OctoPrint-i18n-ca.zip)
 * [Russian pack for 1.3.9+](https://github.com/AlexanderPro29/OctoPrint-RU-LangPack)
+* [한국어 팩(Korean pack) for 1.3.9+](https://nubiz.tistory.com/pages/octoprint-ko-languagepack)
 
 Compatibility
 -------------
