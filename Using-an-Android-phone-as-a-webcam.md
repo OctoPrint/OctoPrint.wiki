@@ -87,3 +87,4 @@ Add yours if you do this and it works.
 * Xiaomi Redmi 4A - Sparticle
 * Xiaomi Mi III
 * OnePlus 6T
+* Samsung Galaxy S7 Edge (3DIY Original)
