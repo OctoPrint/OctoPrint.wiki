@@ -86,3 +86,4 @@ Add yours if you do this and it works.
 * Samsung Galaxy Tab A
 * Xiaomi Redmi 4A - Sparticle
 * Xiaomi Mi III
+*OnePlus 6T
