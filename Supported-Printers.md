@@ -19,6 +19,9 @@ Tested and works
 * 3DRAG
   * tested by [neurohide], works flawlessly using RPi,stock firmware. Baudrate 250000.
 
+* ADIMLab Gantry
+  * tested by [peteawalk], works well so far. Using RPi 3 B+. Stock firmware. Baudrate 250000. Auto detect worked as well.
+
 * Anet A6 (Stock Firmware)
   * [Armbian](https://www.armbian.com/) on a [NanoPI NEO](http://nanopi.io/nanopi-neo.html)
   * OctoPrint Version 1.3.0.post1+g1014712 (master branch)
