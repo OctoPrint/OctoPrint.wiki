@@ -21,6 +21,9 @@ Tested and works
 
 * ADIMLab Gantry
   * tested by [peteawalk], works well so far. Using RPi 3 B+. Stock firmware. Baudrate 250000. Auto detect worked as well.
+  * OctoPrint version : 1.3.8
+  * OctoPi version    : 0.15.1
+
 
 * Anet A6 (Stock Firmware)
   * [Armbian](https://www.armbian.com/) on a [NanoPI NEO](http://nanopi.io/nanopi-neo.html)
