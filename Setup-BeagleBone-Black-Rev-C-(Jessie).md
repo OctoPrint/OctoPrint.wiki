@@ -19,13 +19,13 @@ You can either use PuTTy (Windows) or `ssh debian@192.168.7.2` (unix) to log int
 Please change the password using `passwd`. Once connected, you will see `debian@beaglebone:~$`
 
 **Setup BBB to run in performance mode**  
-Optional step by again (but be sure to check as the cpufreq is set to performance by default), highly recommended since this will avoid stuttering of your 3D printer.
+Optional step (but be sure to check as the cpufreq is set to performance by default), highly recommended since this will avoid stuttering of your 3D printer.
 `nano /etc/init.d/cpufrequtils`
 
-** Update **
+**Update**
 I highly recommend to update the system for overall stability. To achieve that `sudo apt-get update && apt-get upgrade` has to be issued and pressing Y (or simply enter) when prompter to do so.
 
-** Internet Connectivity **
+**Internet Connectivity**
 If you are using an ethernet cable, please skip the following and move on to Get OctoPrint. For wifi, issue `connmanctl`
 
 `connmanctl> scan wifi`
