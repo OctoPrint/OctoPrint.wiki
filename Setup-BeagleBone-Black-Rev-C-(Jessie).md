@@ -1,17 +1,19 @@
-**OctoPrint on BeagleBone Black Debian Jessie**  
+**OctoPrint on BeagleBone Black Debian**  
 
 This installs the testing Jessie Debian image from eLinux.org and then walks through setup of OctoPrint on that image.
 
-**Download Jessie image and install**  
-`http://elinux.org/Beagleboard:BeagleBoneBlack_Debian#Jessie_Snapshot_lxqt`  
-Unpack (with Windows use 7zip)  
-Write to SD Card (with Windows use Win32DiskImager)  
-Insert SD Card into BBB  
-Start BBB with Boot Switch pressed (hold until LEDS flash)  
-When Cylon pattern is complete, remove SD Card and restart BBB  
+**Download Debian from the official source and install**  
+http://beagleboard.org/latest-images
+You can select any of the *debian* (with or without graphical desktop)distribution for BeagleBone and PocketBeagle via microSD card
+Unpack (with Windows use 7zip) or unxz of the file_downloaded.tar.xz followed by tar -xf file_downloaded.tar if you are using unix.
 
-**Login as root and change password**  
-`passwd`
+Write to SD Card (with Windows use Win32DiskImager)  or dd if=file_downloaded.img of=/dev/sdb (or of=/dev/sdc)
+If you prefer to use the image on the microSD card instead of the internal flash memory, instead the microSD card into your computer (after ejecting) and then delete the MLO file located in boot > uboot directory.
+Insert SD Card into BBB  
+If you want to use the internal flash memory of the beaglebone, then power the beaglebone with Boot Switch (switch located closed to the microSD card) pressed until LEDS flash. When Cylon pattern is complete, remove microSD card and restart the beaglebone black. Please note that this may take up to 45 minutes to complete.  
+
+The default username/password of the debian distribution is debian/temppwd
+Please change the password using `passwd`.
 
 **Setup BBB to run in performance mode**  
 `cd /etc/init.d`  
