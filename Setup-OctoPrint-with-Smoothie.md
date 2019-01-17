@@ -64,7 +64,7 @@ If you receive a sudo error after executing "Copy to SD" from the system menu in
 
 * sudo visudo
 
-* add the following line to the end of the file: pi ALL = NOPASSWD: /bin/mount, /bin/unmount, /bin/sync
+* add the following line to the end of the file: pi ALL = NOPASSWD: /bin/mount, /bin/umount, /bin/sync
 
 * save the file and reboot (sudo reboot now)
 
