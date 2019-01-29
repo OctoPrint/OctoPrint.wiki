@@ -43,7 +43,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | HP Webcam HD4110| 03f0:9207| '-r FHD' | Tested on rPi 3 B+ [BombshellBill]
 | HP Webcam HD4310| 03f0:e807 | `-r FHD` | Tested on Raspberry Pi 2 - [andyrblank]
 | HP HP Deluxe Webcam KQ246AA | 04f2:a13c | `-r 800x600 -f 10` | Tested on Raspberry Pi 3b+ - [jalanjarosz]
-|                             |           | `-r 800x600 -f 18  | Tested on Raspberry pi 3b - [kennferro]
+|                             |           | `-r 1280x1024 -f 7  | Tested on Raspberry pi 3b - [kennferro]
 | IPEVO Point 2 View | 1778:0204 | `-r 640x480 -f 30` | Tested on Raspberry Pi with OctoPi - [Miker525](https://github.com/miker525)
 | Kodak Dual Webcam D101 | | `-y` | Tested on Raspberry Pi 3 - [michaelfdeberry](https://github.com/michaelfdeberry)
 | Kodak S101 Webcam (Jeilin Technology Corp) | | `-r QVGA -f 15 -y` | Tested on Raspberry Pi - [morriscode](https://github.com/morriscode)
