@@ -11,12 +11,12 @@ It will automatically install into a virtualenv placed in `/opt/octoprint`, crea
 
 If you want to install OctoPrint without an virtualenv, you can use the [octoprint AUR package](https://aur.archlinux.org/packages/octoprint/)
 
-Please keep in mind that this is not the officially supported way, this AUR package uses patches to support newer versions of dependencies that the stable version of OctoPrint would not support just yet. It is currently not maintained and outdated though, see [the AUR package's detail page](https://aur.archlinux.org/packages/octoprint/).
+Please keep in mind that this is not the officially supported way, this AUR package uses patches to support newer versions of dependencies that the stable version of OctoPrint would not support just yet.
 
 
 ### Instructions
 
-If you are using an AUR helper like yaourt, simply install the `octoprint-venv` or `octoprint` package. If not, proceed as follows:
+If you are using an AUR helper like yay, simply install the `octoprint-venv` or `octoprint` package. If not, proceed as follows:
 
 1. Install the `base-devel` group and the `git` package: `pacman -S base-devel git`
 
