@@ -111,6 +111,12 @@ Tested and works
   * [Delta fork of Marlin](https://github.com/jcrocholl/Marlin) running on Azteeg X3 @ 115200.
   * Homing commands dont work properly on Delta - requires homing X/Y first then Z
 
+* Kuttercraft PK3 
+  * tested by [shacker2](https://github.com/shacker2).
+  * Raspberry pi 3
+  * @ 115200 baudrate on Chrome
+  * Run time, 14h per day
+
 * Leapfrog Creatr  
   * Raspberry Pi w/ Raspbian @ 115200 baud - tested by [devcollectief](https://github.com/devcollectief/) 2013-12-08
 
