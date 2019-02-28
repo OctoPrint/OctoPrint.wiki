@@ -48,6 +48,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Kodak Dual Webcam D101 | | `-y` | Tested on Raspberry Pi 3 - [michaelfdeberry](https://github.com/michaelfdeberry)
 | Kodak S101 Webcam (Jeilin Technology Corp) | | `-r QVGA -f 15 -y` | Tested on Raspberry Pi - [morriscode](https://github.com/morriscode)
 | LG AN-VC500 | 043e:3012 | `-r VGA -f 10` | OctoPi - [tapiau] (https://github.com/tapiau)
+| LOETAD Webcam 1080p | 0806:0806 | `-r 1920x1080 -f 20` | Tested on Raspberry Pi 3b with OctoPi 0.16.0 - [serofax](https://github.com/serofax) 
 | Logilink UA0072a | | `-r VGA -f 30 -y` | Simply add the variable to `/boot/octopi.txt`. Tested on Raspberry Pi - [raffaCH](https://github.com/raffaCH)
 | LogiLink WebCam (Microdia Sonix USB 2.0 Camera) | 0c45:62c0 |`-r 320x240 -f 5 -y`|Tested on Octopi 1.3.2 with Pi one, 5-30fps - [xeonqq](https://github.com/xeonqq) <br> <img src="https://asset.conrad.com/media10/isa/160267/c1/-/de/990561_LB_00_FB/webcam-640-x-480-pixel-logilink-webcam-usb-mit-led-beleuchtung-klemm-halterung.jpg?x=520&y=520" width="75px;"/>|
 | Logitech Quickcam E3500 | 046d: | `-r QVGA -f 35` | Tested on Raspberry Pi - [foosel](https://github.com/foosel)
