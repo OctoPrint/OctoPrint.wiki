@@ -65,6 +65,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C270 | 046d:0825 | `-r 1280x720 -f 30` or `-r VGA -f 10` | Tested on Raspberry Pi - [foosel](https://github.com/foosel), [stoneburner](https://github.com/stoneburner), [rocket59](https://github.com/rocket59), [VictorLamoine](https://github.com/VictorLamoine), [apazga](https://github.com/apazga)
 | Logitech Webcam C310 | 046d:081b | `-r VGA -f 10` | Tested on Raspberry Pi Zero, VGA@10fps ~15% CPU, HD@25fps ~35% CPU, HD@30 ~50% - [benhowes](https://github.com/benhowes), [ryanturner](http://github.com/ryanturner), [quixotic120](https://github.com/quixotic120)
 | Logitech Webcam C500 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi - [mattgolt](https://github.com/mattgolt)
+| Logitech Webcam C510 |       | `-r 640x480 -f 10` or `-r HD -f 30` | Tested on Raspberry Pi 3B+ - [sclarke81](https://github.com/sclarke81)
 | Logitech Webcam C525 | 046d: | `-r VGA -f 10` or `-r 1280x720 -f 20` | Tested on Raspberry Pi - [R1p2u](https://github.com/R1p2u), [weeheavy](https://github.com/weeheavy), [Frodotus](https://github.com/frodotus)
 | Logitech Webcam C615 | 046d:082c | `-r 1280x720 -f 30` | Tested on Raspberry Pi 3 - [rezin8](https://github.com/rezin8)<br /> - Tested on Raspberry Pi 3 Model B - [justincdotme](https://github.com/justincdotme)
 | Logitech Webcam C905 |  |default <br>`-r 800x600 -f 10`  | Raspberry Pi2, just plugged it in and it worked [bwaslo]<br> Tested on RPi3 [WaltmanBeta]
