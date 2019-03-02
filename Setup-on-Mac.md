@@ -57,6 +57,9 @@ or
 
   * `path/to/OctoPrint/venv/bin/octoprint`
 
+## Accessing the web interface
+Assuming that you _haven't_ also installed `haproxy` you can get to the OctoPrint web interface from its default port of 5000 locally on your Mac via [http://localhost:5000/](http://localhost:5000/).
+
 -----
 
 Updated 2017-12-27 by @kyleking ([all revision history](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac/_history)). Corrections welcomed!
