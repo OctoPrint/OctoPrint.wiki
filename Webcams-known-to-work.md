@@ -21,6 +21,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | [Creative Live! Cam Sync HD (VF0770)](https://www.amazon.com/Creative-Live-Sync-720P-Webcam/dp/B0092QJRPC) | 041e:4095 | `-r HD -f 5`<br />`-r HD -f 10`<br />`-r HD -f 30` | - Tested on Nexx WT3020 running OpenWRT - [sanchosk](https://github.com/sanchosk)<br /> - Tested on Raspberry Pi 3 Model B - [eridem](https://github.com/eridem) | 30fps works, too
 | Cubeternet "zoom f=3.85mm Megapixel" | 1e4e:0110 | `-r VGA -f 10 -y` | Try omitting `-f` - [tkoester](https://github.com/tkoester)
 | Digitech 720p (Jaycar QC3203) | | `-r VGA -f 30 -y` | Needed to disable webcamd and autorun script to get working. - [Flirtle](https://github.com/Flirtle)
+| D-Link DSC-5222L | | | http://user:pass@yourIP:80/video1.mjpg
 | Docooler USB 2.0 12 Megapixel HD Camera Web Cam Model #:LYSB00OB88HI4-CMPTRACCS |  |`-r 640x480 -f30 `|Tested on Octopi 1.3.4 with Pi3 , only 30fps 
 | EeePC 701 (DEF-299) | | `-q 90 -y` | Tested on OctoPi - [jmceara](https://github.com/jmceara)
 | ELP-USBFHD01M-L28 | 05a3:9230 | `-r HD -f 60` | Tested on RasPi2 - [dpcrook](https://github.com/dpcrook)
