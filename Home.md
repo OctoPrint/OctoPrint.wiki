@@ -56,6 +56,8 @@ Addons and supporting projects
 * [OctoPrint-TFT](https://github.com/mcuadros/OctoPrint-TFT): A OctoPrint touch interface for TFT touch modules
 * [OctoClient](https://itunes.apple.com/app/apple-store/id1260531874?mt=8): iOS app for OctoPrint
 * [OctoPod](https://itunes.apple.com/us/app/octopod-for-octoprint/id1412557625?mt=8): Free Open Source iOS app for OctoPrint
+* [OctoPrint in Docker](https://github.com/reloxx13/OctoPrintDocker): Run OctoPrint in a Docker Container
+
 
 Plugins
 -------
