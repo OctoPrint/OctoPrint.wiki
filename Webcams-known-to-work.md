@@ -95,6 +95,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Philips PCVC740K | 0471:0311 | `-y -r 640x480 -f 30` | Needs [mjpg-streamer-yu12](https://github.com/pranjalv123/mjpg-streamer-yu12).<br>Tested on OctoPi.<br>[denniskarlsson](https://github.com/denniskarlsson)
 | Potensic "2-in-1" Semi-Rigid Waterproof Borescope Inspection Camera | f007:a999 | `-r 640x480 -f 10 -y`<br>`-r 1280x720 -f 10 -y`<br>`-r 1600x1200 -f 10 -y` | **Add to octopi.txt:**<br>`additional_brokenfps_usb_devices=("f007:a999")`<br><br><p>Tested on Raspberry Pi 3 running Octoprint v1.3.6, OctoPi 0.14.0<p>This version is a rebranded "Teslong" 2-megapixel borescope that has an LED dimmer control on the cable.  Runs in MJPG mode.
 | Rocketfish 720p HD | | `-r VGA` | Tested on Raspberry Pi with Occidentalis - [jwygralak67](https://github.com/jwygralak67)
+| Rosewill Webcam RCM-8164 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi
 | SiGma Micro | 1c4f:3000 |  | Remove ALL settings except for USB and streams
 | SJCAM SJ4000 | | `-r VGA -f 30` | Tested on OctoPi - [vidschofelix](https://github.com/vidschofelix)
 | SJCAM SJ5000X | | `-r VGA -f 30` `-r HD -f 50`  | Tested on OctoPi - [N-Aero]
