@@ -80,7 +80,7 @@ Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Transl
 * [Catalan pack for 1.3.6](https://www.dropbox.com/s/0zauq0ny10xw8ip/OctoPrint-i18n-ca.zip)
 * [Russian pack for 1.3.9+](https://github.com/AlexanderPro29/OctoPrint-RU-LangPack)
 * [한국어 팩(Korean pack) for 1.3.10+](https://nubiz.tistory.com/pages/octoprint-ko-languagepack)
-* [Italian pack for Octopi 0.160](https://github.com/metronometro/Octoprint-italian-translation/raw/master/OctoPrint-i18n-it_20190427235317.zip
+* [Italian pack for Octopi 0.160](https://github.com/metronometro/Octoprint-italian-translation/raw/master/OctoPrint-i18n-it_20190427235317.zip)
 Compatibility
 -------------
 
