@@ -344,6 +344,11 @@ Tested and works
 * [Tinkerine Ditto Pro](http://store.tinkerine.com/products/ditto-pro)
   *  tested by [manticorp](https://github.com/manticorp) with all standard settings on a Raspberry Pi 2 Model B+ using Chrome
 
+* [TiZYX EVY](https://tizyx.fr/decouvrir-evy/)
+  * tested by [RootBSD](https://github.com/rootbsd)
+  * OctoPi Version: 0.16.0
+  * Connected via USB, baudrate 250000
+
 * [UltiBots D300VS](https://www.ultibots.com/d300vs-3d-printer-diy-kit/)
   * Tested by [dookie2000ca](https://github.com/dookie2000ca)
   * Serial Connection: 250000
