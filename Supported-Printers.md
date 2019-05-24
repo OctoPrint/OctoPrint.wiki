@@ -226,8 +226,8 @@ Tested and works
   * tested by [sanchosk](https://github.com/sanchosk), Nexx WT3020 under OpenWRT, Marlin Firmware with baudrate of 115200.
   * tested by [carel](https://manaikan.com/Gentoo/Manaikan), Gentoo (x86) running OctoPrint, Marlin Firmware with auto baudrate (Repetier GCode is fine, CuraEngine is not operating Properly).
 
-* [original Prusa i3 MK3S_MMU2S Firmware 3.7.0/1.0.5 (April 2019)] https://www.prusa3d.com/original-prusa-i3-mk3/:
-  * tested by [kgolger], Raspberry Pi 3 Model B Plus Rev 1.3, Raspbian GNU/Linux VERSION=9 (stretch) under octopi 0.15.1, 
+* [original Prusa i3 MK3S_MMU2S Firmware 3.7.0/1.0.5 (April 2019)](https://www.prusa3d.com/original-prusa-i3-mk3/):
+  * tested by [kgolger](https://github.com/kgolger), Raspberry Pi 3 Model B Plus Rev 1.3, Raspbian GNU/Linux VERSION=9 (stretch) under octopi 0.15.1, 
     octoprint 1.3.10, Marlin Firmware with baudrate of 115200 or AUTO, 7" Waveshare LCD Touchscreen, 1 Raspicam 8Mp V2.0 
     and 2 USB cams ELP 1080P 2MP 30fps JPEG 1920 x 1080 Full HD, BQLZR 433Mhz RF Wireless Transmitters controlling Raspi 
     GPIO pins,
