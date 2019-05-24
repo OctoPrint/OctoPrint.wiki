@@ -233,7 +233,7 @@ Tested and works
     GPIO pins,
     Plugins:
     Action Command Prompt, 
-    Cancal Objects, 
+    Cancel Objects, 
     CuraEngine (<=15.04), 
     Filament Manager, 
     MultiCam, 
@@ -242,7 +242,7 @@ Tested and works
     Prusa Mesh Leveling (excellent and very helpfull plugin), 
     System Command Editor, 
     Themeify, 
-    ipOnConnect, 
+    ipOnConnect. 
 
 * RAMPS electronics with Marlin firmware (regardless of printer model)
   * Works fine with Octoprint. Recommended 250000 baud (Marlin default) may be troublesome depending on OctoPrint host hardware and software combination, step down to 115200 baud if in doubt (see [this wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian)). Tested by [imitation](https://github.com/imitation), [AndrewBCN](https://github.com/AndrewBCN).
