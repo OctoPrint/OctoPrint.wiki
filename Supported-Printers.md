@@ -93,6 +93,19 @@ Tested and works
   * Test device: Raspberry Pi 2B+ with OctoPi
   * Connected via USB
 
+* IMADE3D JellyBOX Original
+    * Tested by [Filip G.](https://github.com/filipgoc)
+    * [IMADE3D-forked Marlin](https://github.com/IMADE3D/Marlin) (both Marlin 1 and 2)
+    * [IMADE3D-forked OctoPi](https://github.com/IMADE3D/OctoPi/releases/latest/)
+    * For configurations, see the [IMADE3D fork of OctoPi](https://github.com/IMADE3D/OctoPi/releases/latest/); it is all pre-configured.
+
+* IMADE3D JellyBOX 2
+    * Tested by [Filip G.](https://github.com/filipgoc)
+    * [IMADE3D-forked Marlin](https://github.com/IMADE3D/Marlin) (both Marlin 1 and 2)
+    * [IMADE3D-forked OctoPi](https://github.com/IMADE3D/OctoPi/releases/latest/)
+    * For configurations, see the [IMADE3D fork of OctoPi](https://github.com/IMADE3D/OctoPi/releases/latest/); it is all pre-configured.
+
+
 * JGAurora A5
   * Tested by Florian Werbinek
   * Test device: Raspberry Pi 3 with OctoPi
