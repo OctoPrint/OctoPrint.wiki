@@ -85,6 +85,11 @@ Tested and works
     * Profile: Form Factor = rectangular; Origin = center; Heated Bed = checked; 227mm/148mm/150mm; no; 2500 (inverted), 2500 (not inverted), 200 (inverted), 300; 0.4mm, 2 extruders, 0mm/0mm
     * Printing from SD card in the printer (only)
 
+* FLSUN Cube 2017 using Marlin 1.1.0
+  * Tested by [Felipe Pulido](https://github.com/fetrelo) on June 2019
+  * Test device: Raspberry Pi 3 with OctoPi
+  * Connected via USB (`/dev/ttyUSB0`), baudrate 250000
+
 * [Gen-7 electronics](http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
   * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
