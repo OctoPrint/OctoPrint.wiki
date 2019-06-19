@@ -65,7 +65,7 @@ Credit to [Fahim Hossain on medium](https://medium.com/@fahimhossain_16989/addin
 
 Using a plist like this you can start octoprint when turning on the mac, even without logging in.
 
-  * `sudo nano /Library/LaunchDaemons/it.YOURNAME.octoprint.plist` – edit this file`
+  * `sudo nano /Library/LaunchDaemons/it.YOURNAME.octoprint.plist` – edit this file
   *  replace "USER" with your username (the short one on the left in the terminal)
   *  assuming you have install OctoPrint in `~/OctoPrint`
 
