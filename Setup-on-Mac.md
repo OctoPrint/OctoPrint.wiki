@@ -60,6 +60,46 @@ or
 ## Accessing the web interface
 Assuming that you _haven't_ also installed `haproxy` you can get to the OctoPrint web interface from its default port of 5000 locally on your Mac via [http://localhost:5000/](http://localhost:5000/).
 
+## Auto start on boot
+Credit to [Fahim Hossain on medium](https://medium.com/@fahimhossain_16989/adding-startup-scripts-to-launch-daemon-on-mac-os-x-sierra-10-12-6-7e0318c74de1)
+
+Using a plist like this you can start octoprint when turning on the mac, even without logging in.
+
+  * `sudo nano /Library/LaunchDaemons/it.robertodisanto.octoprint.plist` – edit this file`
+  *  replace "USER" with your username (the short one on the left in the terminal)
+  *  assuming you have install OctoPrint in `~/OctoPrint`
+`<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>PATH</key>
+      <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:</string>
+    </dict>
+    <key>Label</key>
+    <string>it.robertodisanto.octoprint</string>
+    <key>Program</key>
+    <string>/Users/USER/OctoPrint/venv/bin/octoprint</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <false/>
+    <key>LaunchOnlyOnce</key>        
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/startup-octoprint.stdout</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/startup-octoprint.stderr</string>
+    <key>UserName</key>
+    <string>USER</string>
+    <key>GroupName</key>
+    <string>staff</string>
+    <key>InitGroups</key>
+    <true/>
+  </dict>
+</plist>`
+
 -----
 
 Updated 2017-12-27 by @kyleking ([all revision history](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac/_history)). Corrections welcomed!
