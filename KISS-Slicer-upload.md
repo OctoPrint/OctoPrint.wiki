@@ -9,7 +9,9 @@ I put my script, named EV2.BAT, in the main program folder. Add the following en
 The contents of my script are simply - 
 ```
 ECHO FILENAME %1
-curl -k -H "X-Api-Key: 071970D56BE748C0B54DBA39B4008D93" -F "select=false" -F "print=false" -F file=@%1 "http://192.168.0.20/api/files/local"
+curl -k -H "X-Api-Key:READCTED" -F "select=false" -F "print=false" -F file=@%1 "http://192.168.0.xx/api/files/local"
 PAUSE 
 ```
+
+Upon saving the gcode file, KISS will call the script and spawn a Command Window in Windows. I like seeing my outupt to verify the fileuploaded andusing a pause to get user interaction to close the window. 
 
