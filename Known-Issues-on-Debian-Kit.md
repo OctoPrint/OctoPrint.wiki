@@ -90,12 +90,19 @@ I was unable to fix this with udev rules, although that might work for you. I en
 while :
 do
   if [ -e /dev/ttyUSB0 ]; then 
+
       if [ `stat -c %A /dev/ttyUSB0 | sed ''` == "crw-------" ]; then
+
           sudo chmod 666 /dev/ttyUSB0
+
           echo "Device connected"
+
       fi
+
   fi
+
   sleep 1
+
 done
 
 ***
