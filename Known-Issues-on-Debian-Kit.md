@@ -18,6 +18,10 @@ If Google and the installation pages can't help you, **PM me on [reddit](https:/
 
 ### Dead Repos (andromize/andromize-lxde won't install)
 
+Run 'sudo apt-get install nano'
+
+After installation is complete run 'sudo nano /etc/apt/sources.list.d/sven-ola.list'
+
 Edit `/etc/apt/sources.list.d/sven-ola.list` to _only_ have these two lines:
 
 >`deb http://sven-ola.commando.de/repo jessie main`
@@ -72,9 +76,27 @@ Add yourself to group `inet` by running `adduser <your username> inet`.
 ### You get a grey screen after logging in through XRDP 
 * Run `echo lxsession -s LXDE -e LXDE > ~/.xsession`.
 
+If this doesn't fix the grey screen, your can follow [this guide](https://wiki.lxde.org/en/Android) to use vncserver instead and even connect to the instance from your desktop (vnc client required). .bashrc modifications are not required, just run 'vncserver' from your user shell (not root!). A GUI is a luxury, not a necessity, you can actually complete this entire guide through the shell. 
+
 ### "Failed to open connection to 'system' message bus" (when installing dbus or avahi-daemon)
 Run `sudo apt-get --reinstall dbus avahi-daemon`
 
+### "OctoPrint requires python 2.7.9"
+If you follow the sven-ola guide, your python version will be 2.7.3. OctoPrint needs at least 2.7.9. Follow [this guide](https://www.ralphlepore.net/installing-python-279-on-ubuntu-1404-lts/) to update python version and create a new virtualenv like this 'virtualenv -p python2.7'. Check python version in your virtualenv before installing octoprint. 
+
+### ttyUSB0 (or other) permission denied
+I was unable to fix this with udev rules, although that might work for you. I ended up writing small script that continuously checks for tty connection and fixes permissions accordingly (permissions reset every time devices is connected). Here is my script, you will need to adjust to your device name (put it at the end of /root/.bashrc)
+
+while :
+do
+  if [ -e /dev/ttyUSB0 ]; then 
+      if [ `stat -c %A /dev/ttyUSB0 | sed ''` == "crw-------" ]; then
+          sudo chmod 666 /dev/ttyUSB0
+          echo "Device connected"
+      fi
+  fi
+  sleep 1
+done
 
 ***
 
