@@ -10,7 +10,7 @@ Table of Contents!
 
 1.  ***You need your device rooted.***
 
-2. Depending on your printer's board, more likely than not your android device lacks the necessary drivers to be recognized by OctoPrint. Unfortunately, opening a connection with your printer in a serial terminal app is not a valid way of testing your drivers! The drivers need to function at the kernel level. You will need to compile a custom kernel and driver module and flash it to your device. Theoretically this should work for any android device. 
+2. ***2019 update Depending on your printer's board, more likely than not your android device lacks the necessary drivers to be recognized by OctoPrint. Unfortunately, opening a connection with your printer in a serial terminal app is not a valid way of testing your drivers! The drivers need to function at the kernel level. You will need to compile a custom kernel and driver module and flash it to your device. Theoretically this should work for any android device. 
 
 2. This is an OctoPrint _server_ install. That means you are installing _the server itself on your phone_ (so use a spare phone!). I recommend an OTG cable to connect your phone directly to your printer.
 
