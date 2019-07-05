@@ -10,9 +10,11 @@ Table of Contents!
 
 1.  ***You need your device rooted.***
 
+2. Depending on your printer's board, more likely than not your android device lacks the necessary drivers to be recognized by OctoPrint. Unfortunately, opening a connection with your printer in a serial terminal app is not a valid way of testing your drivers! The drivers need to function at the kernel level. You will need to compile a custom kernel and driver module and flash it to your device. Theoretically this should work for any android device. 
+
 2. This is an OctoPrint _server_ install. That means you are installing _the server itself on your phone_ (so use a spare phone!). I recommend an OTG cable to connect your phone directly to your printer.
 
-3. If you're planning to run this for any decent amount of time, and you're actually seriously considering this to use, I would recommend a USB hub (4 ports or higher, **powered!!**), and either a wireless charging solution **or a hub that can charge the phone while using OTG functionality**. 
+3. If you're planning to run this for any decent amount of time, and you're actually seriously considering this to use, I would recommend a USB hub (4 ports or higher, **powered!!**), and either a wireless charging solution **or a hub that can charge the phone while using OTG functionality**. (**Many android devices disable OTG functionality while charging, if you are compiling a custom kernel for your device, you can disable this)
 
 4. This has the potential to screw a _ton_ of things up in your device. Due to the nature of this install, if you go out of your way and try to mess with something, you can completely and irreplacebly damage your phone. Don't go poking around in the EFS partitions or modifying system files that actually turn out to be your IMEI.
 
@@ -37,6 +39,29 @@ If anything goes screwey during the installation (which I know it will...), Goog
 
 **What you'll see after Debian Kit installation**
 ![](https://i.imgur.com/BkZqTUM.png)
+
+***Custom kernel update 2019***
+
+This a good time to test your drivers. Connect your printer to your android device and type "dmesg" into your shell. If your drivers are working correctly, you will see some kind of tty assignment in the driver output (ex. ttyUSB0). You can also check manually for it by entering "ls /dev". If there is no tty assignment, you need to compile and flash a custom linux kernel for your android device. This isn't for the faint of heart, but I can give you a good head start. There are numerous ways of doing this, but I'll share what worked for me. 
+
+1. Get yourself familiar with what a linux kernel is and why it needs to be compiled.
+
+2. You will be compiling a custom linux kernel from source code, so you need to find sources of a kernel thats compatible with your device and build version. If your device manufacturer makes kernel sources available, you can use those but since I had trouble finding mine (Nexus 7 2013), I used sources of an [ElementalX kernel](https://elementalx.org/devices/) for my device and build version. 
+
+3. Find out which driver you need. I have an Ender 3 so I needed the ch341 driver. Get your product and vendor ID from dmesg output and search for your driver. There is no need to download anything because drivers are compiled. 
+
+4. You need to be on a linux machine. I tried to compile from a Mac but it just kept failing. Easiest way is to run ubuntu from a virtual machine. There are many guides on how to do this. 
+
+5. To compile a kernel for an arm/arm64 device (or other), you need a toolchain for cross-compilation. I used the prebuilt toolchain provided in android-ndk package for linux, but others should work too. 
+
+6. You are now ready to compile. Your ubuntu installation is probably missing a bunch of packages you need so google your errors as they happen and install the right packages. Follow [guide #1](https://forum.xda-developers.com/android/software-hacking/reference-how-to-compile-android-kernel-t3627297) and add drivers with [guide #2](https://github.com/marco-pratesi/android/blob/master/HOWTOs/Android-Build-Kernel-Modules-HOWTO.txt). In guide #2 the author is compiling the FTDI_SIO driver, but instructions are valid for any driver. Even after compiling a functioning kernel with the correct driver, it still wasn't working so I had to separately compile the driver and side-load the module with "insmod" (more details in guide #2) NOTE: If you are using elementalX sources, the correct config file is Elementalx_defconfig (or the like), not the config file that corresponds to your device name. 
+
+7. If your build was successful (shouldn't take more than 30minutes), create a flashable kernel with the AnyKernel2 method (guide #1) and flash the kernel. Since my kernel was just a modified ElementalX build, I used their [installation instructions](https://elementalx.org/how-to-install/) but this method should work for any kernel. 
+
+8. Test your driver by looking for tty assignment in dmesg output. You may need to side-load your driver manually like I did. 
+
+I am not the original author of this guide, so if you have questions about this section you can pm me on [reddit](https://www.reddit.com/message/compose?to=sashalex007&subject=OctoPrint%20on%20Android) 
+***
 
 Once you have finished installing Debian Kit (and checked out the [Known Issues](https://github.com/foosel/OctoPrint/wiki/Known-Issues-on-Debian-Kit) page, finished installing your DE, added a new user, and logged in remotely, you can now install OctoPrint. I followed [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian) and the process was extremely smooth. 
 
