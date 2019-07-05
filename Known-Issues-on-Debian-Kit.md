@@ -87,23 +87,19 @@ If you follow the sven-ola guide, your python version will be 2.7.3. OctoPrint n
 ### ttyUSB0 (or other) permission denied
 I was unable to fix this with udev rules, although that might work for you. I ended up writing small script that continuously checks for tty connection and fixes permissions accordingly (permissions reset every time devices is connected). Here is my script, you will need to adjust to your device name (put it at the end of /root/.bashrc)
 
+```
 while :
 do
   if [ -e /dev/ttyUSB0 ]; then 
-
       if [ `stat -c %A /dev/ttyUSB0 | sed ''` == "crw-------" ]; then
-
           sudo chmod 666 /dev/ttyUSB0
-
           echo "Device connected"
-
       fi
-
   fi
-
   sleep 1
-
 done
+```
+
 
 ***
 
