@@ -88,3 +88,4 @@ Add yours if you do this and it works.
 * Xiaomi Mi III
 * OnePlus 6T
 * Samsung Galaxy S7 Edge (3DIY Original)
+* Samsung Galaxy Note 4 - kkoscielniak
