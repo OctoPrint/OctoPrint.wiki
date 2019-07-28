@@ -89,3 +89,4 @@ Add yours if you do this and it works.
 * OnePlus 6T
 * Samsung Galaxy S7 Edge (3DIY Original)
 * Samsung Galaxy Note 4 - kkoscielniak
+* Sony Xperia L2
