@@ -10,7 +10,7 @@ Open the zip, browse to bin and extract curl.exe and libcurl.dll to windows\syst
 
 ` curl: try 'curl --help' or 'curl --manual' for more information. `
 
-In Simplify3D select edit process and change to the scripts tab.  In additional terminal commands for post processing, paste the code below and replace the list of A's with your API key and also replace IPADDRESS.  You can change select to true to automatically select the file and change print to true to automatically print.  The post processing is saved as part of the Simplify3D profile, so it is possible to upload to different printers.
+In Simplify3D select edit process and change to the scripts tab.  In additional terminal commands for post processing, paste the code below and replace the list of A's with your API key and also replace IPADDRESS and PORT (PORT is typically 80).  You can change select to true to automatically select the file and change print to true to automatically print.  The post processing is saved as part of the Simplify3D profile, so it is possible to upload to different printers.
 
 ` curl -k -H "X-Api-Key: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -F "select=false" -F "print=false" -F "file=@[output_filepath]" "http://IPADDRESS:PORT/api/files/local"
 {STRIP ";   postProcessing"} `
