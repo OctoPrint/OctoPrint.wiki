@@ -1,4 +1,4 @@
-Simplify3D is my favourite slicer and it is possible to set up your profiles so that sliced files are uploaded straight to Octoprint.
+It is possible to set up your Simplify3D profiles so that sliced files are uploaded straight to Octoprint.
 
 You will need a copy of Simplify3D and Octoprint.  You will need to know your API key, IP address of Octoprint and to have Curl installed on the system.  Curl is built into OSX and Linux but needs to be installed for Windows.
 
