@@ -106,6 +106,12 @@ Tested and works
 * [Gen-7 electronics](http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
   * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
+* Geeetech A10
+  * Tested by Bahij Mansour
+  * Test device: Raspberry Pi 3B+ with OctoPi
+  * Connected via USB
+  * Baud rate: 250000 (or set to AUTO and will be automatically detected)
+
 * Geeetech A30
   * Tested by Chase Cromwell
   * Test device: Raspberry Pi 2B+ with OctoPi
