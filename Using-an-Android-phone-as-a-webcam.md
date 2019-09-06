@@ -90,3 +90,4 @@ Add yours if you do this and it works.
 * Samsung Galaxy S7 Edge (3DIY Original)
 * Samsung Galaxy Note 4 - kkoscielniak
 * Sony Xperia L2
+* Samsung Galaxy A5(2016) - FranciscodeMaussion
