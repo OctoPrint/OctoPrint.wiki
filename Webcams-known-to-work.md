@@ -53,7 +53,6 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | LOETAD Webcam 1080p | 0806:0806 | `-r 1920x1080 -f 20` | Tested on Raspberry Pi 3b with OctoPi 0.16.0 - [serofax](https://github.com/serofax) 
 | Logilink UA0072a | | `-r VGA -f 30 -y` | Simply add the variable to `/boot/octopi.txt`. Tested on Raspberry Pi - [raffaCH](https://github.com/raffaCH)
 | LogiLink WebCam (Microdia Sonix USB 2.0 Camera) | 0c45:62c0 |`-r 320x240 -f 5 -y`|Tested on Octopi 1.3.2 with Pi one, 5-30fps - [xeonqq](https://github.com/xeonqq) <br> <img src="https://asset.conrad.com/media10/isa/160267/c1/-/de/990561_LB_00_FB/webcam-640-x-480-pixel-logilink-webcam-usb-mit-led-beleuchtung-klemm-halterung.jpg?x=520&y=520" width="75px;"/>|
-| Logitech Webcam C250 |  | `-r 1280x720 -f 15` | Tested on Raspberry Pi 3B+ - [seltix5](https://github.com/seltix5)
 | Logitech Quickcam E3500 | 046d: | `-r QVGA -f 35` | Tested on Raspberry Pi - [foosel](https://github.com/foosel)
 | Logitech Quickcam for Notebooks Pro V-UAR38 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - OneEyeLeft
 | Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720 -f 10` | Tested on Raspberry Pi3 - MetalRush
@@ -66,6 +65,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C160 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [AndrewBC] (https://github.com/AndrewBCN)
 | Logitech Webcam C170 | 046d:082b | `-r 1024x768 -f 30` or `-r 1024x768 -f 15` | Tested on Raspberry Pi. Runs in MJPG mode. - [Joske447] (https://github.com/Joske447), confirmed - ringsofdeath.,changes in /boot/octopi.txt for 1024x768 - cr4nk89 
 | Logitech Webcam C210 | 046d:0819 | `-r VGA -f 10` | [Wabba2](https://github.com/Wabba2)
+| Logitech Webcam C250 |  | `-r 1280x720 -f 15` | Tested on Raspberry Pi 3B+ - [seltix5](https://github.com/seltix5)
 | Logitech Webcam C270 | 046d:0825 | `-r 1280x720 -f 30` or `-r VGA -f 10` | Tested on Raspberry Pi - [foosel](https://github.com/foosel), [stoneburner](https://github.com/stoneburner), [rocket59](https://github.com/rocket59), [VictorLamoine](https://github.com/VictorLamoine), [apazga](https://github.com/apazga)
 | Logitech Webcam C310 | 046d:081b | `-r VGA -f 10` | Tested on Raspberry Pi Zero, VGA@10fps ~15% CPU, HD@25fps ~35% CPU, HD@30 ~50% - [benhowes](https://github.com/benhowes), [ryanturner](http://github.com/ryanturner), [quixotic120](https://github.com/quixotic120)
 | Logitech Webcam C500 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi - [mattgolt](https://github.com/mattgolt)
