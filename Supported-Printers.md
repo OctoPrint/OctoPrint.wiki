@@ -108,10 +108,15 @@ Tested and works
 
 * Geeetech A10
   * Tested by Bahij Mansour
-  * Test device: Raspberry Pi 3B+ with OctoPi
+  * Test device: Raspberry Pi 3B+
   * Connected via USB
   * Baud rate: 250000 (or set to AUTO and will be automatically detected)
 
+* Geeetech A20M
+  * Tested by Mike D. (telefoon13)
+  * Test device: Raspberry Pi 3B+ with OctoPi v0.16 & OctoPrint V
+  * Connected via USB Serial Port Auto
+  * Baud rate: AUTO
 * Geeetech A30
   * Tested by Chase Cromwell
   * Test device: Raspberry Pi 2B+ with OctoPi
