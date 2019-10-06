@@ -9,7 +9,8 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 # Tested and works
 | Camera | USBID | camera_usb_options | Tester Comments |
 |--------|-------|--------------------|-----------------|
-| Advent AWCAMHD15, AUSDOM AW615 | 0bda:58b0 | default | add device id to broken fps devices in octopi.txt - [grafster](https://github.com/grafster)
+| Advent AWCAMHD15, AUSDOM AW615 | 0bda:58b0 | default | add device id to broken fps devices in octopi.txt - [grafster](https://github.com/grafster) |
+| [APEMAN Action Camera A66](http://www.apemans.com/product/20_21/69) |   | `-r 1280x720 -f 30` | Tested on Raspberry Pi 3 with docker container [openhorizon/mjpg-streamer-pi3](https://github.com/open-horizon/cogwerx-mjpg-streamer-pi3):20180306 |
 | [Besteker 920C](https://www.amazon.com/gp/product/B073NZZF7R/) | | -r 1920x1080 -f 30 | Fixed focus, nice image quality. 1080@30 looks great in Control and Time Lapse. Has standard 1/4" tripod mount. |
 | Chicony Electronics (HP Webcam) | 04f2:b016 | `-r 640x480 -f 10` | pulled from a HP DV2000 (pinout Yellow>Data+ Orange>Data- Red>5v Brown>NC Black>Gnd) - [war6000](https://github.com/war6000)|
 | Chinese Endoscope 8mm | 038f:6001 | `-r HD -f 30` | Tested on Raspberry Pi 3 with OctoPi 0.13.0 - [michalzielanski](https://github.com/michalzielanski)
