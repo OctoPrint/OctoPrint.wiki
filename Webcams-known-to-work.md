@@ -67,7 +67,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C170 | 046d:082b | `-r 1024x768 -f 30` or `-r 1024x768 -f 15` | Tested on Raspberry Pi. Runs in MJPG mode. - [Joske447] (https://github.com/Joske447), confirmed - ringsofdeath.,changes in /boot/octopi.txt for 1024x768 - cr4nk89 
 | Logitech Webcam C210 | 046d:0819 | `-r VGA -f 10` | [Wabba2](https://github.com/Wabba2)
 | Logitech Webcam C250 |  | `-r 1280x720 -f 15` | Tested on Raspberry Pi 3B+ - [seltix5](https://github.com/seltix5)
-| Logitech Webcam C270 | 046d:0825 | `-r 1280x720 -f 30` or `-r VGA -f 10` | Tested on Raspberry Pi - [foosel](https://github.com/foosel), [stoneburner](https://github.com/stoneburner), [rocket59](https://github.com/rocket59), [VictorLamoine](https://github.com/VictorLamoine), [apazga](https://github.com/apazga)
+| Logitech Webcam C270 | 046d:0825 | `-r 1280x720 -f 30` or<br />`-r 1280x960 -f 30` or<br />`-r VGA -f 10` | Tested on Raspberry Pi - [foosel](https://github.com/foosel), [stoneburner](https://github.com/stoneburner), [rocket59](https://github.com/rocket59), [VictorLamoine](https://github.com/VictorLamoine), [apazga](https://github.com/apazga), [BioGeekJoey](https://github.com/biogeekjoey)
 | Logitech Webcam C310 | 046d:081b | `-r VGA -f 10` | Tested on Raspberry Pi Zero, VGA@10fps ~15% CPU, HD@25fps ~35% CPU, HD@30 ~50% - [benhowes](https://github.com/benhowes), [ryanturner](http://github.com/ryanturner), [quixotic120](https://github.com/quixotic120)
 | Logitech Webcam C500 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi - [mattgolt](https://github.com/mattgolt)
 | Logitech Webcam C510 |       | `-r 640x480 -f 10` or `-r HD -f 30` | Tested on Raspberry Pi 3B+ - [sclarke81](https://github.com/sclarke81)
