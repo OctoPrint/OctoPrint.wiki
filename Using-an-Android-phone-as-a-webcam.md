@@ -91,3 +91,4 @@ Add yours if you do this and it works.
 * Samsung Galaxy Note 4 - kkoscielniak
 * Sony Xperia L2
 * Samsung Galaxy A5(2016) - FranciscodeMaussion
+* Samsung Galaxy S5 Active - Fillicia
