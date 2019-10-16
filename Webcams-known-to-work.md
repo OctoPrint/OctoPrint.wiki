@@ -103,6 +103,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Rocketfish 720p HD | | `-r VGA` | Tested on Raspberry Pi with Occidentalis - [jwygralak67](https://github.com/jwygralak67)
 | Rosewill Webcam RCM-8164 | 046d: | `-r QVGA -f 30 -y` | Tested on Raspberry Pi
 | SiGma Micro | 1c4f:3000 |  | Remove ALL settings except for USB and streams
+| Silvercrest Webkamera 1.3 MPix | eb1a:2820 | `-r 640x480 -y` | Looks like "Microdia Sonix USB 2.0 Camera" above; Tested on Raspberry Pi 3b
 | SJCAM SJ4000 | | `-r VGA -f 30` | Tested on OctoPi - [vidschofelix](https://github.com/vidschofelix)
 | SJCAM SJ5000X | | `-r VGA -f 30` `-r HD -f 50`  | Tested on OctoPi - [N-Aero]
 | Sony PlayStation Eye | 1415:2000 | `-f 1 -q 75 -y` | Tested on Raspberry Pi; See talk below - [gluetolf](https://github.com/gluetolf)
