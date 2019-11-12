@@ -82,8 +82,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech Webcam C922 | | `-r 1920x1080 -f 30` | Tested on Raspberry Pi 3B+ - [seltix5](https://github.com/seltix5)
 | Logitech Webcam C930e |  | `-r 1920x1080 -f 10` | Tested on Raspberry Pi 3 - [grumpytechie](https://github.com/grumpytechie)
 | Microsoft Lifecam Cinema | 045e: | `-r VGA -f 10` | sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270 - [foosel](https://github.com/foosel)
-| Microsoft LifeCam Cinema | 045e: | `-r HD -f 20` | Tested on CubieBoard2 1280x720 @ 10-15fps - [chron0](https://github.com/chron0)
-Tested on Raspberry Pi4, OctoPi 0.17 RC1 - [thomasdkjensen]
+| Microsoft LifeCam Cinema | 045e: | `-r HD -f 20` | Tested on CubieBoard2 1280x720 @ 10-15fps - [chron0](https://github.com/chron0) <br>Tested on Raspberry Pi4, OctoPi 0.17 RC1 - [thomasdkjensen]
 | Microsoft Lifecam HD-3000 | 045e: | `-r HD -f 20` | Wade Hovind, can't get it to work - [byteborg](https://github.com/byteborg), tested and restart the Rpi. - neurohide, works out of the box with a RPi 2 - landei
 | Microsoft Lifecam Show | 045e: | `-r SVGA -f 20` | Tested on Raspberry Pi 3 - [gregington](http://github.com/gregington)
 | Microsoft Lifecam Studio | 045e:0772 | `-r 1920x1080 -f 30` | Tested on Rpi 3 and Pine64
