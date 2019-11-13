@@ -109,6 +109,12 @@ Tested and works
   * Test device: Raspberry Pi 3 with OctoPi
   * Connected via USB (`/dev/ttyUSB0`), baudrate 250000
 
+* Formbot Raptor
+  * Tested by [foenixix]{https://github.com/foenixix}
+  * Test device: Raspberry Pi 3B
+  * Connected via USB
+  * AUTO detected
+
 * [Gen-7 electronics](http://reprap.org/wiki/Generation_7_Electronics) with [Teacup firmware] (https://github.com/Traumflug/Teacup_Firmware/) (regardless of printer model)
   * Tested by [phord](https://github.com/phord) using Prusa i2 printer with Raspberry Pi rev B running Raspbian.
 
