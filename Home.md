@@ -11,7 +11,7 @@ Configuring OctoPrint
 ---------------------
 
 * [Configuration file](http://docs.octoprint.org/en/master/configuration/index.html)
-* [Configuring Access Control](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control)
+* [Configuring Access Control](http://docs.octoprint.org/en/master/features/accesscontrol.html)
 * [Cookbook: Custom Controls](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls)
 * [Cookbook: System Commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands)
 * [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
@@ -91,17 +91,15 @@ Compatibility
 
 * [Supported Printers](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)
 * [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work)
-* [Dependencies supported in Python 3](https://github.com/foosel/OctoPrint/wiki/Dependencies-supported-in-Python-3)
 
 Development
 -----------
 
-* [Available Events](https://github.com/foosel/OctoPrint/wiki/Available-Events)
-* [REST API](https://github.com/foosel/OctoPrint/wiki/REST-API)
+* [Available Events](http://docs.octoprint.org/en/master/events/index.html)
+* [REST API](http://docs.octoprint.org/en/master/api/index.html)
 
 Contributing
 ------------
 
 * [How to file a bug report](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
 * [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
-* [Wanted: Help!](https://github.com/foosel/OctoPrint/wiki/Wanted:-Help!)
