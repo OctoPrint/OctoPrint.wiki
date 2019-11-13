@@ -110,7 +110,7 @@ Tested and works
   * Connected via USB (`/dev/ttyUSB0`), baudrate 250000
 
 * Formbot Raptor
-  * Tested by [foenixix]{https://github.com/foenixix}
+  * Tested by [foenixix](https://github.com/foenixix)
   * Test device: Raspberry Pi 3B
   * Connected via USB
   * AUTO detected
