@@ -1,3 +1,7 @@
+> ⚠ **Heads-up**
+>
+> This wiki is no longer actively maintained and is going to be migrated to the [OctoPrint Community Forums](https://community.octoprint.org/) bit by bit. Please do not add new nodes or updates to the content here but instead to the forums. Thank you.
+
 Welcome to the OctoPrint wiki!
 
 [Frequently Asked Questions](https://community.octoprint.org/c/support/faq)
@@ -27,7 +31,7 @@ Assorted Guides
 * [Setup on a PCDuino](http://foreglance.com/20150607/setup-3d-printer-server-octoprint-on-pcduino/) [external link]
 * [Setup on OpenWrt Chaos Calmer](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-on-OpenWrt/) **[WIP]**
 * [Setup on Windows](https://community.octoprint.org/t/setting-up-octoprint-on-windows/383)
-* [Setup on Mac](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac)
+* [Setup on MacOS](https://community.octoprint.org/t/setting-up-octoprint-on-macos/13425)
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
 * [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 * [Reverse proxy configuration examples](https://community.octoprint.org/t/reverse-proxy-configuration-examples/1107)
