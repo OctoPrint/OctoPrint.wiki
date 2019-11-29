@@ -448,6 +448,12 @@ Tested and works
 * Velleman K8200
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, stock Marlin firmware with baudrate of 250000 out of the box.
 
+* Velleman K8800 (aka Vertex Delta)
+  * tested by [NilsD88] (https://github.com/NilsD88)
+  * Connection over USB
+  * Baudrate set to 500000 (Needs to be added in Settings > Additional Baudrate)
+  * All the rest out of the box. 
+
 * Wanhao Duplicator 10
   * OctoPrint 1.3.8 and newer (OctoPi 0.15.1 on RPi 3B+)
   * Connected over USB (set to auto)
