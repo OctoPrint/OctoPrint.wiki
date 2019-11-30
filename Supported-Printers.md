@@ -56,7 +56,7 @@ Tested and works
   * Raspberry Pi 3 B+ running OctoPi @ autoconnect baud rate, OctoPrint 1.3.12
   * Connected over USB (set to auto)
   * Stock firmaware
-  * Tested by Fede1132
+  * Tested by [Fede1132](https://github.com/Fede1132)
 
 * [Bibo 2](https://www.amazon.com/BIBO-Extruder-Engraving-Printing-removable/dp/B01LNADH8M?ref_=ast_bbp_dp) 
   * Raspberry Pi 4 B running [OctoPi Buster Lite 0.17.0](https://storage.googleapis.com/octoprint/2019-06-24_2019-06-20-octopi-buster-lite-0.17.0.zip) @ autoconnect baud rate, OctoPrint 1.3.6, 1.3.10 
