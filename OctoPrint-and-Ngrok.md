@@ -62,7 +62,7 @@ This gives nano (a text editor) super user security privilage, allowing us to ed
 
 11.  You should see comments in blue explaining this is a script that does nothing, and if you scroll down you will see a script that prints the current ip address.  In a new line, between fi and exit 0 type:
 
-`sudo -u pi /user/bin/nohup /home/pi/ngrok http 80 &`
+`sudo -u pi /usr/bin/nohup /home/pi/ngrok http 80 &`
 
 It should look like this:
 ![edited rc local](https://i.imgur.com/sn61J0P.png)
