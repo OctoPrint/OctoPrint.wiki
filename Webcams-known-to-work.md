@@ -88,6 +88,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Microsoft Lifecam Show | 045e: | `-r SVGA -f 20` | Tested on Raspberry Pi 3 - [gregington](http://github.com/gregington)
 | Microsoft Lifecam Studio | 045e:0772 | `-r 1920x1080 -f 30` | Tested on Rpi 3 and Pine64
 | Microsoft Lifecam VX-500/VX-700 | 045e | `-r 640x480 -f 10 -y` | Tested on Raspi Zero-W - [twmaster]
+| Microsoft LifeCam VX-1000 | | | Tested on RPi 3B+ appears PnP [stellar6]
 | Microsoft Lifecam VX-2000 | 045e:0761 | `-r VGA -f 10` | Add additional_brokenfps_usb_devices=("046d:082b" "045e:0761") to /boot/octopi.txt - [jianC](https://github.com/jianC)
 | Microsoft Lifecam VX-3000 | 045e: | `-r VGA -f 10` | [cjmarzano](https://github.com/cjmarzano), please share your settings. VX-3000 does not work by default for me - [I-AM-EXFOLIATING](https://github.com/I-AM-EXFOLIATING)
 | Microsoft Lifecam VX-5000 | 045e: | `-r VGA` | Tested on RasPi2. Needed to remove -f parameter to get it working.
