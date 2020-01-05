@@ -20,7 +20,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Creative Live! Cam Vista IM (VF0420) | 041e: | `-r VGA -f 10` | Tested on BeagleBone Black - [imrahil](https://github.com/imrahil)
 | Creative Live! Cam Socialize (VF0640) | 041e:4083 | `-r 640x480 -f 30 -y` | Tested on RPi3B - [apsbiker](https://github.com/apsbiker)
 | [Creative Live! Cam Sync HD (VF0770)](https://www.amazon.com/Creative-Live-Sync-720P-Webcam/dp/B0092QJRPC) | 041e:4095 | `-r HD -f 5`<br />`-r HD -f 10`<br />`-r HD -f 30` | - Tested on Nexx WT3020 running OpenWRT - [sanchosk](https://github.com/sanchosk)<br /> - Tested on Raspberry Pi 3 Model B - [eridem](https://github.com/eridem) | 30fps works, too
-| Creative Webcam Notebook (PD1170) | 041e:401f | `-r 640x480 -f 15` | - Tested on Raspberry Pi 3 Model B - [capibara1](https://github.com/capibara1)
+| Creative Webcam Notebook (PD1171) | 041e:401f | `-r 640x480 -f 15` | Tested on Raspberry Pi 3 Model B - [capibara1](https://github.com/capibara1)
 | Cubeternet "zoom f=3.85mm Megapixel" | 1e4e:0110 | `-r VGA -f 10 -y` | Try omitting `-f` - [tkoester](https://github.com/tkoester)
 | Digitech 720p (Jaycar QC3203) | | `-r VGA -f 30 -y` | Needed to disable webcamd and autorun script to get working. - [Flirtle](https://github.com/Flirtle)
 | D-Link DSC-5222L | | | `http://user:pass@yourIP:80/video1.mjpg`
