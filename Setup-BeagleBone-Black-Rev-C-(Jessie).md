@@ -46,7 +46,7 @@ If you are using an ethernet cable, please skip the following and move on to Get
     virtualenv ~/OctoPrint/venv
     source ~/OctoPrint/venv/bin/activate
     pip install --upgrade pip
-    pip install --upgrade setup tools
+    pip install --upgrade setuptools
     pip install --upgrade distribute
     pip install OctoPrint
 
