@@ -39,15 +39,16 @@ If you are using an ethernet cable, please skip the following and move on to Get
 `connmanctl> quit`
 
 **Install pip and OctoPrint**  
-`sudo apt-get update && sudo apt-get install python-pip`
 
-`sudo pip install --upgrade pip`
-
-`sudo pip install setuptools --upgrade`
-
-`sudo pip install --upgrade distribute`
-
-`sudo pip install https://get.octoprint.org/latest`
+    sudo apt-get update 
+    sudo apt-get install python-pip python-virtualenv
+    mkdir ~/OctoPrint
+    virtualenv ~/OctoPrint/venv
+    source ~/OctoPrint/venv/bin/activate
+    pip install --upgrade pip
+    pip install --upgrade setup tools
+    pip install --upgrade distribute
+    pip install OctoPrint
 
 To test that everything is working well, issue, `octoprint serve` and you will see that octoprint is starting and the ip address will be given on the last time. Mine was looked like ...'base_url': 'http://192.168.7.2:5000/'
 
@@ -60,7 +61,7 @@ On beaglebone, Ctrl-C to stop octoprint server is it is running. Download the fo
 `wget https://github.com/foosel/OctoPrint/raw/master/scripts/octoprint.default && sudo mv octoprint.default /etc/default/octoprint`
 
 `sudo nano /etc/default/octoprint` and change all instances of pi to debian since this is our default username. An alternative option is to create user pi and then leave this file as is. 
-`DAEMON=/usr/local/bin/octoprint` is the path of the octoprint executable and should be changed to reflect that. Please note that the # in front of DAEMON has to be removed.
+`DAEMON=/home/debian/OctoPrint/venv/bin/octoprint` is the path of the octoprint executable and should be changed to reflect that. Please note that the # in front of DAEMON has to be removed.
 
 `sudo chmod +x /etc/init.d/octoprint`
 
