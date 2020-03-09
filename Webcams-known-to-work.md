@@ -130,6 +130,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Wilko W460186 GEMBIRD | 1908:2310 | `-r 640x480 -f 15` | Only works at 30 or 15 fps. Tested on Raspi 3, Octopi 1.3.6.
 | YoLuke 720P Webcam | | `-r VGA -f 20` | Tested on OctoPi 1.3.7 with Pi 2B  - [Kryket](https://github.com/Kryket)
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
+| Z-Star ZC0303 | 0ac8:303b | `-r 640x480 -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
 | Z-Star Venus | 0ac8:3420 | `-r VGA -f 30 -y` | <img src="http://www.dhresource.com/albu_201686569_00-1.0x0/gsou-t21-pc-webcam-built-in-microphone-pc.jpg" alt="Gsou Webcam" width="75px;"/>
 | Z-Star Vega | 0ac8:c302 | `-r VGA -f 30` |
 
