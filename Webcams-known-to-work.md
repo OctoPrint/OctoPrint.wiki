@@ -58,7 +58,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | LogiLink WebCam (Microdia Sonix USB 2.0 Camera) | 0c45:62c0 |`-r 320x240 -f 5 -y`|Tested on Octopi 1.3.2 with Pi one, 5-30fps - [xeonqq](https://github.com/xeonqq) <br> <img src="https://asset.conrad.com/media10/isa/160267/c1/-/de/990561_LB_00_FB/webcam-640-x-480-pixel-logilink-webcam-usb-mit-led-beleuchtung-klemm-halterung.jpg?x=520&y=520" width="75px;"/>|
 | Logitech Quickcam E3500 | 046d: | `-r QVGA -f 35` | Tested on Raspberry Pi - [foosel](https://github.com/foosel)
 | Logitech Quickcam for Notebooks Pro V-UAR38 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - OneEyeLeft
-| Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720 -f 10` | Tested on Raspberry Pi3 - MetalRush
+| Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720` | Tested on Raspberry Pi3 - MetalRush
 | Logitech Quickcam Pro 5000 | 046d:08ce | `-r 640x480 -f 10` | Tested on a Raspberry Pi - [fharni](http://github.com/fharni)
 | Logitech Quickcam Pro 9000 | 046d: | `-r VGA` | Tested on a Raspberry Pi - [voxSchurman](http://github.com/voxSchurman),  First Video: http://youtu.be/32B-ezaCKe8 - [jbarberillo](http://github.com/jbarberillo)
 | Logitech QuickCam Ultra Vision SE | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [fractalclockwork](https://github.com/fractalclockwork)
