@@ -129,6 +129,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Trust Multicover widescreen 720P |145f:016f | `-r 640x480 -f 10`<br />`-r 800x600 -f 10`<br />`-r 1280x720 -f 10`<br />Works also without the -f parameter | [145f:016f](https://www.trust.com/fr/product/16588-multicover-widescreen-hd-720p-webcam), Tested on OctoPrint 1.4-dev but should work with earlier releases. Seems to not support framerate under 10fps - [Gege2B](https://github.com/gege2b)
 | Vivatar Action Camera |  | | 30 fps. Tested on Raspi 3, Octopi 1.3.10
 | Wilko W460186 GEMBIRD | 1908:2310 | `-r 640x480 -f 15` | Only works at 30 or 15 fps. Tested on Raspi 3, Octopi 1.3.6.
+| Wyze V2 | 0403:6001 | `-r 1920x1080 -f 25` | Must install USB firmware. (https://support.wyzecam.com/hc/en-us/articles/360041605111-Webcam-Firmware-Instructions) Works at different resolutions and frame rates. Tested on Raspi 3B Rev 1.2, Octopi 1.4.
 | YoLuke 720P Webcam | | `-r VGA -f 20` | Tested on OctoPi 1.3.7 with Pi 2B  - [Kryket](https://github.com/Kryket)
 | Z-Star ZC0301 | 0ac8: | `-r VGA -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
 | Z-Star ZC0303 | 0ac8:303b | `-r 640x480 -f 30` | Inexpensive webcam with a clamp and 6 LED lights around the lens
