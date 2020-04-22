@@ -52,7 +52,7 @@ $ unzip master.zip OctoPrint
 Install:
 ```
 $ cd OctoPrint
-$ virtualenv -p /usr/bin/python2 venv
+$ virtualenv2 -p /usr/bin/python2 venv
 $ ./venv/bin/python setup.py install
 ```
 You may need to add the your user to the group `uucp` so that the user can access the serial ports (you will need to re-login):
