@@ -50,6 +50,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | HP HP Deluxe Webcam KQ246AA | 04f2:a13c | `-r 800x600 -f 10` | Tested on Raspberry Pi 3b+ - [jalanjarosz]
 |                             |           | `-r 1280x1024 -f 7  | Tested on Raspberry pi 3b - [kennferro]
 | IPEVO Point 2 View | 1778:0204 | `-r 640x480 -f 30` | Tested on Raspberry Pi with OctoPi - [Miker525](https://github.com/miker525)
+| [IPEVO Ziggi-HD](https://www.cnet.com/products/ipevo-ziggi-hd-document-camera/) | 1778:0206 | `-r 2592x1944`<br />`-r 1920x1080` | Tested on Raspberry Pi 4 with OctoPi - [wdorfmann]<br />The articulating stand makes this particularly useful for monitoring your printer
 | Kodak Dual Webcam D101 | | `-y` | Tested on Raspberry Pi 3 - [michaelfdeberry](https://github.com/michaelfdeberry)
 | Kodak S101 Webcam (Jeilin Technology Corp) | | `-r QVGA -f 15 -y` | Tested on Raspberry Pi - [morriscode](https://github.com/morriscode)
 | LG AN-VC500 | 043e:3012 | `-r VGA -f 10` | OctoPi - [tapiau] (https://github.com/tapiau)
