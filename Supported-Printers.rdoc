@@ -384,8 +384,8 @@ Tested and works
   * Smoothieboard, Smoothie firmware
   * EEEPC, Lubuntu @ Doesn't matter, USB/ACM, USB is the limit
 
-* Snapmaker Original (V1)
-  * tested by [marothstein](https://github.com/marothstein)
+* {Snapmaker Original (V1)}[https://shop.snapmaker.com/products/3-in-1-3d-printer]
+  * tested by {marothstein}(https://github.com/marothstein)
   * ((*Octoprint version:*)) Version 1.4.0 (OctoPi)
   * ((*Hardware:*)) Raspberry Pi 3 B+ with camera module v2
   * ((*Octoprint Settings:*))
