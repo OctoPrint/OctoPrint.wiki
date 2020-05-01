@@ -78,7 +78,7 @@ Language Packs
 --------------
 
 Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint#creating-a-language-pack) here!
-* [Spanish pack for OctoPrint 1.4.0]((https://github.com/OctoPrint/OctoPrint/files/4562976/OctoPrint-i18n-es_20200501100001.zip)
+* [Spanish pack for OctoPrint 1.4.0](https://github.com/OctoPrint/OctoPrint/files/4562976/OctoPrint-i18n-es_20200501100001.zip)
 * [Polish (pl_PL) pack for OctoPrint 1.3.1+](https://github.com/julianking/Polish-pl_PL-language-pack-for-OctoPrint)
 * [Catalan pack for 1.3.6](https://www.dropbox.com/s/0zauq0ny10xw8ip/OctoPrint-i18n-ca.zip)
 * [Russian pack for 1.3.9+](https://github.com/AlexanderPro29/OctoPrint-RU-LangPack)
