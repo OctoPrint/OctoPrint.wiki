@@ -118,6 +118,18 @@ Tested and works
     * Profile: Form Factor = rectangular; Origin = center; Heated Bed = checked; 227mm/148mm/150mm; no; 2500 (inverted), 2500 (not inverted), 200 (inverted), 300; 0.4mm, 2 extruders, 0mm/0mm
     * Printing from SD card in the printer (only)
 
+* FlashForge Dreamer
+  * Tested by [Mrnt](https://github.com/Mrnt) on Jan 2020
+  * Requires [FlashForge Plugin](https://github.com/Mrnt/OctoPrint-FlashForge)
+  * Does not require GPX Plugin, connect via USB using "Serial Port" setting of "Auto", "Baudrate" of "Auto"
+  * Currently supports printer controls and "Upload to SD" only
+
+* FlashForge Finder
+  * Tested by [Mrnt](https://github.com/Mrnt) on Jan 2020
+  * Requires [FlashForge Plugin](https://github.com/Mrnt/OctoPrint-FlashForge)
+  * Does not require GPX Plugin, connect via USB using "Serial Port" setting of "Auto", "Baudrate" of "Auto"
+  * Currently supports printer controls and "Upload to SD" only
+
 * FLSUN Cube 2017 using Marlin 1.1.0
   * Tested by [Felipe Pulido](https://github.com/fetrelo) on June 2019
   * Test device: Raspberry Pi 3 with OctoPi
@@ -261,6 +273,12 @@ Tested and works
 
 * Portabee
   * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto).
+
+* PowerSpec Ultra 3D
+  * Tested by [Mrnt](https://github.com/Mrnt) on Jan 2020
+  * Requires [FlashForge Plugin](https://github.com/Mrnt/OctoPrint-FlashForge)
+  * Does not require GPX Plugin, connect via USB using "Serial Port" setting of "Auto", "Baudrate" of "Auto"
+  * Currently supports printer controls and "Upload to SD" only
 
 * PrintrBot Plus Metal (Model 1504)
   * tested by [Pghpunkid](https://github.com/Pghpunkid), Raspberry Pi 2 Model B Under OctoPi. Printer has stock firmware.
@@ -493,14 +511,14 @@ Tested and works
 Needs a plugin to work
 ----------------------
 
-* Makerbot up to Replicator 2 & Clones (e.g. Flashforge, ...): needs the [GPX Plugin](http://plugins.octoprint.org/plugins/gpx/)
+* Makerbot up to Replicator 2 & Clones (e.g. Flashforge Creator, ...): needs the [GPX Plugin](http://plugins.octoprint.org/plugins/gpx/)
 
 Tested and definitely do not work
 ---------------------------------
 
 * Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
 
-* Flashforge Dreamer / Dremel: proprietary protocol and connection, nothing to be done, please complain to Flashforge or Dremel
+* Flashforge / Dremel: proprietary protocol and connection, please test with [FlashForge Plugin](https://github.com/Mrnt/OctoPrint-FlashForge), please complain to Flashforge or Dremel
 
 * Makerbot
   * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot
