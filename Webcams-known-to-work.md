@@ -105,6 +105,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | [N5 1080p Webcam](https://www.amazon.com/gp/product/B07T3S1TCG/) | 0c45:6366 | -r 1920x1080 -f 10<br />`-r 1920x1080` | Uncommented `camera="usb"` <br> Add the USB ID `additional_brokenfps_usb_devices=(0c45:6366)` to /boot/octopi.txt <br> Generic webcam from Amazon with wide angle view
 | Namuga 1.3M Webcam | | default | A USB camera module salvaged from old laptop (it requires 3.3V, use LDO or 3.3V power from RPi)
 | OV5647 generic IR|  | -fps 1 -x 1920 -y 1080 -br 50 -drc high -ev 10 -ex snow -ISO 100 -mm average -awb incandescent | Rather good setup for visible spectrum hot white led lights. This camera is sold with Infra Red spots, but IR makes a very bad image. Just don't use IR. 
+| Orange Pi 2MP sh-2035-iplay gc2035 | | `-n -r 1600x1200 -u` | [nnicoo](https://github.com/nnicoo)
 | Papalook PA150 | 0c45:6340 | `-r 64x360 -f 15 q=40` | needs `max_usb_current=1` added to /boot/config.txt, also works with `-r 1280x720` and `-f 30` but becomes laggy. Tested on RPi 3B - [lienbacher](https://github.com/lienbacher)
 | Philips SPC300NC | 0471: | `-r 352x288` | Tested on Ubuntu 13.10 - [superzerg](https://github.com/gluetolf)
 | Philips SPZ3000 | 0471: | `-f 20` | | Manuel
