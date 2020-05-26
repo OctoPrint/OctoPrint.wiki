@@ -59,6 +59,9 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | LogiLink WebCam (Microdia Sonix USB 2.0 Camera) | 0c45:62c0 |`-r 320x240 -f 5 -y`|Tested on Octopi 1.3.2 with Pi one, 5-30fps - [xeonqq](https://github.com/xeonqq) <br> <img src="https://asset.conrad.com/media10/isa/160267/c1/-/de/990561_LB_00_FB/webcam-640-x-480-pixel-logilink-webcam-usb-mit-led-beleuchtung-klemm-halterung.jpg?x=520&y=520" width="75px;"/>|
 | Logitech Quickcam E3500 | 046d: | `-r QVGA -f 35` | Tested on Raspberry Pi - [foosel](https://github.com/foosel)
 | Logitech Quickcam for Notebooks Pro V-UAR38 | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - OneEyeLeft
+| Logitech, Inc. Portable Webcam C905 M/N V-UBU-48 P/N 860-000231 PID LZ929BA | 046d:080a | no flags (640x480) | Tested on x86_64 Ubuntu 20.04 (poor results on Ubuntu 18) [leftsock](http://github.com/leftsock) Minimum focus at ~150 mm
+| Logitech, Inc. QuickCam Pro for Notebooks M/N V-UBU48 P/N 860-000026 PID LZ725BA | 046d:0991 | no flags (640x480) | Tested on x86_64 Ubuntu 20.04 (poor results on Ubuntu 18) [leftsock](http://github.com/leftsock) Minimum focus at ~150 mm
+| Logitech QC Pro for Notebook Business M/N V-UBU48 P/N 860-000108 PID LZ836BP | 046d:0991 | no flags (640x480) | Tested on x86_64 Ubuntu 20.04 (poor results on Ubuntu 18) [leftsock](http://github.com/leftsock) Minimum focus at ~150 mm
 | Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720` | Tested on Raspberry Pi3 - MetalRush
 | Logitech QuickCam 5000 V-uax16 | 046d:| default | Tested on Raspberry Pi3
 | Logitech Quickcam Pro 5000 | 046d:08ce | `-r 640x480 -f 10` | Tested on a Raspberry Pi - [fharni](http://github.com/fharni)
