@@ -475,6 +475,13 @@ Tested and works
   * OctoPi Version: 0.16.0
   * Connected via USB, baudrate 250000
 
+
+* [Tronxy XY-2](https://www.tronxy.com/x-series/tronxy-xy-2-3d-printer.html)
+  * tested by [DerKnerd](https://github.com/DerKnerd)
+  * OctoPi Version: 0.17.0
+  * Connected via USB, baudrate 115200
+  * Stock firmware
+
 * [UltiBots D300VS](https://www.ultibots.com/d300vs-3d-printer-diy-kit/)
   * Tested by [dookie2000ca](https://github.com/dookie2000ca)
   * Serial Connection: 250000
