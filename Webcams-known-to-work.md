@@ -65,7 +65,7 @@ A webcam stream usually calls for the command `./mjpg_streamer -i "input_uvc.so 
 | Logitech QuickCam Orbit AF | 046d:0994 | `-r 960x720` | Tested on Raspberry Pi3 - MetalRush
 | Logitech QuickCam 5000 V-uax16 | 046d:| default | Tested on Raspberry Pi3
 | Logitech Quickcam Pro 5000 | 046d:08ce | `-r 640x480 -f 10` | Tested on a Raspberry Pi - [fharni](http://github.com/fharni)
-| Logitech Quickcam Pro 9000 | 046d: | `-r VGA` | Tested on a Raspberry Pi - [voxSchurman](http://github.com/voxSchurman),  First Video: http://youtu.be/32B-ezaCKe8 - [jbarberillo](http://github.com/jbarberillo)
+| Logitech Quickcam Pro 9000 | 046d: | `-r VGA` or `-r 960 x 720 -f 30` | Tested on a Raspberry Pi - [voxSchurman](http://github.com/voxSchurman),  First Video: http://youtu.be/32B-ezaCKe8 - [jbarberillo], (http://github.com/jbarberillo), 960x720 tested on Raspberry Pi3B+ [tmcgillis]
 | Logitech QuickCam Ultra Vision SE | 046d: | `-r VGA -f 10` | Tested on Raspberry Pi - [fractalclockwork](https://github.com/fractalclockwork)
 | Logitech QuickCam MP/S5500 | 046d:09a1 | default | Tested on Raspberry Pi3 -  
 | Logitech QuickCam Communicate STK | 046d:08d7 | default | Tested on Raspberry Pi4 4GB - Works with low framerates
