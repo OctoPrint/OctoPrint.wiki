@@ -1,1 +1,0 @@
-[This has been moved to the community forum.](https://discourse.octoprint.org/t/how-to-use-the-release-channels-to-help-test-release-candidates/402)

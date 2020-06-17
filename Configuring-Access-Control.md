@@ -1,1 +1,0 @@
-[Page has been moved](http://docs.octoprint.org/en/master/features/accesscontrol.html)

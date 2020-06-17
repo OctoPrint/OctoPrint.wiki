@@ -1,1 +1,0 @@
-[This guide is now located in the Guides section of the community forum!](https://discourse.octoprint.org/t/setup-on-a-raspberry-pi-running-raspbian/2337)

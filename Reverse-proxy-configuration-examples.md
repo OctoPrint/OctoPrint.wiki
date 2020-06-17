@@ -1,1 +1,0 @@
-[Moved to the "Guides" section in the forum](https://discourse.octoprint.org/t/reverse-proxy-configuration-examples/1107)

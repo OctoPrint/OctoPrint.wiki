@@ -1,1 +1,0 @@
-[This guide is now located in the "Guides" section of the new community forum!](https://discourse.octoprint.org/t/setting-up-octoprint-on-windows/383)

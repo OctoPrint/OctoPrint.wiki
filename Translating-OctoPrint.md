@@ -1,1 +1,0 @@
-Moved to https://community.octoprint.org/t/translating-octoprint/21144

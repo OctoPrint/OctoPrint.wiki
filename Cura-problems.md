@@ -1,2 +1,0 @@
-After installing octoprint I dragged and dropped a file to be printed. Then Cura saw it and sliced it and afterwards it never shows up on the work table. Also, the bulid information never shows up either? I make a fresh image and started all over again and after all the configuration was done and I tried to print again the same thing occurs? I have one profile setup and there are no error?
-Rick

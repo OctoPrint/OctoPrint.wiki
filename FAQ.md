@@ -1,1 +1,0 @@
-# [The FAQ has moved](https://discourse.octoprint.org/c/support/faq)

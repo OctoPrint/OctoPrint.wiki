@@ -1,1 +1,0 @@
-[Moved to docs.octoprint.org](http://docs.octoprint.org/en/master/bundledplugins/discovery.html)

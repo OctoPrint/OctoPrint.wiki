@@ -1,1 +1,0 @@
-[Moved to the "Guides" section on the forum](https://discourse.octoprint.org/t/available-mjpg-streamer-configuration-options/1106)

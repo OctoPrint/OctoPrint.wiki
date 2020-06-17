@@ -1,1 +1,0 @@
-Moved to the [OctoPrint Community Forums](https://community.octoprint.org/t/setting-up-octoprint-on-macos/13425).
