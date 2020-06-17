@@ -74,32 +74,8 @@ There are **further plugins** available that are not yet registered with the plu
 
 Additionally, [OctoPrint **bundles** some plugins](http://docs.octoprint.org/en/master/bundledplugins/index.html).
 
-Language Packs
---------------
-
-Please add your [language packs](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint#creating-a-language-pack) here!
-* [Spanish pack for OctoPrint 1.4.0](https://github.com/OctoPrint/OctoPrint/files/4562976/OctoPrint-i18n-es_20200501100001.zip)
-* [Polish (pl_PL) pack for OctoPrint 1.3.1+](https://github.com/julianking/Polish-pl_PL-language-pack-for-OctoPrint)
-* [Catalan pack for 1.3.6](https://www.dropbox.com/s/0zauq0ny10xw8ip/OctoPrint-i18n-ca.zip)
-* [Russian pack for 1.3.9+](https://github.com/AlexanderPro29/OctoPrint-RU-LangPack)
-* [한국어 팩(Korean pack) for 1.3.10+](https://nubiz.tistory.com/pages/octoprint-ko-languagepack)
-* [Italian pack for Octopi 0.16.0](https://github.com/metronometro/Octoprint-italian-translation/raw/master/OctoPrint-i18n-it_20190427235317.zip)
-* [French pack for Octopi 1.3.12](https://github.com/duclos/Octoprint-traduction/raw/master/OctoPrint-i18n-fr_20200131002900.zip)
-
 Compatibility
 -------------
 
 * [Supported Printers](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)
 * [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work)
-
-Development
------------
-
-* [Available Events](http://docs.octoprint.org/en/master/events/index.html)
-* [REST API](http://docs.octoprint.org/en/master/api/index.html)
-
-Contributing
-------------
-
-* [How to file a bug report](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
-* [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
