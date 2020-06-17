@@ -21,19 +21,20 @@ The instructions on how to get everything up and running for that depend on whet
   * **OctoPi**: Log into your OctoPi installation via SSH and do the following
     
     ```
+    ~/scripts/add-octoprint-checkout
     sudo service octoprint stop
     source ~/oprint/bin/activate
     cd ~/OctoPrint
-    python setup.py develop
+    pip install -e .[develop]
     ```
 
-    This will stop the server and make sure that all changes you do to your checkout folder (e.g. pulling in    
+    This will stop the server, create a local checkout and make sure that all changes you do to your checkout folder (e.g. pulling in    
     translations from Transifex or adding yourself through copying over the `.po` files) will become available 
     without having to run ``python setup.py install`` everytime.
   * **Custom**: Start off by cloning OctoPrint and changing into the directory:
 
     ```
-    git clone https://github.com/foosel/OctoPrint.git
+    git clone https://github.com/OctoPrint/OctoPrint.git
     cd OctoPrint
     virtualenv venv
     source venv/bin/activate
