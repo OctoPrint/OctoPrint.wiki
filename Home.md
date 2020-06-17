@@ -7,15 +7,6 @@ Welcome to the OctoPrint wiki!
 [Frequently Asked Questions](https://community.octoprint.org/c/support/faq)
 --------------------------------------------------------------------------
 
-Configuring OctoPrint
----------------------
-
-* [Configuration file](http://docs.octoprint.org/en/master/configuration/index.html)
-* [Configuring Access Control](http://docs.octoprint.org/en/master/features/accesscontrol.html)
-* [Cookbook: Custom Controls](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls)
-* [Cookbook: System Commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands)
-* [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
-
 Assorted Guides
 ---------------
 
@@ -39,40 +30,6 @@ Assorted Guides
 * [Using Release Channels](https://community.octoprint.org/t/how-to-use-the-release-channels-to-help-test-release-candidates/402)
 * [OctoPrint and Ngrok](https://github.com/foosel/OctoPrint/wiki/OctoPrint-and-Ngrok)
 * [Using an Android phone as a webcam](https://github.com/foosel/OctoPrint/wiki/Using-an-Android-phone-as-a-webcam)
-
-Addons and supporting projects
-------
-
-* [OctoPi](http://github.com/guysoft/OctoPi) by [Guy Sheffer](http://github.com/guysoft): A Raspbian-based Linux distribution for the Raspberry Pi that already includes OctoPrint and mjpg-streamer
-* [OctoScript](https://github.com/algspd/OctoScript) by ["algspd"](https://github.com/algspd): A commandline client for various functions of OctoPrint ready to be used in a print farm setup to concurrently remote control multiple printers/OctoPrint instances
-* [OctoPrint Raspberry Pi Case](http://www.thingiverse.com/thing:133856) by [Learn3DP](https://github.com/Learn3DP): A case for the Raspberry Pi with the OctoPrint logo
-* [Printoid](https://play.google.com/store/apps/details?id=fr.yochi76.printoid.phones.trial) by [Anthony Stéphan](https://play.google.com/store/apps/dev?id=5122015473710814043): An Android Application to remotely control/monitor OctoPrint instances. 
-* [OctoDroid](https://play.google.com/store/apps/details?id=com.mariogrip.octoprint) (dead link) by [Marius Gripsgard](https://github.com/mariogrip): An Opensource Android application remote control to monitor/control OctoPrint instances. [Source code](https://github.com/mariogrip/octodroid)
-* [OctoDroid](https://play.google.com/store/apps/details?id=de.moritz_zander.android.octoapp&hl=en) by Moritz Zander: An Android application remote control to monitor/control OctoPrint instances. *May not be compatible with latest OctoPrint versions*
-* [Project LawnFig](https://github.com/quillford/LawnFig/tree/master/OctoPrint): Control your OctoPrint connected printer(s) with a joystick (tested with an Xbox controller)
-* [OctoprintUpload](https://github.com/ad1217/OctoprintUpload): Plugin for new version of Cura for uploading gcode
-* [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura (<=15.04) to your OctoPrint server with this plugin
-* [Print from Cura](https://github.com/scotthraban/octoprint-printer-connection-plugin-for-cura): Another plugin that allows you to print directly to an OctoPrint server from Cura (<=15.04)
-* [OctoControl](https://github.com/quillford/OctoControl): iOS app for OctoPrint
-* [PrinterView](https://github.com/quillford/PrinterView): a simple web app for viewing the status of multiple OctoPrint instances. Also works well on mobile.
-* [OctoControl (Pebble)](https://github.com/quillford/OctoControl-Pebble): A Pebble smartwatch app for controlling your printer
-* [Octowatch](https://github.com/jjg/octowatch) by [Jason Gullickson](https://github.com/jjg): A [Pebble](https://getpebble.com/) app for monitoring your printing progress directly on your wrist.
-* [OctoPrint-TFT](https://github.com/mcuadros/OctoPrint-TFT): A OctoPrint touch interface for TFT touch modules
-* [OctoClient](https://itunes.apple.com/app/apple-store/id1260531874?mt=8): iOS app for OctoPrint
-* [OctoPod](https://itunes.apple.com/us/app/octopod-for-octoprint/id1412557625?mt=8): Free Open Source iOS app for OctoPrint
-* [OctoPrint in Docker](https://github.com/reloxx13/OctoPrintDocker): Run OctoPrint in a Docker Container
-
-
-Plugins
--------
-
-Starting with OctoPrint 1.2.0 there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/master/plugins/index.html) for some more details on this). 
-
-**For a list of available plugins, please refer to the official [OctoPrint Plugin Repository](http://plugins.octoprint.org).**
-
-There are **further plugins** available that are not yet registered with the plugin repository which can be found in [this topic on the community forum](https://community.octoprint.org/t/useful-plugins-not-listed-in-the-repository-yet/2151).
-
-Additionally, [OctoPrint **bundles** some plugins](http://docs.octoprint.org/en/master/bundledplugins/index.html).
 
 Compatibility
 -------------
